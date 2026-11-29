@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-11-29T20:11Z",
+  "utc": "2026-11-29T20:16Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "ETH-USD",
-  "chart": "Trend giù e prezzo vicino al minimo 20g, ma oggi sale; RSI 30 non conferma lo short.",
+  "chart": "Trend giù e prezzo vicino al massimo del giorno prima; RSI 30 e volumi ridotti non confermano forza del movimento.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-11-29",
  "last_rules": {
-  "utc": "2026-11-29T20:11Z",
+  "utc": "2026-11-29T20:16Z",
   "pick": null,
   "skip": "nessun asset con trend e movimento concordi",
   "stats": {
