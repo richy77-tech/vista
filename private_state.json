@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-11-30T22:13Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Prezzo sotto trend EMA, RSI 27, oggi -1,57% e posizione al 20% del range confermano short; volumi 0,86x.",
+  "utc": "2026-11-30T22:18Z",
+  "news": "notizie forti ma su asset non seguiti: WLFI (WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-11-30",
  "last_rules": {
-  "utc": "2026-11-30T22:13Z",
+  "utc": "2026-11-30T22:18Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -0.52,
+   "change": -0.53,
    "trend": "giu",
-   "rsi": 33.3
+   "rsi": 33.2
   },
   "skip": "GBPUSD=X: quota giornaliera esaurita",
   "stats": {
