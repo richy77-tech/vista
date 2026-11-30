@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-11-30T15:25Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-11-30T15:30Z",
+  "news": "Possibile vendita forzata in chiusura per ribilanciamento MSCI; impatto concentrato e notizia non confermata.",
   "news_sym": "^IXIC",
-  "chart": "Prezzo sopra il massimo del giorno prima e +0,72%; trend piatto, RSI 45, volumi bassi.",
+  "chart": "Trend piatto, RSI neutro e rialzo odierno contrastano la tesi short; volumi bassi, notizia non verificabile.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-11-30",
  "last_rules": {
-  "utc": "2026-11-30T15:25Z",
+  "utc": "2026-11-30T15:30Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -0.58,
+   "change": -0.59,
    "trend": "giu",
    "rsi": 32.8
   },
