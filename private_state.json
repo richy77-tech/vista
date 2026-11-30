@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-11-30T05:07Z",
+  "utc": "2026-11-30T05:12Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "JPY=X",
-  "chart": "regola: trend o movimento non confermano",
+  "chart": "Trend e RSI favorevoli, ma oggi +0.14%; prezzo sotto il massimo precedente e volumi assenti.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-11-30",
  "last_rules": {
-  "utc": "2026-11-30T05:07Z",
+  "utc": "2026-11-30T05:12Z",
   "pick": {
    "sym": "EURUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -0.43,
+   "change": -0.44,
    "trend": "giu",
    "rsi": 30.7
   },
