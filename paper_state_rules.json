@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "EURUSD=X": {
+   "symbol": "EURUSD=X",
+   "side": "short",
+   "entry": 1.0932546854019165,
+   "stop": 1.1036167229924883,
+   "target": 1.0725306102207728,
+   "atr": 0.006908025060381208,
+   "bars": 1,
+   "entry_ts": "2026-11-30T00:13+00:00",
+   "reason": "regole: trend giu, movimento -0.36%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 31.29041713216509,
+    "change": -0.3607635301262808
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
