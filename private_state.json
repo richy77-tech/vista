@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-11-30T05:24Z",
+  "utc": "2026-11-30T05:35Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "JPY=X",
-  "chart": "Trend e RSI favorevoli, ma oggi +0,15% non conferma la spinta e il prezzo resta sotto 160,18.",
+  "news_sym": "ETH-USD",
+  "chart": "Prezzo appena sopra il massimo precedente e oggi +1,62%; trend giù, RSI 31 e volumi 0,74x non confermano lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-11-30",
  "last_rules": {
-  "utc": "2026-11-30T05:24Z",
+  "utc": "2026-11-30T05:35Z",
   "pick": {
    "sym": "EURUSD=X",
    "side": "short",
