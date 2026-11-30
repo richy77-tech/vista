@@ -4,25 +4,18 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-11-30T10:35Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "ETH-USD",
-  "chart": "Trend giù, prezzo vicino al minimo del range e oggi in rialzo solo dello 0,38%; RSI 29 non basta a invalidare.",
+  "utc": "2026-11-30T10:40Z",
+  "news": "Possibile vendita forzata in chiusura per ribilanciamento MSCI; impatto concentrato e notizia non confermata.",
+  "news_sym": "^IXIC",
+  "chart": "Prezzo sopra il massimo precedente e +2,31% contraddicono lo short; trend piatto, volumi 0,56x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-11-30",
  "last_rules": {
-  "utc": "2026-11-30T10:35Z",
-  "pick": {
-   "sym": "GBPUSD=X",
-   "side": "short",
-   "rr": 2.0,
-   "change": -0.35,
-   "trend": "giu",
-   "rsi": 34.6
-  },
-  "skip": "GBPUSD=X: gia' aperta",
+  "utc": "2026-11-30T10:41Z",
+  "pick": null,
+  "skip": "nessun asset con trend e movimento concordi",
   "stats": {
    "n": 100,
    "moved": 73,
