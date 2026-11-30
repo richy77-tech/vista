@@ -11590,3 +11590,5 @@
 {"ts": "2026-11-29T23:20Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-11-30T03:21Z", "kind": "open", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.49, "trend": "giu", "rsi": 30.2}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -0.52R"}
 {"ts": "2026-11-30T03:24Z", "kind": "skip", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.5, "trend": "giu", "rsi": 30.1}, "skip": "EURUSD=X: gia' aperta", "risk": null}
+{"ts": "2026-11-30T03:26Z", "kind": "skip", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.5, "trend": "giu", "rsi": 30.1}, "skip": "EURUSD=X: gia' aperta", "risk": null}
+{"ts": "2026-11-30T03:29Z", "kind": "skip", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.49, "trend": "giu", "rsi": 30.2}, "skip": "EURUSD=X: gia' aperta", "risk": null}
