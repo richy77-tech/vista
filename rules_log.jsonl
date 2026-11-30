@@ -11614,3 +11614,5 @@
 {"ts": "2026-11-30T00:20Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-11-30T00:23Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-11-30T00:25Z", "kind": "skip", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.36, "trend": "giu", "rsi": 31.3}, "skip": "risk: cooldown: EURUSD=X uscita 0.0h fa, cooldown 6h", "risk": "cooldown: EURUSD=X uscita 0.0h fa, cooldown 6h"}
+{"ts": "2026-11-30T00:28Z", "kind": "skip", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.36, "trend": "giu", "rsi": 31.3}, "skip": "risk: cooldown: EURUSD=X uscita 0.1h fa, cooldown 6h", "risk": "cooldown: EURUSD=X uscita 0.1h fa, cooldown 6h"}
+{"ts": "2026-11-30T00:30Z", "kind": "skip", "pick": {"sym": "EURUSD=X", "side": "short", "rr": 2.0, "change": -0.37, "trend": "giu", "rsi": 31.2}, "skip": "risk: cooldown: EURUSD=X uscita 0.1h fa, cooldown 6h", "risk": "cooldown: EURUSD=X uscita 0.1h fa, cooldown 6h"}
