@@ -1,21 +1,21 @@
 {
  "open": {
-  "SI=F": {
-   "symbol": "SI=F",
-   "side": "short",
-   "entry": 42.974998474121094,
-   "stop": 45.783640589032856,
-   "target": 37.35771424429757,
-   "atr": 1.8724280766078405,
-   "bars": 3,
-   "entry_ts": "2026-12-01T00:22+00:00",
-   "reason": "regole: trend giu, movimento -0.44%",
+  "DX-Y.NYB": {
+   "symbol": "DX-Y.NYB",
+   "side": "long",
+   "entry": 104.4229965209961,
+   "stop": 103.60163933890206,
+   "target": 106.06571088518415,
+   "atr": 0.5475714547293526,
+   "bars": 0,
+   "entry_ts": "2026-12-01T00:36+00:00",
+   "reason": "regole: trend su, movimento +0.40%",
    "headline": "",
    "rules": true,
    "context": {
-    "trend": "giu",
-    "rsi": 35.865241178217914,
-    "change": -0.44478732269527044
+    "trend": "su",
+    "rsi": 68.13482041028269,
+    "change": 0.39707179721493724
    }
   }
  },
@@ -2439,6 +2439,28 @@
    "exit_ts": "2026-12-01T00:19+00:00",
    "exit_reason": "time",
    "r": 0.0
+  },
+  {
+   "symbol": "SI=F",
+   "side": "short",
+   "entry": 42.974998474121094,
+   "stop": 45.783640589032856,
+   "target": 37.35771424429757,
+   "atr": 1.8724280766078405,
+   "bars": 5,
+   "entry_ts": "2026-12-01T00:22+00:00",
+   "reason": "regole: trend giu, movimento -0.44%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 35.865241178217914,
+    "change": -0.44478732269527044
+   },
+   "exit": 43.099998474121094,
+   "exit_ts": "2026-12-01T00:35+00:00",
+   "exit_reason": "time",
+   "r": -0.045
   }
  ]
 }
