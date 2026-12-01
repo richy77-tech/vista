@@ -4,25 +4,18 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T06:26Z",
+  "utc": "2026-12-01T06:31Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e prezzo al 95% del range; oggi è sostanzialmente invariato, senza conferma ribassista.",
+  "chart": "Trend su, giornata quasi invariata e prezzo al 95% del range; nessuna conferma ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T06:26Z",
-  "pick": {
-   "sym": "GBPUSD=X",
-   "side": "short",
-   "rr": 2.0,
-   "change": -0.35,
-   "trend": "giu",
-   "rsi": 33.7
-  },
-  "skip": "GBPUSD=X: gia' aperta",
+  "utc": "2026-12-01T06:31Z",
+  "pick": null,
+  "skip": "nessun asset con trend e movimento concordi",
   "stats": {
    "n": 100,
    "moved": 76,

@@ -12114,3 +12114,5 @@
 {"ts": "2026-12-01T06:21Z", "kind": "open", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -0.36, "trend": "giu", "rsi": 33.7}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -0.60R"}
 {"ts": "2026-12-01T06:23Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -0.36, "trend": "giu", "rsi": 33.6}, "skip": "GBPUSD=X: gia' aperta", "risk": null}
 {"ts": "2026-12-01T06:26Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -0.35, "trend": "giu", "rsi": 33.7}, "skip": "GBPUSD=X: gia' aperta", "risk": null}
+{"ts": "2026-12-01T06:28Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -0.35, "trend": "giu", "rsi": 33.7}, "skip": "GBPUSD=X: gia' aperta", "risk": null}
+{"ts": "2026-12-01T06:31Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
