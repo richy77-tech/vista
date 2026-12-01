@@ -12082,3 +12082,5 @@
 {"ts": "2026-12-01T04:51Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-01T04:54Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-01T04:56Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-01T04:59Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-01T05:01Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -0.58, "trend": "giu", "rsi": 35.8}, "skip": "risk: cooldown: SI=F uscita 4.4h fa, cooldown 6h", "risk": "cooldown: SI=F uscita 4.4h fa, cooldown 6h"}
