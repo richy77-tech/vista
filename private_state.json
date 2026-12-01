@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T17:20Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "GC=F",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "utc": "2026-12-01T17:25Z",
+  "news": "notizie forti ma su asset non seguiti: BNB (I prelievi su Binance sono di nuovo in calo, gli utenti non riescono a) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T17:20Z",
+  "utc": "2026-12-01T17:25Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.9,
+   "change": -0.82,
    "trend": "giu",
-   "rsi": 37.3
+   "rsi": 37.5
   },
   "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
