@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T01:29Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, oggi -1,19%, prezzo al 21% del range; RSI 28 non basta a invalidare lo short.",
+  "utc": "2026-12-01T01:35Z",
+  "news": "notizie forti ma su asset non seguiti: ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T01:30Z",
+  "utc": "2026-12-01T01:35Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -0.44,
+   "change": -0.41,
    "trend": "giu",
-   "rsi": 33.0
+   "rsi": 33.2
   },
-  "skip": "risk: cooldown: GBPUSD=X uscita 1.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: GBPUSD=X uscita 1.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
