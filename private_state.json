@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T19:22Z",
+  "utc": "2026-12-01T19:28Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "Trend in calo, giornata negativa e prezzo al 28% del range; volumi sotto media riducono la conferma.",
+  "chart": "Trend e giornata ribassisti; RSI 37 e posizione nel range al 29% coerenti. Volumi sotto media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T19:22Z",
+  "utc": "2026-12-01T19:28Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.89,
+   "change": -0.86,
    "trend": "giu",
    "rsi": 37.4
   },
