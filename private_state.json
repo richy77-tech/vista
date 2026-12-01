@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T21:28Z",
+  "utc": "2026-12-01T21:33Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, oggi +0,35% e prezzo al massimo 20g; la tesi ribassista non è confermata.",
+  "chart": "Prezzo e trend sono rialzisti; oggi +0,35% contraddice lo short, nonostante RSI 71.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T21:28Z",
+  "utc": "2026-12-01T21:33Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.93,
+   "change": -0.95,
    "trend": "giu",
    "rsi": 37.3
   },
