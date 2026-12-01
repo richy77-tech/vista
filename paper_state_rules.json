@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "GBPUSD=X": {
+   "symbol": "GBPUSD=X",
+   "side": "short",
+   "entry": 1.304955005645752,
+   "stop": 1.3161813914775848,
+   "target": 1.2825022339820862,
+   "atr": 0.007484257221221924,
+   "bars": 0,
+   "entry_ts": "2026-12-01T06:21+00:00",
+   "reason": "regole: trend giu, movimento -0.36%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 33.65578607536672,
+    "change": -0.3584699190925874
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
