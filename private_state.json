@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T20:17Z",
+  "utc": "2026-12-01T20:30Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Prezzo sopra il massimo precedente, ma trend piatto, RSI neutro e volumi deboli non confermano il long.",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend rialzista, prezzo vicino al massimo 20g e variazione odierna positiva; RSI 70 non conferma uno short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T20:17Z",
+  "utc": "2026-12-01T20:30Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.77,
+   "change": 0.79,
    "trend": "su",
-   "rsi": 67.9
+   "rsi": 68.1
   },
-  "skip": "risk: cooldown: JPY=X uscita 0.7h fa, cooldown 6h",
+  "skip": "risk: cooldown: JPY=X uscita 0.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
