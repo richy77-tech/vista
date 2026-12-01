@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T19:28Z",
+  "utc": "2026-12-01T19:33Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "Trend e giornata ribassisti; RSI 37 e posizione nel range al 29% coerenti. Volumi sotto media.",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T19:28Z",
+  "utc": "2026-12-01T19:33Z",
   "pick": {
-   "sym": "GC=F",
-   "side": "short",
+   "sym": "JPY=X",
+   "side": "long",
    "rr": 2.0,
-   "change": -0.86,
-   "trend": "giu",
-   "rsi": 37.4
+   "change": 0.82,
+   "trend": "su",
+   "rsi": 68.3
   },
-  "skip": "GC=F: quota giornaliera esaurita",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 76,
    "avg": -0.004,
    "total": -0.3,
    "wr": 50,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
