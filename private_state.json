@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T05:01Z",
+  "utc": "2026-12-01T05:06Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "Oggi +0,65% e volumi 1,23x sostengono il long, ma trend piatto e RSI 47 non confermano direzione.",
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T05:01Z",
+  "utc": "2026-12-01T05:06Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 35.8
   },
-  "skip": "risk: cooldown: SI=F uscita 4.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 4.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
