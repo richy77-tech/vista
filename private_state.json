@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T00:41Z",
+  "utc": "2026-12-01T00:46Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, prezzo sotto il massimo precedente e variazione odierna negativa; RSI 28 non inverte il trend.",
+  "chart": "Trend giù, oggi −1,06% e prezzo nel 21% basso del range; RSI 28 segnala pressione, non inversione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T00:41Z",
+  "utc": "2026-12-01T00:46Z",
   "pick": {
-   "sym": "GBPUSD=X",
-   "side": "short",
+   "sym": "DX-Y.NYB",
+   "side": "long",
    "rr": 2.0,
-   "change": -0.41,
-   "trend": "giu",
-   "rsi": 33.2
+   "change": 0.4,
+   "trend": "su",
+   "rsi": 68.1
   },
-  "skip": "risk: cooldown: GBPUSD=X uscita 0.4h fa, cooldown 6h",
+  "skip": "DX-Y.NYB: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 76,
