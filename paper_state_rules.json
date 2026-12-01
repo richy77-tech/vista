@@ -1,24 +1,5 @@
 {
- "open": {
-  "GBPUSD=X": {
-   "symbol": "GBPUSD=X",
-   "side": "short",
-   "entry": 1.304240107536316,
-   "stop": 1.3164608521120889,
-   "target": 1.27979861838477,
-   "atr": 0.008147163050515311,
-   "bars": 3,
-   "entry_ts": "2026-12-01T00:00+00:00",
-   "reason": "regole: trend giu, movimento -0.50%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "giu",
-    "rsi": 33.44742623926193,
-    "change": -0.49561387991708783
-   }
-  }
- },
+ "open": {},
  "closed": [
   {
    "symbol": "GC=F",
@@ -2417,6 +2398,28 @@
    "exit_ts": "2026-11-30T17:21+00:00",
    "exit_reason": "time",
    "r": -0.064
+  },
+  {
+   "symbol": "GBPUSD=X",
+   "side": "short",
+   "entry": 1.304240107536316,
+   "stop": 1.3164608521120889,
+   "target": 1.27979861838477,
+   "atr": 0.008147163050515311,
+   "bars": 5,
+   "entry_ts": "2026-12-01T00:00+00:00",
+   "reason": "regole: trend giu, movimento -0.50%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 33.44742623926193,
+    "change": -0.49561387991708783
+   },
+   "exit": 1.304240107536316,
+   "exit_ts": "2026-12-01T00:19+00:00",
+   "exit_reason": "time",
+   "r": 0.0
   }
  ]
 }
