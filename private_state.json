@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T17:02Z",
-  "news": "notizie forti ma su asset non seguiti: SPACEX (SpaceX, CoreWeave tap structured deals as AI financing shifts beyond b) | BNB (I prelievi su Binance sono di nuovo in calo, gli utenti non riescono a) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "utc": "2026-12-01T17:14Z",
+  "news": "notizie forti ma su asset non seguiti: BNB (I prelievi su Binance sono di nuovo in calo, gli utenti non riescono a) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
   "verdict": null,
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T17:02Z",
+  "utc": "2026-12-01T17:14Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.99,
+   "change": -0.76,
    "trend": "giu",
-   "rsi": 37.2
+   "rsi": 37.6
   },
   "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
