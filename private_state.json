@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T18:44Z",
+  "utc": "2026-12-01T18:56Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo e trend sono in salita; massimo a 20 giorni e posizione 100% contraddicono lo short. Volumi assenti.",
+  "news_sym": "GC=F",
+  "chart": "Trend in calo, giornata negativa e prezzo al 28% del range; volumi sotto media riducono la conferma.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T18:44Z",
+  "utc": "2026-12-01T18:56Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -1.06,
+   "change": -0.88,
    "trend": "giu",
-   "rsi": 37.1
+   "rsi": 37.4
   },
   "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
