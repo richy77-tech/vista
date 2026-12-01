@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T15:33Z",
-  "news": "notizie forti ma su asset non seguiti: CEREBRAS (CRSR) (Cerebras’s stock soars toward best day ever following Nvidia partnersh) | BINANCE (Prelievi su Binance nuovamente bloccati, utenti impossibilitati ad acc) | MICROSTRATEGY (Il titolo di MicroStrategy ignora l’uscita da MSCI con un aumento del )",
+  "utc": "2026-12-01T15:44Z",
+  "news": "notizie forti ma su asset non seguiti: MICROSTRATEGY (Il titolo di MicroStrategy ignora l’uscita da MSCI con un aumento del ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
   "verdict": null,
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T15:33Z",
+  "utc": "2026-12-01T15:44Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.89,
+   "change": -0.67,
    "trend": "giu",
-   "rsi": 37.4
+   "rsi": 37.7
   },
-  "skip": "GC=F: gia' aperta",
+  "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 76,
-   "avg": -0.003,
-   "total": -0.2,
+   "avg": -0.004,
+   "total": -0.3,
    "wr": 50,
-   "open": 1
+   "open": 0
   }
  },
  "paused": false
