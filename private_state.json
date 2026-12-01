@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T19:01Z",
-  "news": "US positive data surprise pushes gold lower",
+  "utc": "2026-12-01T19:07Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "Trend in calo, RSI 37, giornata -0,85%; prezzo nel 29% basso del range, volumi sotto media.",
+  "chart": "Trend giù, oggi -0.91%, RSI 37 e prezzo nel 28% basso del range; volumi sotto media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T19:01Z",
+  "utc": "2026-12-01T19:07Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.86,
+   "change": -0.89,
    "trend": "giu",
    "rsi": 37.4
   },
