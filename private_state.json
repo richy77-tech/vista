@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-01T23:12Z",
+  "utc": "2026-12-01T23:18Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "Trend giù, oggi -0.97%, RSI 37 e posizione al 28% del range sostengono lo short; volumi assenti.",
+  "chart": "Trend in discesa, oggi -0.99%, RSI 37 e prezzo nel 28% basso del range; volume nullo limita la conferma.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-01",
  "last_rules": {
-  "utc": "2026-12-01T23:12Z",
+  "utc": "2026-12-01T23:18Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.98,
+   "change": -0.99,
    "trend": "giu",
    "rsi": 37.2
   },
