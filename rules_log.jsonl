@@ -12652,3 +12652,5 @@
 {"ts": "2026-12-02T13:13Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.85, "trend": "su", "rsi": 69.5}, "skip": "JPY=X: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-02T13:23Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 0.78, "trend": "su", "rsi": 45.1}, "skip": "risk: cooldown: ^VIX uscita 4.7h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 4.7h fa, cooldown 6h"}
 {"ts": "2026-12-02T13:26Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 0.93, "trend": "su", "rsi": 45.2}, "skip": "risk: cooldown: ^VIX uscita 4.7h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 4.7h fa, cooldown 6h"}
+{"ts": "2026-12-02T13:28Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 0.62, "trend": "su", "rsi": 45.1}, "skip": "risk: cooldown: ^VIX uscita 4.7h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 4.7h fa, cooldown 6h"}
+{"ts": "2026-12-02T13:31Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
