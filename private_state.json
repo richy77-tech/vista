@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T01:40Z",
+  "utc": "2026-12-02T01:45Z",
   "news": "notizie forti ma su asset non seguiti: SANTOS (STO) (Santos shares surge to 12-year high as MidOcean emerges as major share) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T01:40Z",
+  "utc": "2026-12-02T01:45Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.74,
+   "change": 0.75,
    "trend": "su",
-   "rsi": 68.5
+   "rsi": 68.6
   },
   "skip": "JPY=X: gia' aperta",
   "stats": {
