@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T14:52Z",
+  "utc": "2026-12-02T14:57Z",
   "news": "notizie forti ma su asset non seguiti: SOLANA (Il costo nascosto di una cattiva esecuzione degli swap per le piattafo) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T14:52Z",
+  "utc": "2026-12-02T14:57Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 1.56,
+   "change": 1.4,
    "trend": "su",
-   "rsi": 45.4
+   "rsi": 45.3
   },
-  "skip": "^VIX: gia' aperta",
+  "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 76,
-   "avg": -0.016,
-   "total": -1.2,
-   "wr": 50,
-   "open": 1
+   "avg": -0.015,
+   "total": -1.1,
+   "wr": 51,
+   "open": 0
   }
  },
  "paused": false
