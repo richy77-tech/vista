@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T19:51Z",
+  "utc": "2026-12-02T19:56Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^IXIC",
-  "chart": "Trend piatto, RSI neutrale; calo odierno modesto e volumi a 0.53x, notizia non confermata dai dati.",
+  "chart": "Trend piatto, RSI neutrale e volumi 0,53x; il calo odierno è modesto e non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T19:51Z",
+  "utc": "2026-12-02T19:56Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.77,
+   "change": 0.75,
    "trend": "su",
-   "rsi": 68.7
+   "rsi": 68.6
   },
   "skip": "JPY=X: quota giornaliera esaurita",
   "stats": {
