@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T14:47Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI neutro e giornata positiva contrastano lo short; volumi bassi non confermano pressione ribassista.",
+  "utc": "2026-12-02T14:52Z",
+  "news": "notizie forti ma su asset non seguiti: SOLANA (Il costo nascosto di una cattiva esecuzione degli swap per le piattafo) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T14:47Z",
+  "utc": "2026-12-02T14:52Z",
   "pick": {
-   "sym": "JPY=X",
+   "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 0.78,
+   "change": 1.56,
    "trend": "su",
-   "rsi": 68.9
+   "rsi": 45.4
   },
-  "skip": "JPY=X: quota giornaliera esaurita",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 76,

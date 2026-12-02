@@ -12678,3 +12678,5 @@
 {"ts": "2026-12-02T14:42Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 1.09, "trend": "su", "rsi": 45.2}, "skip": "risk: cooldown: ^VIX uscita 6.0h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 6.0h fa, cooldown 6h"}
 {"ts": "2026-12-02T14:45Z", "kind": "open", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 1.09, "trend": "su", "rsi": 45.2}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.59R"}
 {"ts": "2026-12-02T14:47Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.78, "trend": "su", "rsi": 68.9}, "skip": "JPY=X: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-02T14:50Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 1.04, "trend": "su", "rsi": 45.2}, "skip": "^VIX: gia' aperta", "risk": null}
+{"ts": "2026-12-02T14:52Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 1.56, "trend": "su", "rsi": 45.4}, "skip": "^VIX: gia' aperta", "risk": null}
