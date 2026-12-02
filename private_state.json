@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T15:57Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "CL=F",
-  "chart": "Prezzo sopra il massimo di ieri, RSI neutrale e trend piatto; rialzo odierno contraddice lo short.",
+  "utc": "2026-12-02T16:02Z",
+  "news": "notizie forti ma su asset non seguiti: THORCHAIN (EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T15:57Z",
+  "utc": "2026-12-02T16:02Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.77,
+   "change": 0.76,
    "trend": "su",
-   "rsi": 68.8
+   "rsi": 68.6
   },
   "skip": "JPY=X: quota giornaliera esaurita",
   "stats": {
