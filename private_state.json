@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T08:37Z",
-  "news": "Regulatory crackdown on Binance hits Bitcoin sentiment",
+  "utc": "2026-12-02T08:42Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù e prezzo nel 31% basso del range favoriscono lo short, ma oggi sale; RSI 32 non basta a confermarlo.",
+  "chart": "Trend giù, ma oggi +0,95% contraddice lo short; RSI 32 non basta a confermarlo.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T08:37Z",
+  "utc": "2026-12-02T08:42Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 3.17,
+   "change": 2.7,
    "trend": "su",
-   "rsi": 45.9
+   "rsi": 45.7
   },
   "skip": "^VIX: gia' aperta",
   "stats": {
