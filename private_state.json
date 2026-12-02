@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T00:58Z",
+  "utc": "2026-12-02T01:04Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo e movimento odierno salgono, trend rialzista; RSI 71 e massimo 20g non confermano lo short.",
+  "chart": "Prezzo in trend rialzista, oggi +0,32% e vicino al massimo a 20 giorni; la tesi short non è confermata.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T00:58Z",
+  "utc": "2026-12-02T01:04Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -1.55,
+   "change": -1.47,
    "trend": "giu",
-   "rsi": 36.4
+   "rsi": 36.5
   },
-  "skip": "risk: cooldown: GC=F uscita 0.7h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 0.8h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
