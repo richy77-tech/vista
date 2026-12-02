@@ -4,18 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T14:26Z",
+  "utc": "2026-12-02T14:37Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI neutrale e prezzo in rialzo oggi; volume 0,29x non conferma la spinta short.",
+  "chart": "Trend piatto, RSI neutro e oggi +1,28% contraddicono lo short; volumi deboli.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T14:26Z",
-  "pick": null,
-  "skip": "nessun asset con trend e movimento concordi",
+  "utc": "2026-12-02T14:37Z",
+  "pick": {
+   "sym": "JPY=X",
+   "side": "long",
+   "rr": 2.0,
+   "change": 0.9,
+   "trend": "su",
+   "rsi": 69.9
+  },
+  "skip": "JPY=X: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 76,
