@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T13:13Z",
+  "utc": "2026-12-02T13:26Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
+  "news_sym": "DX-Y.NYB",
   "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T13:13Z",
+  "utc": "2026-12-02T13:26Z",
   "pick": {
-   "sym": "JPY=X",
+   "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 0.85,
+   "change": 0.93,
    "trend": "su",
-   "rsi": 69.5
+   "rsi": 45.2
   },
-  "skip": "JPY=X: quota giornaliera esaurita",
+  "skip": "risk: cooldown: ^VIX uscita 4.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
