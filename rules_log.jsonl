@@ -12456,3 +12456,5 @@
 {"ts": "2026-12-02T01:45Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.75, "trend": "su", "rsi": 68.6}, "skip": "JPY=X: gia' aperta", "risk": null}
 {"ts": "2026-12-02T01:48Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.77, "trend": "su", "rsi": 68.7}, "skip": "JPY=X: gia' aperta", "risk": null}
 {"ts": "2026-12-02T01:50Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.76, "trend": "su", "rsi": 68.7}, "skip": "risk: cooldown: JPY=X uscita 0.0h fa, cooldown 6h", "risk": "cooldown: JPY=X uscita 0.0h fa, cooldown 6h"}
+{"ts": "2026-12-02T01:53Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.76, "trend": "su", "rsi": 68.7}, "skip": "risk: cooldown: JPY=X uscita 0.1h fa, cooldown 6h", "risk": "cooldown: JPY=X uscita 0.1h fa, cooldown 6h"}
+{"ts": "2026-12-02T01:55Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.75, "trend": "su", "rsi": 68.5}, "skip": "risk: cooldown: JPY=X uscita 0.1h fa, cooldown 6h", "risk": "cooldown: JPY=X uscita 0.1h fa, cooldown 6h"}
