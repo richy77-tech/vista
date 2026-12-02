@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T12:18Z",
+  "utc": "2026-12-02T12:23Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend in calo, ma oggi +0,68% contrasta lo short; RSI 31 non basta, volumi sotto media.",
+  "chart": "Trend in discesa e prezzo sotto il massimo precedente, ma oggi sale; RSI basso non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T12:18Z",
+  "utc": "2026-12-02T12:23Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 1.4,
+   "change": 1.35,
    "trend": "su",
    "rsi": 45.3
   },
-  "skip": "risk: cooldown: ^VIX uscita 3.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 3.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
