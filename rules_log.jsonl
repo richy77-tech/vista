@@ -12642,3 +12642,5 @@
 {"ts": "2026-12-02T12:45Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 0.57, "trend": "su", "rsi": 45.1}, "skip": "risk: cooldown: ^VIX uscita 4.0h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 4.0h fa, cooldown 6h"}
 {"ts": "2026-12-02T12:48Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-02T12:51Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-02T12:53Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-02T12:56Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
