@@ -1,24 +1,5 @@
 {
- "open": {
-  "JPY=X": {
-   "symbol": "JPY=X",
-   "side": "long",
-   "entry": 160.80799865722656,
-   "stop": 159.6916765485491,
-   "target": 163.04064287458147,
-   "atr": 0.7442147391183036,
-   "bars": 3,
-   "entry_ts": "2026-12-02T01:38+00:00",
-   "reason": "regole: trend su, movimento +0.75%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "su",
-    "rsi": 68.5531997870118,
-    "change": 0.7499522478682664
-   }
-  }
- },
+ "open": {},
  "closed": [
   {
    "symbol": "GC=F",
@@ -2593,6 +2574,28 @@
    "exit_ts": "2026-12-02T00:15+00:00",
    "exit_reason": "time",
    "r": -0.01
+  },
+  {
+   "symbol": "JPY=X",
+   "side": "long",
+   "entry": 160.80799865722656,
+   "stop": 159.6916765485491,
+   "target": 163.04064287458147,
+   "atr": 0.7442147391183036,
+   "bars": 5,
+   "entry_ts": "2026-12-02T01:38+00:00",
+   "reason": "regole: trend su, movimento +0.75%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 68.5531997870118,
+    "change": 0.7499522478682664
+   },
+   "exit": 160.83700561523438,
+   "exit_ts": "2026-12-02T01:50+00:00",
+   "exit_reason": "time",
+   "r": 0.026
   }
  ]
 }
