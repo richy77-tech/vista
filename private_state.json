@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T03:42Z",
-  "news": "notizie forti ma su asset non seguiti: NVDA (Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "utc": "2026-12-02T03:46Z",
+  "news": "notizie forti ma su asset non seguiti: ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
   "verdict": null,
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T03:42Z",
+  "utc": "2026-12-02T03:46Z",
   "pick": {
-   "sym": "JPY=X",
-   "side": "long",
+   "sym": "GC=F",
+   "side": "short",
    "rr": 2.0,
-   "change": 0.68,
-   "trend": "su",
-   "rsi": 67.8
+   "change": -0.79,
+   "trend": "giu",
+   "rsi": 35.9
   },
-  "skip": "risk: cooldown: JPY=X uscita 1.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 3.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
