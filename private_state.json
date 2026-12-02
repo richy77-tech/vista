@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-02T15:02Z",
+  "utc": "2026-12-02T15:07Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI neutro e oggi +1.44% contraddicono lo short; volumi 0.34x, reazione alla notizia non verificabile.",
+  "chart": "Trend piatto, RSI neutro e oggi +1,64% contraddicono lo short; volumi deboli, reazione alla notizia non verificabile.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-02",
  "last_rules": {
-  "utc": "2026-12-02T15:02Z",
+  "utc": "2026-12-02T15:08Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.86,
+   "change": 0.82,
    "trend": "su",
-   "rsi": 69.6
+   "rsi": 69.2
   },
   "skip": "JPY=X: quota giornaliera esaurita",
   "stats": {
