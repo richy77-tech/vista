@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-03T21:59Z",
-  "news": "Bitcoin fell to two‑year low, surprise bearish pressure",
+  "utc": "2026-12-03T22:04Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Prezzo sotto EMA in trend giù, oggi -8,88%, vicino al minimo 20g; volumi 3,88x confermano.",
+  "chart": "Trend giù, oggi -8.76%, prezzo nel 16% basso del range; volumi 3.85x confermano pressione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-03",
  "last_rules": {
-  "utc": "2026-12-03T21:59Z",
+  "utc": "2026-12-03T22:04Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
