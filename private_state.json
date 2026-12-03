@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-03T16:06Z",
+  "utc": "2026-12-03T16:12Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
   "chart": "regola: trend e movimento dalla stessa parte",
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-03",
  "last_rules": {
-  "utc": "2026-12-03T16:06Z",
+  "utc": "2026-12-03T16:12Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 5.77,
+   "change": 4.52,
    "trend": "su",
-   "rsi": 45.5
+   "rsi": 45.2
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
