@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-03T00:36Z",
+  "utc": "2026-12-03T00:41Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
-  "chart": "regola: trend o movimento non confermano",
+  "chart": "Trend piatto, RSI neutro e prezzo sopra metà range; oggi -0.04% con volumi 0.53x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-03",
  "last_rules": {
-  "utc": "2026-12-03T00:36Z",
+  "utc": "2026-12-03T00:41Z",
   "pick": null,
   "skip": "nessun asset con trend e movimento concordi",
   "stats": {
