@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-03T19:30Z",
-  "news": "NSA warning sparks security fears, Bitcoin price drops sharply",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, RSI 17, oggi -12,79%; prezzo vicino al minimo 20g con volumi 3,40x.",
+  "utc": "2026-12-03T19:36Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e variazione odierna salgono; RSI 72 e prezzo al 97% del range non confermano lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-03",
  "last_rules": {
-  "utc": "2026-12-03T19:30Z",
+  "utc": "2026-12-03T19:36Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 2.29,
+   "change": 1.58,
    "trend": "su",
-   "rsi": 44.5
+   "rsi": 44.3
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
