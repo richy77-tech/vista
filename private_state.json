@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-03T22:04Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-03T22:10Z",
+  "news": "Bitcoin fell to two‑year low, surprise bearish pressure",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, oggi -8.76%, prezzo nel 16% basso del range; volumi 3.85x confermano pressione.",
+  "chart": "Trend giù, RSI 19, giornata -9,12% e prezzo al 15% del range confermano lo short; volumi 3,85×.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-03",
  "last_rules": {
-  "utc": "2026-12-03T22:04Z",
+  "utc": "2026-12-03T22:10Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
