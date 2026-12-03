@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-03T12:14Z",
-  "news": "Quantum security fears trigger sharp BTC drop",
+  "utc": "2026-12-03T12:20Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend e giornata ribassisti, ma prezzo sotto min20; RSI 17 segnala forte estensione.",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-03",
  "last_rules": {
-  "utc": "2026-12-03T12:14Z",
+  "utc": "2026-12-03T12:20Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 13.17,
+   "change": 14.53,
    "trend": "su",
-   "rsi": 47.7
+   "rsi": 48.0
   },
-  "skip": "risk: cooldown: ^VIX uscita 3.5h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 3.6h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 76,
