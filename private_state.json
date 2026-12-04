@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T08:21Z",
+  "utc": "2026-12-04T08:33Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "chart": "Trend giù, prezzo vicino al minimo 20g, giornata -3.98% e volumi 3.54x; RSI 16 segnala ipervenduto.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T08:21Z",
+  "utc": "2026-12-04T08:33Z",
   "pick": {
-   "sym": "SI=F",
-   "side": "short",
+   "sym": "^VIX",
+   "side": "long",
    "rr": 2.0,
-   "change": -5.43,
-   "trend": "giu",
-   "rsi": 40.0
+   "change": 16.09,
+   "trend": "su",
+   "rsi": 48.9
   },
-  "skip": "risk: cooldown: SI=F uscita 5.8h fa, cooldown 6h",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 75,
    "avg": -0.016,
    "total": -1.2,
    "wr": 51,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
