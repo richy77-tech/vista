@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T15:18Z",
-  "news": "Calo inatteso di 6.000 posti indebolisce il dollaro e aumenta le attese di tagli Fed.",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e prezzo in alto nel range; RSI 70 e calo odierno non confermano lo short.",
+  "utc": "2026-12-04T15:32Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Trend e giornata ribassisti; prezzo vicino al minimo 20g, RSI 16, volumi 2.09x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T15:18Z",
+  "utc": "2026-12-04T15:32Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 12.35,
+   "change": 12.19,
    "trend": "su",
    "rsi": 47.8
   },
