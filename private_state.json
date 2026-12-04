@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T13:32Z",
-  "news": "Payrolls inaspettatamente in calo e disoccupazione al 4% indeboliscono il dollaro; manca il confronto con le attese.",
+  "utc": "2026-12-04T13:38Z",
+  "news": "Payrolls inaspettatamente in calo e disoccupazione al 4% indeboliscono il quadro occupazionale USA.",
   "news_sym": "DX-Y.NYB",
   "chart": "regola: trend o movimento non confermano",
   "verdict": null,
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T13:32Z",
+  "utc": "2026-12-04T13:38Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 8.07,
+   "change": 8.4,
    "trend": "su",
-   "rsi": 46.5
+   "rsi": 46.6
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
