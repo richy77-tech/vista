@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T22:19Z",
-  "news": "AI hack of US agencies risks USD, risk-off sentiment",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend in salita; calo odierno minimo, prezzo vicino al massimo 20g; mancano dati sulla reazione alla notizia.",
+  "utc": "2026-12-04T22:25Z",
+  "news": "Bitcoin sotto $50.000 segnala una rottura ribassista; le altre notizie sono speculative o generiche.",
+  "news_sym": "BTC-USD",
+  "chart": "Trend giù, -9.17%, prezzo all’1% dal minimo 20g e volumi 2.04x; RSI 14 estremo.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T22:19Z",
+  "utc": "2026-12-04T22:25Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
