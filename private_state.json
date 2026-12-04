@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T13:38Z",
-  "news": "Payrolls inaspettatamente in calo e disoccupazione al 4% indeboliscono il quadro occupazionale USA.",
-  "news_sym": "DX-Y.NYB",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-04T13:50Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Trend giù, RSI 18, prezzo nel 13% basso del range e oggi -1,04%; volumi 2,28× la media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T13:38Z",
+  "utc": "2026-12-04T13:50Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 8.4,
+   "change": 4.88,
    "trend": "su",
-   "rsi": 46.6
+   "rsi": 45.5
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
