@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T23:02Z",
-  "news": "Bitcoin sotto $50.000 segnala una rottura ribassista; le altre notizie sono speculative o generiche.",
+  "utc": "2026-12-04T23:07Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, prezzo vicino al minimo 20g, calo odierno del 13,13% e volumi 2,14x.",
+  "chart": "Prezzo sotto min20 e trend giù confermano short, ma RSI 12 e calo odierno del 17,23% segnalano eccesso; notizia non veri",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T23:02Z",
+  "utc": "2026-12-04T23:07Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
