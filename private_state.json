@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T04:15Z",
+  "utc": "2026-12-04T04:20Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, prezzo al minimo 20g, calo odierno del 12,12% e volumi 4,19× confermano lo short.",
+  "chart": "Trend giù, prezzo sotto il minimo 20g, calo odierno e volumi 4,22x confermano lo short; RSI 17 segnala rischio di rimbal",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T04:15Z",
+  "utc": "2026-12-04T04:20Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.62,
+   "change": -2.68,
    "trend": "giu",
    "rsi": 42.7
   },
