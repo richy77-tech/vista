@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T08:03Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-04T08:09Z",
+  "news": "Possibile vendita di 6.600 BTC da Metaplanet: flusso potenzialmente rilevante, ma notizia non confermata.",
   "news_sym": "BTC-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "chart": "Trend giù, oggi -4,05%, RSI 16 e prezzo vicino al minimo 20g; volumi 3,43× la media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T08:03Z",
+  "utc": "2026-12-04T08:09Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 39.7
   },
-  "skip": "risk: cooldown: SI=F uscita 5.5h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 5.6h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
