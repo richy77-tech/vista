@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T16:39Z",
-  "news": "Possible 6,600 BTC sell order could push price down",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, giornata -4,01% e prezzo vicino al minimo 20g; volumi 2x confermano pressione.",
+  "utc": "2026-12-04T16:45Z",
+  "news": "Calo inatteso di 6.000 posti indebolisce il dollaro e aumenta le attese di tagli Fed.",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend EMA in salita; calo giornaliero modesto, RSI 69 e prezzo all’88% del range non confermano short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T16:39Z",
+  "utc": "2026-12-04T16:45Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 10.78,
+   "change": 10.02,
    "trend": "su",
-   "rsi": 47.4
+   "rsi": 47.1
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
