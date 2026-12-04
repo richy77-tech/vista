@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T18:29Z",
+  "utc": "2026-12-04T18:34Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend in salita e prezzo al 90% del range; calo odierno lieve, senza conferma short.",
+  "chart": "Trend su e prezzo vicino ai massimi; calo odierno minimo, senza conferma ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T18:29Z",
+  "utc": "2026-12-04T18:34Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 14.95,
+   "change": 14.79,
    "trend": "su",
    "rsi": 48.6
   },
