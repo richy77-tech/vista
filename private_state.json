@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T10:32Z",
-  "news": "Potential 6.6k BTC sell‑off may drive price lower",
+  "utc": "2026-12-04T10:37Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, prezzo vicino al minimo 20g, oggi -2,54%; volumi 3,20x. RSI 17 segnala ipervenduto.",
+  "chart": "Prezzo vicino al minimo 20g, trend giù, oggi -2.62% e volumi 3.23x; RSI 17 segnala ipervenduto.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T10:32Z",
+  "utc": "2026-12-04T10:37Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 11.65,
+   "change": 11.43,
    "trend": "su",
    "rsi": 47.6
   },
