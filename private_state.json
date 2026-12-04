@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T16:24Z",
+  "utc": "2026-12-04T16:29Z",
   "news": "Calo inatteso di 6.000 posti indebolisce il dollaro e aumenta le attese di tagli Fed.",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend rialzista e posizione alta nel range; oggi è appena in calo, ma la reazione alla notizia non è verificabile.",
+  "chart": "Trend su e prezzo vicino al massimo 20g; calo odierno dello 0,21% non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T16:24Z",
+  "utc": "2026-12-04T16:29Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 13.0,
+   "change": 11.92,
    "trend": "su",
-   "rsi": 48.0
+   "rsi": 47.7
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
