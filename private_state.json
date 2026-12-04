@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T13:12Z",
+  "utc": "2026-12-04T13:17Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "Trend piatto, RSI neutrale e variazione odierna positiva; prezzo nel terzo superiore del range.",
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T13:12Z",
+  "utc": "2026-12-04T13:17Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 8.4,
+   "change": 8.67,
    "trend": "su",
-   "rsi": 46.6
+   "rsi": 46.7
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
