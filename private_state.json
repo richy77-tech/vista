@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T10:59Z",
+  "utc": "2026-12-04T11:05Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, oggi -3,05%, prezzo vicino al minimo 20g; volumi 3,10x confermano pressione ribassista.",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T10:59Z",
+  "utc": "2026-12-04T11:05Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 10.73,
+   "change": 10.94,
    "trend": "su",
    "rsi": 47.4
   },
