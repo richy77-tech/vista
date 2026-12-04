@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T14:29Z",
+  "utc": "2026-12-04T14:34Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, giornata -1,94% e prezzo al 10% del range; volumi 2,16×. RSI 17 segnala ipervenduto, non inversione.",
+  "chart": "Trend e giornata in calo; prezzo nell’11% basso del range, volumi 2,16x; RSI 17 segnala ipervenduto.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T14:29Z",
+  "utc": "2026-12-04T14:34Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 6.12,
+   "change": 7.1,
    "trend": "su",
-   "rsi": 45.9
+   "rsi": 46.2
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
