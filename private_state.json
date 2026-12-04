@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-04T21:46Z",
+  "utc": "2026-12-04T21:51Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend su e posizione al 90% del range; calo odierno minimo non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-04",
  "last_rules": {
-  "utc": "2026-12-04T21:46Z",
+  "utc": "2026-12-04T21:51Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
