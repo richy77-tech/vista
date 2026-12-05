@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T04:47Z",
-  "news": "AI hack on US agencies fuels USD risk‑off",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend in salita; calo odierno minimo, prezzo vicino al massimo 20g; mancano dati sulla reazione alla notizia.",
+  "utc": "2026-12-05T04:52Z",
+  "news": "Liquidazioni per 2,3 miliardi in un’ora indicano uno shock di leva; le altre notizie sono generiche o flussi senza conte",
+  "news_sym": "BTC-USD",
+  "chart": "Trend e movimento odierno ribassisti; prezzo vicino al minimo 20g, volumi 2,66x. RSI 12 segnala estensione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T04:47Z",
+  "utc": "2026-12-05T04:52Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
