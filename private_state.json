@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T16:29Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend EMA in salita e prezzo vicino ai massimi; il calo odierno è minimo, RSI 70 non conferma lo short.",
+  "utc": "2026-12-05T16:35Z",
+  "news": "2.3B liquidazioni in 1h spingono ribasso",
+  "news_sym": "BTC-USD",
+  "chart": "Prezzo vicino al minimo 20g, trend giù, oggi −6,54% e volumi 2,70×; RSI 11 segnala estensione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T16:29Z",
+  "utc": "2026-12-05T16:35Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
