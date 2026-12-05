@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T06:13Z",
+  "utc": "2026-12-05T06:18Z",
   "news": "Liquidazioni per 2,3 miliardi in un’ora indicano uno shock di leva; le altre notizie sono generiche o flussi senza conte",
   "news_sym": "BTC-USD",
-  "chart": "Prezzo vicino al minimo 20g; trend giù, calo odierno del 15,42% e volumi 2,66× la media.",
+  "chart": "Trend e giornata ribassisti, prezzo vicino al minimo 20g; volumi 2,68x. RSI 12 segnala ipervenduto.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T06:13Z",
+  "utc": "2026-12-05T06:18Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 49.3
   },
-  "skip": "risk: cooldown: ^VIX uscita 6.0h fa, cooldown 6h",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 74,
    "avg": -0.016,
    "total": -1.2,
    "wr": 50,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
