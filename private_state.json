@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T01:19Z",
-  "news": "Encryption warning triggers crypto market cap drop, likely bearish",
-  "news_sym": "BTC-USD",
-  "chart": "Prezzo vicino al minimo 20g, trend in calo e oggi -15,78%; volume 2,51x conferma la pressione.",
+  "utc": "2026-12-05T01:25Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend in salita; calo odierno minimo, prezzo vicino al massimo 20g; mancano dati sulla reazione alla notizia.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T01:19Z",
+  "utc": "2026-12-05T01:25Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 49.3
   },
-  "skip": "risk: cooldown: ^VIX uscita 1.1h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 1.2h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 74,
