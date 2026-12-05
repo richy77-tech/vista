@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T06:24Z",
-  "news": "Cyber breach spikes risk, USD safe‑haven demand",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend e range favoriscono il long, ma oggi è in lieve calo; RSI 70 e notizia non confermano.",
+  "utc": "2026-12-05T06:29Z",
+  "news": "Liquidazioni per 2,3 miliardi in un’ora indicano uno shock di leva; le altre notizie sono generiche o flussi senza conte",
+  "news_sym": "BTC-USD",
+  "chart": "Trend giù, giornata -15,24%, prezzo vicino al minimo 20g e volumi 2,71x; RSI 12 segnala eccesso, non inversione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T06:24Z",
+  "utc": "2026-12-05T06:29Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 49.3
   },
-  "skip": "^VIX: gia' aperta",
+  "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
    "n": 100,
-   "moved": 74,
+   "moved": 73,
    "avg": -0.016,
    "total": -1.2,
-   "wr": 50,
-   "open": 1
+   "wr": 51,
+   "open": 0
   }
  },
  "paused": false
