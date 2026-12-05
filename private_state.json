@@ -1,19 +1,19 @@
 {
- "last_brief": "2026-12-04",
+ "last_brief": "2026-12-05",
  "last_in": "2026-11-29T22:34:34Z",
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T06:56Z",
-  "news": "2.3B liquidazioni in 1h spingono ribasso",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, prezzo vicino al minimo 20g, RSI 13 e giornata -14.84%; volumi 2.67x.",
+  "utc": "2026-12-05T07:02Z",
+  "news": "Cyber‑hack on US agencies sparks risk‑off, USD likely to rise",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e range favoriscono il long, ma oggi è in lieve calo; RSI 70 e notizia non confermano.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T06:56Z",
+  "utc": "2026-12-05T07:02Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
