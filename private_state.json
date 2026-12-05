@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T11:04Z",
-  "news": "AI hack on US agencies spikes risk‑off, USD safe‑haven rise",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend e range favoriscono il long, ma oggi è in lieve calo; RSI 70 e notizia non confermano.",
+  "utc": "2026-12-05T11:10Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Prezzo in trend discendente, oggi -3,70%, RSI 12 e posizione al 7% del range; volumi 2,47x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T11:04Z",
+  "utc": "2026-12-05T11:10Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
