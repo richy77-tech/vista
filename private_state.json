@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T10:13Z",
-  "news": "Liquidazioni per 2,3 miliardi in un’ora indicano uno shock di leva; le altre notizie sono generiche o flussi senza conte",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, oggi -1,40%, prezzo al 12% del range e volumi 2,39x; RSI 12 segnala forte ipervenduto.",
+  "utc": "2026-12-05T10:19Z",
+  "news": "AI hack on US agencies spikes risk‑off, USD safe‑haven",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e range favoriscono il long, ma oggi è in lieve calo; RSI 70 e notizia non confermano.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T10:13Z",
+  "utc": "2026-12-05T10:19Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
