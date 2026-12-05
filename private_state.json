@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T08:45Z",
-  "news": "Liquidazioni per 2,3 miliardi in un’ora indicano uno shock di leva; le altre notizie sono generiche o flussi senza conte",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, ma oggi quasi invariato; RSI 13 e posizione al 14% indicano pressione già estesa, non confermano nuova spinta",
+  "utc": "2026-12-05T08:51Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend EMA in salita e prezzo vicino ai massimi; il calo odierno è minimo, RSI 70 non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T08:45Z",
+  "utc": "2026-12-05T08:51Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
