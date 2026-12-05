@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-05T10:30Z",
-  "news": "Liquidazioni per 2,3 miliardi in un’ora indicano uno shock di leva; le altre notizie sono generiche o flussi senza conte",
+  "utc": "2026-12-05T10:37Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "chart": "Trend giù, oggi −2,67%, vicino al minimo 20g; volumi 2,26× supportano la pressione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-05",
  "last_rules": {
-  "utc": "2026-12-05T10:30Z",
+  "utc": "2026-12-05T10:37Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
