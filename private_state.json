@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-06T15:48Z",
+  "utc": "2026-12-06T15:53Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend EMA giù, ma oggi +8,17% e prezzo sopra il massimo del giorno prima; RSI 23 non basta.",
+  "chart": "Trend ribassista e prezzo nel quartile basso, ma oggi sale 7.99%; RSI 23 non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-06",
  "last_rules": {
-  "utc": "2026-12-06T15:48Z",
+  "utc": "2026-12-06T15:53Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
