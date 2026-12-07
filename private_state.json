@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T13:10Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 41 e calo odierno; volumi a 0,26× non confermano la spinta rialzista.",
+  "utc": "2026-12-07T13:21Z",
+  "news": "notizie forti ma su asset non seguiti: TORNADO CASH (Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T13:10Z",
+  "utc": "2026-12-07T13:21Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 4.15,
+   "change": 4.71,
    "trend": "su",
-   "rsi": 50.7
+   "rsi": 50.9
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
