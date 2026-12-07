@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T06:30Z",
+  "utc": "2026-12-07T06:45Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo in trend rialzista, +0,04% oggi e al 90% del range; la tesi ribassista non è confermata.",
+  "chart": "Prezzo quasi invariato, trend su e posizione al 90%; nessun dato conferma pressione ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T06:30Z",
+  "utc": "2026-12-07T06:45Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 49.3
   },
-  "skip": "^VIX: gia' aperta",
+  "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
    "n": 100,
-   "moved": 70,
-   "avg": -0.017,
-   "total": -1.2,
-   "wr": 50,
-   "open": 1
+   "moved": 69,
+   "avg": -0.014,
+   "total": -1.0,
+   "wr": 51,
+   "open": 0
   }
  },
  "paused": false
