@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T12:29Z",
+  "utc": "2026-12-07T12:34Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend e RSI favoriscono il long, ma oggi il prezzo scende e quota sotto il minimo del giorno prima.",
+  "chart": "Trend su, ma oggi -0,24%; prezzo sotto il massimo a 20 giorni, senza conferma della spinta long.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T12:29Z",
+  "utc": "2026-12-07T12:34Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 3.28,
+   "change": 3.18,
    "trend": "su",
    "rsi": 50.4
   },
