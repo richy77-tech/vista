@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T20:21Z",
+  "utc": "2026-12-07T20:26Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend ribassista, ma oggi +2,47% e prezzo sopra il massimo del giorno precedente; RSI 26 non basta per confermare lo sho",
+  "chart": "Trend in discesa e RSI 26 favoriscono lo short, ma oggi sale 2,66%; reazione alla notizia non verificabile.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T20:21Z",
+  "utc": "2026-12-07T20:26Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 9.97,
+   "change": 9.04,
    "trend": "su",
-   "rsi": 52.6
+   "rsi": 52.3
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
