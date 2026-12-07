@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T10:25Z",
-  "news": "ETF assets down 21%; negative sentiment likely depresses BTC price",
+  "utc": "2026-12-07T10:31Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù, ma oggi +3,39% e prezzo sopra il massimo del giorno prima; RSI 27 non conferma lo short.",
+  "chart": "Trend in discesa, ma oggi +3,12% contraddice lo short; RSI 27 è già basso.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T10:26Z",
+  "utc": "2026-12-07T10:31Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 1.11,
+   "change": 0.74,
    "trend": "su",
-   "rsi": 49.7
+   "rsi": 49.5
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
