@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T21:42Z",
-  "news": "notizie forti ma su asset non seguiti: NVDA (Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Je) | BINANCE (Binance sotto pressione dalle principali autorità di regolamentazione ) | BITCOIN (BTC) (Bitcoin e minaccia crittografica: il consorzio di BlackRock, Strategy )",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-07T21:47Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Price rose 2.44% today, sits low in range, RSI oversold",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T21:42Z",
+  "utc": "2026-12-07T21:47Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
