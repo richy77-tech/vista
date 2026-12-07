@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T18:05Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend in discesa e prezzo nel 28% basso del range; RSI 26 e rialzo odierno non bastano a confermare.",
+  "utc": "2026-12-07T18:10Z",
+  "news": "notizie forti ma su asset non seguiti: BINANCE (Binance sotto pressione dalle principali autorità di regolamentazione ) | BITCOIN (BTC) (Bitcoin e minaccia crittografica: il consorzio di BlackRock, Strategy )",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T18:05Z",
+  "utc": "2026-12-07T18:10Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 13.01,
+   "change": 13.61,
    "trend": "su",
-   "rsi": 53.5
+   "rsi": 53.7
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
