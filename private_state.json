@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T05:22Z",
+  "utc": "2026-12-07T05:27Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend up, price near max, RSI high, today up",
+  "chart": "Uptrend, price near max, RSI 71, slight rise today",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T05:22Z",
+  "utc": "2026-12-07T05:27Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
