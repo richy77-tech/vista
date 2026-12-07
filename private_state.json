@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T01:55Z",
+  "utc": "2026-12-07T02:00Z",
   "news": "notizie forti ma su asset non seguiti: TORNADO CASH (Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says) | WTI CRUDE OIL (Crashed US F-16 was mistakenly shot down by American aircraft) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T01:55Z",
+  "utc": "2026-12-07T02:00Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 49.3
   },
-  "skip": "risk: cooldown: ^VIX uscita 1.7h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 1.8h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 70,
