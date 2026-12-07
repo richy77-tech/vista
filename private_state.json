@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T06:11Z",
+  "utc": "2026-12-07T06:17Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e variazione odierna positiva contrastano lo short; RSI 71 segnala forza, non inversione.",
+  "chart": "Trend su e variazione giornaliera positiva contraddicono lo short; RSI 71 non basta a invertirlo.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T06:11Z",
+  "utc": "2026-12-07T06:17Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 49.3
   },
-  "skip": "risk: cooldown: ^VIX uscita 6.0h fa, cooldown 6h",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 70,
    "avg": -0.017,
    "total": -1.2,
    "wr": 50,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
