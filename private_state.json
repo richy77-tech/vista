@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-07T13:32Z",
+  "utc": "2026-12-07T13:43Z",
   "news": "notizie forti ma su asset non seguiti: ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,12 +13,12 @@
  },
  "last_audit": "2026-12-07",
  "last_rules": {
-  "utc": "2026-12-07T13:32Z",
+  "utc": "2026-12-07T13:43Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 4.57,
+   "change": 4.61,
    "trend": "su",
    "rsi": 50.9
   },
