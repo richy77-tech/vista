@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T17:42Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, RSI 25, prezzo nel quarto inferiore del range e oggi -1,16%; volumi sotto media.",
+  "utc": "2026-12-08T17:48Z",
+  "news": "notizie forti ma su asset non seguiti: DEFI PLATFORMS (Crypto hacks nearly triple as AI reshapes the hunt for security flaws:) | KUCOIN (EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T17:42Z",
+  "utc": "2026-12-08T17:48Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 5.12,
+   "change": 5.09,
    "trend": "su",
-   "rsi": 61.5
+   "rsi": 61.4
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
