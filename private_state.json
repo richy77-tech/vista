@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T19:51Z",
-  "news": "notizie forti ma su asset non seguiti: NVIDIA (US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super) | DEFI PLATFORMS (Crypto hacks nearly triple as AI reshapes the hunt for security flaws:) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "utc": "2026-12-08T20:04Z",
+  "news": "notizie forti ma su asset non seguiti: DEFI PLATFORMS (Crypto hacks nearly triple as AI reshapes the hunt for security flaws:) | KUCOIN (EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
   "verdict": null,
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T19:51Z",
+  "utc": "2026-12-08T20:04Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 3.8,
+   "change": 3.48,
    "trend": "su",
-   "rsi": 60.3
+   "rsi": 60.0
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
