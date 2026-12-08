@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T00:38Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend in calo, ma oggi +1,36% e RSI 25 non confermano lo short; volumi nella media.",
+  "utc": "2026-12-08T00:46Z",
+  "news": "notizie forti ma su asset non seguiti: CYBERSECURITY STOCKS (AI encryption warnings prompt ‘panic and confusion’ in corporate Ameri) | NVDA (Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Je) | BITCOIN (BTC) (Bitcoin e minaccia crittografica: il consorzio di BlackRock, Strategy )",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T00:38Z",
+  "utc": "2026-12-08T00:46Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 51.8
   },
-  "skip": "risk: cooldown: ^VIX uscita 0.4h fa, cooldown 6h",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 68,
    "avg": -0.015,
    "total": -1.0,
-   "wr": 50,
-   "open": 0
+   "wr": 51,
+   "open": 1
   }
  },
  "paused": false
