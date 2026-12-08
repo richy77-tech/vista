@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T10:49Z",
-  "news": "notizie forti ma su asset non seguiti: NVDA (Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Je) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-08T10:54Z",
+  "news": "State Dept payment hack hurts USD confidence",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend su, RSI 67 e giornata positiva contraddicono lo short; mancano dati sulla reazione alla notizia.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T10:49Z",
+  "utc": "2026-12-08T10:54Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 4.49,
+   "change": 4.54,
    "trend": "su",
-   "rsi": 60.9
+   "rsi": 61.0
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
