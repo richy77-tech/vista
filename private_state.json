@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T19:06Z",
+  "utc": "2026-12-08T19:21Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
-  "chart": "Trend piatto, RSI 43 e volumi 0,30x; rialzo odierno modesto, prezzo a metà range.",
+  "chart": "Trend piatto, RSI 44 e volumi 0,31x; oggi positivo, ma il prezzo resta sotto il massimo precedente.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T19:06Z",
+  "utc": "2026-12-08T19:21Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 4.11,
+   "change": 3.94,
    "trend": "su",
-   "rsi": 60.6
+   "rsi": 60.4
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
