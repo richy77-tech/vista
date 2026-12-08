@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T08:35Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-08T08:40Z",
+  "news": "Hormuz attack spikes oil supply concerns",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 41 e variazione odierna positiva; volumi a 0.11x non confermano pressione ribassista.",
+  "chart": "Trend piatto, RSI 40 e prezzo nel 29% del range; rialzo odierno con volumi 0,12x non conferma la spinta.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T08:35Z",
+  "utc": "2026-12-08T08:40Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 3.31,
+   "change": 3.28,
    "trend": "su",
    "rsi": 59.8
   },
