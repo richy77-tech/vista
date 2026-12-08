@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T16:10Z",
+  "utc": "2026-12-08T16:16Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Prezzo in trend giù, RSI 25, giornata −2,11% e posizione al 23% del range; volumi sotto media.",
+  "chart": "Trend in discesa, giornata -2,09% e prezzo vicino al minimo 20g; RSI basso non basta a invalidare.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T16:10Z",
+  "utc": "2026-12-08T16:16Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 3.54,
+   "change": 3.6,
    "trend": "su",
    "rsi": 60.1
   },
