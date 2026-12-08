@@ -1,24 +1,5 @@
 {
- "open": {
-  "NG=F": {
-   "symbol": "NG=F",
-   "side": "long",
-   "entry": 3.5840001106262207,
-   "stop": 3.250892971243177,
-   "target": 4.250214389392308,
-   "atr": 0.2220714262553624,
-   "bars": 4,
-   "entry_ts": "2026-12-08T08:30+00:00",
-   "reason": "regole: trend su, movimento +3.08%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "su",
-    "rsi": 59.62798759057145,
-    "change": 3.0773687832115466
-   }
-  }
- },
+ "open": {},
  "closed": [
   {
    "symbol": "GC=F",
@@ -3011,6 +2992,28 @@
    "exit_ts": "2026-12-08T00:57+00:00",
    "exit_reason": "time",
    "r": 0.0
+  },
+  {
+   "symbol": "NG=F",
+   "side": "long",
+   "entry": 3.5840001106262207,
+   "stop": 3.250892971243177,
+   "target": 4.250214389392308,
+   "atr": 0.2220714262553624,
+   "bars": 5,
+   "entry_ts": "2026-12-08T08:30+00:00",
+   "reason": "regole: trend su, movimento +3.08%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 59.62798759057145,
+    "change": 3.0773687832115466
+   },
+   "exit": 3.5899999141693115,
+   "exit_ts": "2026-12-08T08:43+00:00",
+   "exit_reason": "time",
+   "r": 0.018
   }
  ]
 }
