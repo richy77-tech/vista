@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T11:15Z",
-  "news": "notizie forti ma su asset non seguiti: APECHAIN (ApeChain plans restart after $9.9M exploit and OpenAI security checks) | NVDA (Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Je) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-08T11:20Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "CL=F",
+  "chart": "Trend piatto, RSI 41 e volume 0,18x; il rialzo odierno non conferma la tesi.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T11:15Z",
+  "utc": "2026-12-08T11:20Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 4.52,
+   "change": 4.23,
    "trend": "su",
-   "rsi": 60.9
+   "rsi": 60.7
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
