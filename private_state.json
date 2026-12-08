@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T12:32Z",
+  "utc": "2026-12-08T12:37Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 41 e rialzo odierno contrastano con posizione al 30% del range e volumi 0,21x.",
+  "chart": "RSI 40, trend piatto, prezzo nel 29% del range; oggi positivo ma volumi 0.21x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T12:32Z",
+  "utc": "2026-12-08T12:37Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.67,
+   "change": 2.62,
    "trend": "su",
    "rsi": 59.2
   },
