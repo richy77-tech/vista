@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T10:54Z",
-  "news": "State Dept payment hack hurts USD confidence",
+  "utc": "2026-12-08T11:00Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, RSI 67 e giornata positiva contraddicono lo short; mancano dati sulla reazione alla notizia.",
+  "chart": "Trend su e variazione odierna positiva; RSI 67 e prezzo all’86% del range non confermano lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T10:54Z",
+  "utc": "2026-12-08T11:00Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 4.54,
+   "change": 4.63,
    "trend": "su",
    "rsi": 61.0
   },
