@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T19:21Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Trend piatto, RSI 44 e volumi 0,31x; oggi positivo, ma il prezzo resta sotto il massimo precedente.",
+  "utc": "2026-12-08T19:37Z",
+  "news": "notizie forti ma su asset non seguiti: NVIDIA (US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super) | DEFI PLATFORMS (Crypto hacks nearly triple as AI reshapes the hunt for security flaws:) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T19:21Z",
+  "utc": "2026-12-08T19:37Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 3.94,
+   "change": 3.91,
    "trend": "su",
    "rsi": 60.4
   },
