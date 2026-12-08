@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T09:34Z",
+  "utc": "2026-12-08T09:40Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, oggi +0,18% e volume 0,14×; RSI 39 e range basso non bastano a confermare lo short.",
+  "chart": "Trend piatto, oggi +0,33%; volumi 0,15× non confermano la spinta ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T09:34Z",
+  "utc": "2026-12-08T09:40Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 3.91,
+   "change": 3.83,
    "trend": "su",
-   "rsi": 60.4
+   "rsi": 60.3
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
