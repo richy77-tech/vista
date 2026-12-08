@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-08T08:19Z",
+  "utc": "2026-12-08T08:24Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, oggi +0,78% e prezzo sopra il minimo a 20 giorni; volumi molto bassi non confermano lo short.",
+  "chart": "Trend piatto e prezzo oggi +0,80% contraddicono lo short; volumi a 0,10x, RSI 41 non basta.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-08",
  "last_rules": {
-  "utc": "2026-12-08T08:19Z",
+  "utc": "2026-12-08T08:24Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
