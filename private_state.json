@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T04:09Z",
+  "utc": "2026-12-09T04:14Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, RSI 66 e posizione all’82%; variazione odierna nulla, nessuna conferma short.",
+  "chart": "Trend su, RSI 66 e prezzo all’82% del range; oggi variazione quasi nulla, senza spinta ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T04:09Z",
+  "utc": "2026-12-09T04:14Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
    "change": 0.36,
    "trend": "su",
-   "rsi": 64.8
+   "rsi": 64.7
   },
   "skip": "JPY=X: gia' aperta",
   "stats": {
