@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T07:18Z",
+  "utc": "2026-12-09T07:24Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, calo odierno modesto e volumi a 0.06x; RSI 40 e range basso non bastano.",
+  "chart": "Trend piatto, RSI 41 e variazione odierna positiva non confermano lo short; volumi molto bassi.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T07:18Z",
+  "utc": "2026-12-09T07:24Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.59,
+   "change": 0.6,
    "trend": "su",
    "rsi": 67.2
   },
-  "skip": "risk: cooldown: JPY=X uscita 3.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: JPY=X uscita 3.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
