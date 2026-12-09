@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T17:10Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend in discesa; rialzo odierno e RSI 36 non bastano a confermare, volumi sotto media.",
+  "utc": "2026-12-09T17:16Z",
+  "news": "Iran shutdown cuts demand, likely pushes crude lower",
+  "news_sym": "CL=F",
+  "chart": "Trend piatto, RSI 41 e calo odierno minimo; volumi a 0,46× non confermano la pressione ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T17:10Z",
+  "utc": "2026-12-09T17:16Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.52,
+   "change": 0.54,
    "trend": "su",
-   "rsi": 66.4
+   "rsi": 66.6
   },
   "skip": "JPY=X: quota giornaliera esaurita",
   "stats": {
