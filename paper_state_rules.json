@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "JPY=X": {
+   "symbol": "JPY=X",
+   "side": "long",
+   "entry": 161.2270050048828,
+   "stop": 159.95264325823103,
+   "target": 163.7757284981864,
+   "atr": 0.8495744977678571,
+   "bars": 0,
+   "entry_ts": "2026-12-09T14:00+00:00",
+   "reason": "regole: trend su, movimento +0.56%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 66.82318648181553,
+    "change": 0.5582193625554579
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",

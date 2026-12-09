@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T13:55Z",
+  "utc": "2026-12-09T14:00Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, RSI 63 e posizione nel range al 77%; oggi -0,14% non basta a confermare lo short.",
+  "chart": "Trend in salita, RSI 63 e posizione alta nel range; calo odierno lieve, volumi non disponibili.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T13:55Z",
+  "utc": "2026-12-09T14:00Z",
   "pick": {
-   "sym": "^VIX",
+   "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.82,
+   "change": 0.56,
    "trend": "su",
-   "rsi": 49.7
+   "rsi": 66.8
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.2h fa, cooldown 6h",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": -0.014,
    "total": -1.0,
    "wr": 50,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
