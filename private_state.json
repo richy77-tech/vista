@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T11:44Z",
-  "news": "Attack and sanctions raise oil supply risk, likely boosting prices",
+  "utc": "2026-12-09T11:49Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 41 e variazione odierna negativa; volumi molto sotto la media.",
+  "chart": "Prezzo e RSI deboli, ma trend piatto; calo odierno modesto e volumi a 0.16x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T11:44Z",
+  "utc": "2026-12-09T11:49Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 3.34,
+   "change": 3.66,
    "trend": "su",
-   "rsi": 50.6
+   "rsi": 50.8
   },
-  "skip": "risk: cooldown: ^VIX uscita 3.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 3.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
