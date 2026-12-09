@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T17:22Z",
+  "utc": "2026-12-09T17:41Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "regola: trend o movimento non confermano",
+  "chart": "Prezzo sopra il massimo precedente e giornata positiva, ma trend ribassista, RSI 36 e volumi sotto media non confermano ",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T17:22Z",
+  "utc": "2026-12-09T17:41Z",
   "pick": {
-   "sym": "JPY=X",
+   "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 0.55,
+   "change": 1.5,
    "trend": "su",
-   "rsi": 66.7
+   "rsi": 61.7
   },
-  "skip": "JPY=X: quota giornaliera esaurita",
+  "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 72,
