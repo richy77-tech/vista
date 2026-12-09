@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T07:08Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-09T07:13Z",
+  "news": "Iran sanctions and Houthi strike raise supply risk, bullish for crude",
   "news_sym": "CL=F",
-  "chart": "Prezzo sotto metà range e RSI 40, ma trend piatto e volumi a 0.05x non confermano lo short.",
+  "chart": "Trend piatto, RSI 40 e variazione negativa; volumi molto bassi non confermano la tesi long.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T07:08Z",
+  "utc": "2026-12-09T07:13Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.6,
+   "change": 0.59,
    "trend": "su",
-   "rsi": 67.2
+   "rsi": 67.1
   },
   "skip": "risk: cooldown: JPY=X uscita 2.9h fa, cooldown 6h",
   "stats": {
