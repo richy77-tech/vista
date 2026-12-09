@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T08:34Z",
+  "utc": "2026-12-09T08:39Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, prezzo oggi +0,69% e volumi 0,09x; la tesi short non è confermata.",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T08:34Z",
+  "utc": "2026-12-09T08:40Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 3.85,
+   "change": 4.35,
    "trend": "su",
-   "rsi": 50.8
+   "rsi": 51.0
   },
   "skip": "^VIX: gia' aperta",
   "stats": {
