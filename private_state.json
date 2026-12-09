@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T21:06Z",
+  "utc": "2026-12-09T21:11Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Trend in discesa, ma oggi +6.09% contraddice lo short; RSI 34 non basta a confermarlo.",
+  "chart": "Trend in discesa, ma oggi +6,23% contraddice lo short; volumi sotto media e RSI 34 non bastano.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T21:06Z",
+  "utc": "2026-12-09T21:11Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.27,
+   "change": 2.44,
    "trend": "su",
-   "rsi": 62.4
+   "rsi": 62.6
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
