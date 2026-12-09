@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T14:21Z",
+  "utc": "2026-12-09T14:33Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 42 e prezzo sopra il minimo; oggi +0,69% contraddice lo short, volumi 0,25x.",
+  "chart": "Trend piatto, prezzo sopra il minimo e oggi +0,69%; volumi ridotti non confermano pressione ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T14:21Z",
+  "utc": "2026-12-09T14:33Z",
   "pick": {
-   "sym": "^VIX",
+   "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.6,
+   "change": 0.57,
    "trend": "su",
-   "rsi": 49.6
+   "rsi": 66.9
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.6h fa, cooldown 6h",
+  "skip": "JPY=X: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 72,

@@ -15524,3 +15524,5 @@
 {"ts": "2026-12-09T14:16Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.58, "trend": "su", "rsi": 67.1}, "skip": "JPY=X: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-09T14:18Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.58, "trend": "su", "rsi": 67.0}, "skip": "JPY=X: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-09T14:21Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 0.6, "trend": "su", "rsi": 49.6}, "skip": "risk: cooldown: ^VIX uscita 5.6h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.6h fa, cooldown 6h"}
+{"ts": "2026-12-09T14:30Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.55, "trend": "su", "rsi": 66.7}, "skip": "JPY=X: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-09T14:33Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.57, "trend": "su", "rsi": 66.9}, "skip": "JPY=X: quota giornaliera esaurita", "risk": null}
