@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T11:33Z",
+  "utc": "2026-12-09T11:39Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Prezzo quasi invariato, trend piatto e volumi 0.16x; RSI 41 e range basso non bastano a confermare lo short.",
+  "chart": "Prezzo nel 30% basso del range, ma trend piatto e calo odierno minimo; volumi 0.16x.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T11:33Z",
+  "utc": "2026-12-09T11:39Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 3.66,
+   "change": 3.57,
    "trend": "su",
-   "rsi": 50.8
+   "rsi": 50.7
   },
-  "skip": "risk: cooldown: ^VIX uscita 2.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 2.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
