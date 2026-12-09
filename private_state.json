@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T19:10Z",
+  "utc": "2026-12-09T19:23Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "regola: trend o movimento non confermano",
+  "news_sym": "BTC-USD",
+  "chart": "Trend in discesa, ma oggi +5,10% contraddice lo short; RSI 33 e volumi 0,71x non confermano.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T19:10Z",
+  "utc": "2026-12-09T19:23Z",
   "pick": {
-   "sym": "NG=F",
+   "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 1.44,
+   "change": 2.02,
    "trend": "su",
-   "rsi": 61.7
+   "rsi": 50.2
   },
-  "skip": "NG=F: quota giornaliera esaurita",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": -0.006,
    "total": -0.4,
    "wr": 53,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
