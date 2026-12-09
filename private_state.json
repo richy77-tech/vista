@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T07:51Z",
-  "news": "Houthi strike and US Iran sanctions raise oil supply risk",
+  "utc": "2026-12-09T07:56Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 42 e volumi 0.07x non confermano il long; oggi +0.51%.",
+  "chart": "Trend piatto, RSI 42 e variazione odierna positiva contrastano lo short; volumi molto bassi.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T07:51Z",
+  "utc": "2026-12-09T07:56Z",
   "pick": {
    "sym": "JPY=X",
    "side": "long",
    "rr": 2.0,
-   "change": 0.55,
+   "change": 0.53,
    "trend": "su",
-   "rsi": 66.7
+   "rsi": 66.5
   },
-  "skip": "risk: cooldown: JPY=X uscita 3.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: JPY=X uscita 3.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
