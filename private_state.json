@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T10:54Z",
+  "utc": "2026-12-09T10:59Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "CL=F",
-  "chart": "RSI 41 e range basso favoriscono short, ma trend piatto, calo minimo e volumi 0.15x non confermano.",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T10:54Z",
+  "utc": "2026-12-09T10:59Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 5.18,
+   "change": 5.08,
    "trend": "su",
    "rsi": 51.3
   },
