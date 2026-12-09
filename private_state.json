@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T10:38Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-09T10:43Z",
+  "news": "US sanctions tighten oil supply, bullish for crude",
   "news_sym": "CL=F",
-  "chart": "Trend piatto, calo odierno contenuto e volumi 0,14x; la notizia da sola non conferma lo short.",
+  "chart": "Trend piatto, RSI 40, oggi -0.29%; volume 0.14x non conferma la spinta rialzista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T10:38Z",
+  "utc": "2026-12-09T10:43Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 5.08,
+   "change": 5.04,
    "trend": "su",
-   "rsi": 51.3
+   "rsi": 51.2
   },
-  "skip": "risk: cooldown: ^VIX uscita 1.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 2.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
