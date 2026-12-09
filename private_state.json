@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T14:43Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend in salita, RSI 63 e posizione al 77%; calo odierno lieve, volumi non disponibili.",
+  "utc": "2026-12-09T14:48Z",
+  "news": "Iran shutdown cuts supply, pushes crude higher",
+  "news_sym": "CL=F",
+  "chart": "Oggi +1,18%, ma trend piatto, RSI 43 e volumi 0,28x non confermano; la notizia da sola non basta.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T14:43Z",
+  "utc": "2026-12-09T14:48Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 1.14,
+   "change": 1.36,
    "trend": "su",
-   "rsi": 61.4
+   "rsi": 61.6
   },
-  "skip": "NG=F: gia' aperta",
+  "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 72,
-   "avg": -0.007,
-   "total": -0.5,
-   "wr": 51,
-   "open": 1
+   "avg": -0.006,
+   "total": -0.4,
+   "wr": 53,
+   "open": 0
   }
  },
  "paused": false
