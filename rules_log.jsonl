@@ -15336,3 +15336,5 @@
 {"ts": "2026-12-09T03:59Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-09T04:01Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-09T04:04Z", "kind": "open", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.35, "trend": "su", "rsi": 64.7}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.59R"}
+{"ts": "2026-12-09T04:06Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.36, "trend": "su", "rsi": 64.8}, "skip": "JPY=X: gia' aperta", "risk": null}
+{"ts": "2026-12-09T04:09Z", "kind": "skip", "pick": {"sym": "JPY=X", "side": "long", "rr": 2.0, "change": 0.36, "trend": "su", "rsi": 64.8}, "skip": "JPY=X: gia' aperta", "risk": null}
