@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T15:15Z",
-  "news": "Iran shutdown cuts oil supply, bullish for crude",
-  "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 43 e volumi 0,32x non confermano; oggi positivo, ma la spinta non è sostenuta.",
+  "utc": "2026-12-09T15:20Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend su e prezzo vicino al massimo del range; il calo odierno è lieve e non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T15:15Z",
+  "utc": "2026-12-09T15:20Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 1.14,
+   "change": 1.08,
    "trend": "su",
-   "rsi": 61.4
+   "rsi": 61.3
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
