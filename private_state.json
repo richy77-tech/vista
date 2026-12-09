@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T17:47Z",
+  "utc": "2026-12-09T17:52Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "Prezzo sopra il massimo precedente e oggi +7,11%, ma trend ribassista, RSI 35 e volumi sotto media non confermano.",
+  "chart": "Trend giù; RSI 36 e volumi 0.72x non confermano il rialzo, nonostante oggi +7.34%.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T17:47Z",
+  "utc": "2026-12-09T17:52Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 1.77,
+   "change": 1.75,
    "trend": "su",
    "rsi": 62.0
   },
