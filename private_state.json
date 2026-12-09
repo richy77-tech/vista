@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-09T05:00Z",
+  "utc": "2026-12-09T05:06Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e variazione odierna positiva; prezzo nell’85% del range, senza conferma ribassista.",
+  "chart": "Trend rialzista, RSI 66 e variazione giornaliera positiva contraddicono lo short; posizione all’85% del range.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-09",
  "last_rules": {
-  "utc": "2026-12-09T05:00Z",
+  "utc": "2026-12-09T05:06Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 60.2
   },
-  "skip": "risk: cooldown: NG=F uscita 4.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: NG=F uscita 4.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
