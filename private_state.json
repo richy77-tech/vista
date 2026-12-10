@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T20:42Z",
+  "utc": "2026-12-10T20:47Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
-  "chart": "Prezzo sotto il minimo precedente, giornata -2,59%, vicino al minimo a 20 giorni; volume 0,42x attenua la conferma.",
+  "chart": "Prezzo giù del 2,69%, vicino al minimo a 20 giorni; RSI 36 e volume sotto media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T20:42Z",
+  "utc": "2026-12-10T20:47Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 25.95,
+   "change": 24.7,
    "trend": "su",
-   "rsi": 56.0
+   "rsi": 55.6
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
