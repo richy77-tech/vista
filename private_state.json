@@ -4,25 +4,18 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T06:36Z",
+  "utc": "2026-12-10T06:49Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "CL=F",
-  "chart": "Trend piatto, RSI 41 e variazione odierna positiva; volumi molto bassi non confermano la spinta ribassista.",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e RSI sono rialzisti; il calo odierno è minimo e il prezzo resta nel 73% del range.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T06:36Z",
-  "pick": {
-   "sym": "NG=F",
-   "side": "long",
-   "rr": 2.0,
-   "change": 0.41,
-   "trend": "su",
-   "rsi": 61.8
-  },
-  "skip": "NG=F: quota giornaliera esaurita",
+  "utc": "2026-12-10T06:49Z",
+  "pick": null,
+  "skip": "nessun asset con trend e movimento concordi",
   "stats": {
    "n": 100,
    "moved": 72,
