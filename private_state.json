@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T20:31Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-10T20:36Z",
+  "news": "Fed signals more hikes, equities likely to drop",
   "news_sym": "^GSPC",
-  "chart": "Prezzo vicino al minimo 20g, oggi -2,68%, RSI 36; trend piatto e volumi 0,41x limitano la conferma.",
+  "chart": "Prezzo vicino al minimo 20g, giornata -2,62%; trend piatto, RSI 36 e volumi deboli.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T20:31Z",
+  "utc": "2026-12-10T20:36Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 24.99,
+   "change": 25.33,
    "trend": "su",
-   "rsi": 55.7
+   "rsi": 55.8
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
