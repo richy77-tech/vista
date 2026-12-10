@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T20:52Z",
-  "news": "Fed signals more hikes, surprise, dollar likely to rally",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend e giornata rialzisti, ma prezzo al 99% del range e RSI 73; la notizia non è confermata da dati successivi.",
+  "utc": "2026-12-10T20:58Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "^GSPC",
+  "chart": "Prezzo e variazione favoriscono lo short, ma il trend è piatto e i volumi sono bassi.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T20:52Z",
+  "utc": "2026-12-10T20:58Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 23.49,
+   "change": 23.11,
    "trend": "su",
-   "rsi": 55.3
+   "rsi": 55.2
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
