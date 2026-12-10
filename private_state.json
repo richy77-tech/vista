@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T16:09Z",
-  "news": "Fed signals further hikes, surprising, equities expected to fall",
+  "utc": "2026-12-10T16:14Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
-  "chart": "Prezzo sotto il minimo precedente e variazione negativa, ma trend piatto e volumi a 0,16x non confermano lo short.",
+  "chart": "Prezzo e variazione sostengono lo short, ma trend piatto e volumi a 0,17x non confermano.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T16:09Z",
+  "utc": "2026-12-10T16:14Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 8.97,
+   "change": 13.51,
    "trend": "su",
-   "rsi": 50.9
+   "rsi": 52.3
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
