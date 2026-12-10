@@ -15932,3 +15932,5 @@
 {"ts": "2026-12-10T13:21Z", "kind": "skip", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 4.66, "trend": "su", "rsi": 65.7}, "skip": "NG=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-10T13:24Z", "kind": "skip", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 4.69, "trend": "su", "rsi": 65.7}, "skip": "NG=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-10T13:27Z", "kind": "skip", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 4.66, "trend": "su", "rsi": 65.7}, "skip": "NG=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-10T13:37Z", "kind": "skip", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 4.58, "trend": "su", "rsi": 65.7}, "skip": "NG=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-10T13:39Z", "kind": "open", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -4.63, "trend": "giu", "rsi": 31.6}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.37R"}
