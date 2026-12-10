@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T17:37Z",
+  "utc": "2026-12-10T17:42Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e giornata positiva contraddicono lo short; RSI 71 e range al 95% non bastano.",
+  "news_sym": "BTC-USD",
+  "chart": "Trend giù e giornata -5,78% confermano lo short; prezzo vicino al minimo di ieri, RSI 31 e volumi sotto media limitano l",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T17:37Z",
+  "utc": "2026-12-10T17:43Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 17.66,
+   "change": 17.95,
    "trend": "su",
-   "rsi": 53.6
+   "rsi": 53.7
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
