@@ -1,28 +1,35 @@
 {
- "last_brief": "2026-12-09",
+ "last_brief": "2026-12-10",
  "last_in": "2026-12-08T09:49:05Z",
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T06:59Z",
+  "utc": "2026-12-10T07:06Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend in salita; variazione odierna quasi nulla, prezzo nel 73% del range 20g. Reazione alla notizia non verificabile.",
+  "chart": "Trend e RSI sono rialzisti; il calo odierno è minimo e il prezzo resta nel 73% del range.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T06:59Z",
-  "pick": null,
-  "skip": "nessun asset con trend e movimento concordi",
+  "utc": "2026-12-10T07:06Z",
+  "pick": {
+   "sym": "BTC-USD",
+   "side": "short",
+   "rr": 2.0,
+   "change": -3.18,
+   "trend": "giu",
+   "rsi": 32.5
+  },
+  "skip": "BTC-USD: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": -0.006,
    "total": -0.4,
    "wr": 53,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
