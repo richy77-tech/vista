@@ -15846,3 +15846,5 @@
 {"ts": "2026-12-10T08:29Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -4.3, "trend": "giu", "rsi": 31.8}, "skip": "risk: cooldown: BTC-USD uscita 1.2h fa, cooldown 6h", "risk": "cooldown: BTC-USD uscita 1.2h fa, cooldown 6h"}
 {"ts": "2026-12-10T08:32Z", "kind": "open", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 4.73, "trend": "su", "rsi": 49.4}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.39R"}
 {"ts": "2026-12-10T08:34Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 4.49, "trend": "su", "rsi": 49.3}, "skip": "^VIX: gia' aperta", "risk": null}
+{"ts": "2026-12-10T08:37Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -4.52, "trend": "giu", "rsi": 31.6}, "skip": "risk: cooldown: BTC-USD uscita 1.3h fa, cooldown 6h", "risk": "cooldown: BTC-USD uscita 1.3h fa, cooldown 6h"}
+{"ts": "2026-12-10T08:40Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 5.07, "trend": "su", "rsi": 49.5}, "skip": "^VIX: gia' aperta", "risk": null}
