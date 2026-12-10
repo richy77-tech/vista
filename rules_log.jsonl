@@ -16038,3 +16038,5 @@
 {"ts": "2026-12-10T19:51Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 21.56, "trend": "su", "rsi": 54.8}, "skip": "^VIX: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-10T20:00Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 23.49, "trend": "su", "rsi": 55.3}, "skip": "^VIX: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-10T20:03Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 23.06, "trend": "su", "rsi": 55.2}, "skip": "^VIX: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-10T20:12Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 23.97, "trend": "su", "rsi": 55.4}, "skip": "^VIX: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-10T20:14Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 24.7, "trend": "su", "rsi": 55.6}, "skip": "^VIX: quota giornaliera esaurita", "risk": null}

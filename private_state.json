@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T20:02Z",
-  "news": "La Fed segnala ulteriori rialzi: potenziale sorpresa restrittiva, ma manca conferma della reazione successiva.",
+  "utc": "2026-12-10T20:14Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
-  "chart": "Prezzo sotto i livelli di ieri, giornata -2,63%, RSI 36 e posizione bassa nel range; trend piatto.",
+  "chart": "Trend piatto, prezzo vicino al minimo 20g, oggi -2,72%; volumi bassi indeboliscono la conferma.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T20:03Z",
+  "utc": "2026-12-10T20:14Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 23.06,
+   "change": 24.7,
    "trend": "su",
-   "rsi": 55.2
+   "rsi": 55.6
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
