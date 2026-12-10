@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "NG=F": {
+   "symbol": "NG=F",
+   "side": "long",
+   "entry": 3.688999891281128,
+   "stop": 3.3667141624859402,
+   "target": 4.333571348871503,
+   "atr": 0.21485715253012522,
+   "bars": 0,
+   "entry_ts": "2026-12-10T00:01+00:00",
+   "reason": "regole: trend su, movimento +2.27%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 62.44088274724598,
+    "change": 2.273351155788062
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
