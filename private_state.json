@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T13:03Z",
+  "utc": "2026-12-10T13:16Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, oggi -4,25%, RSI 32 e prezzo nella fascia bassa del range; volumi sotto media.",
+  "news_sym": "ETH-USD",
+  "chart": "Trend in discesa, RSI 35, giornata -2,22%; prezzo sotto il massimo di ieri e volumi inferiori alla media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T13:03Z",
+  "utc": "2026-12-10T13:16Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 4.52,
+   "change": 4.3,
    "trend": "su",
-   "rsi": 65.6
+   "rsi": 65.4
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
