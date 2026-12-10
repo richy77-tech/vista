@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T04:25Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-10T04:30Z",
+  "news": "Fed hike surprise lifts USD index",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, RSI 64 e prezzo a +74% del range; oggi invariato, senza spinta ribassista.",
+  "chart": "Trend e posizione nel range sono favorevoli, ma oggi +0,04% non conferma la spinta; prezzo sotto i massimi recenti.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T04:25Z",
+  "utc": "2026-12-10T04:30Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 0.85,
+   "change": 0.69,
    "trend": "su",
-   "rsi": 62.2
+   "rsi": 62.1
   },
-  "skip": "risk: cooldown: NG=F uscita 4.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: NG=F uscita 4.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
