@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T08:45Z",
-  "news": "Unexpected rate hike strengthens USD, pushing Dollar Index higher",
+  "utc": "2026-12-10T08:50Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend e movimento odierno favoriscono il long, ma il prezzo è sotto il massimo a 20 giorni e i volumi mancano.",
+  "chart": "Trend in salita e oggi +0,29% contraddicono lo short; RSI 68 segnala forza, senza confermare inversione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T08:45Z",
+  "utc": "2026-12-10T08:50Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 5.45,
+   "change": 5.93,
    "trend": "su",
-   "rsi": 49.7
+   "rsi": 49.8
   },
-  "skip": "risk: cooldown: ^VIX uscita 0.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 0.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 73,
