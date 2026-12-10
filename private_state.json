@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T14:31Z",
+  "utc": "2026-12-10T14:37Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "Trend in discesa, RSI neutro e oggi lievemente negativo; volumi sotto media non confermano la tesi long.",
+  "chart": "Trend in calo, RSI neutrale e volumi dimezzati; rialzo odierno modesto, senza conferma.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T14:31Z",
+  "utc": "2026-12-10T14:37Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 6.9,
+   "change": 6.61,
    "trend": "su",
-   "rsi": 50.2
+   "rsi": 50.1
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 5.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 73,
