@@ -15940,3 +15940,5 @@
 {"ts": "2026-12-10T13:50Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -4.95, "trend": "giu", "rsi": 31.4}, "skip": "BTC-USD: gia' aperta", "risk": null}
 {"ts": "2026-12-10T13:53Z", "kind": "skip", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 5.02, "trend": "su", "rsi": 66.0}, "skip": "NG=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-10T13:56Z", "kind": "skip", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 5.18, "trend": "su", "rsi": 66.1}, "skip": "NG=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-10T14:05Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 5.6, "trend": "su", "rsi": 49.7}, "skip": "risk: cooldown: ^VIX uscita 5.3h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.3h fa, cooldown 6h"}
+{"ts": "2026-12-10T14:07Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 5.84, "trend": "su", "rsi": 49.8}, "skip": "risk: cooldown: ^VIX uscita 5.4h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.4h fa, cooldown 6h"}
