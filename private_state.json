@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T08:17Z",
-  "news": "La Fed alza i tassi e segnala ulteriori rialzi: sorpresa restrittiva, sostegno al dollaro.",
+  "utc": "2026-12-10T08:29Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend e giornata positivi, ma prezzo sotto i massimi a 20 giorni; reazione alla notizia non verificabile.",
+  "chart": "Trend rialzista, RSI 67 e variazione odierna positiva contraddicono lo short; la notizia non è quantificata.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T08:17Z",
+  "utc": "2026-12-10T08:29Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -4.36,
+   "change": -4.3,
    "trend": "giu",
-   "rsi": 31.7
+   "rsi": 31.8
   },
-  "skip": "risk: cooldown: BTC-USD uscita 1.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 1.2h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
