@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T00:01Z",
-  "news": "Fed hike boosts USD expectations",
+  "utc": "2026-12-10T00:06Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend e RSI favorevoli, ma oggi -0,15%; posizione e livelli non confermano la spinta long.",
+  "chart": "Trend su, RSI 63 e prezzo nel 77% del range; calo odierno modesto e insufficiente a confermare lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T00:01Z",
+  "utc": "2026-12-10T00:06Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.27,
+   "change": 2.33,
    "trend": "su",
-   "rsi": 62.4
+   "rsi": 62.5
   },
-  "skip": null,
+  "skip": "NG=F: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 72,
