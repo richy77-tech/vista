@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T10:32Z",
+  "utc": "2026-12-10T10:44Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend rialzista, RSI 66 e variazione odierna positiva contrastano la tesi short; volumi non disponibili.",
+  "news_sym": "ETH-USD",
+  "chart": "Trend giù e oggi -3,03% contraddicono il long; RSI 34 e posizione al 37% non confermano inversione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T10:32Z",
+  "utc": "2026-12-10T10:44Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -5.09,
+   "change": -5.17,
    "trend": "giu",
-   "rsi": 31.3
+   "rsi": 31.2
   },
-  "skip": "risk: cooldown: BTC-USD uscita 3.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 3.4h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 73,
