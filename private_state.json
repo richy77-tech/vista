@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T06:29Z",
-  "news": "Un rialzo Fed con proiezioni hawkish sostiene il dollaro, salvo aspettative già incorporate.",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e RSI 65, ma oggi invariato; reazione alla notizia non verificabile.",
+  "utc": "2026-12-10T06:36Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "CL=F",
+  "chart": "Trend piatto, RSI 41 e variazione odierna positiva; volumi molto bassi non confermano la spinta ribassista.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T06:29Z",
+  "utc": "2026-12-10T06:36Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 0.66,
+   "change": 0.41,
    "trend": "su",
-   "rsi": 62.1
+   "rsi": 61.8
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
