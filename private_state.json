@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T06:12Z",
-  "news": "Un rialzo Fed con proiezioni hawkish sostiene il dollaro, salvo aspettative già incorporate.",
-  "news_sym": "DX-Y.NYB",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-10T06:17Z",
+  "news": "China demand drop, war shock lowers oil prices",
+  "news_sym": "CL=F",
+  "chart": "Trend piatto, RSI 40 e variazione quasi nulla non confermano lo short; volumi molto bassi.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T06:12Z",
+  "utc": "2026-12-10T06:17Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 0.9,
+   "change": 0.71,
    "trend": "su",
-   "rsi": 62.3
+   "rsi": 62.1
   },
-  "skip": "risk: cooldown: NG=F uscita 6.0h fa, cooldown 6h",
+  "skip": "NG=F: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": -0.006,
    "total": -0.4,
    "wr": 53,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
