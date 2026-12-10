@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T01:20Z",
+  "utc": "2026-12-10T01:26Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, RSI 64 e prezzo al 79% del range; il calo odierno è minimo. Volumi non disponibili.",
+  "chart": "Trend su e posizione al 77% del range; il calo odierno dello 0,13% è modesto.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T01:20Z",
+  "utc": "2026-12-10T01:26Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.13,
+   "change": 2.02,
    "trend": "su",
-   "rsi": 62.3
+   "rsi": 62.2
   },
-  "skip": "risk: cooldown: NG=F uscita 1.1h fa, cooldown 6h",
+  "skip": "risk: cooldown: NG=F uscita 1.2h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
