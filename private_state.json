@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T14:07Z",
-  "news": "Powell indica più rialzi dei tassi: sorpresa restrittiva per il dollaro, salvo contesto e reazione del mercato.",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo in trend su, oggi +0.32% e all’87% del range; la tesi short contrasta i dati.",
+  "utc": "2026-12-10T14:19Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "GC=F",
+  "chart": "Trend giù, RSI neutro e oggi quasi invariato; volumi sotto media non confermano la spinta long.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T14:07Z",
+  "utc": "2026-12-10T14:19Z",
   "pick": {
-   "sym": "^VIX",
+   "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 5.84,
+   "change": 5.78,
    "trend": "su",
-   "rsi": 49.8
+   "rsi": 66.6
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.4h fa, cooldown 6h",
+  "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 73,
