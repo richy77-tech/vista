@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T20:14Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Trend piatto, prezzo vicino al minimo 20g, oggi -2,72%; volumi bassi indeboliscono la conferma.",
+  "utc": "2026-12-10T20:20Z",
+  "news": "Fed signals further rate hikes boost dollar",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e rialzo odierno sostengono il long, ma prezzo sul massimo ventennale e RSI 73 aumentano il rischio d’inseguimento",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T20:14Z",
+  "utc": "2026-12-10T20:20Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 24.7,
+   "change": 24.65,
    "trend": "su",
    "rsi": 55.6
   },
