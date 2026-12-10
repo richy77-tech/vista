@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T19:17Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-10T19:22Z",
+  "news": "Fed hints more hikes, dollar spikes, equities slide",
   "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo in trend su, +0,85% oggi e al 100% del range; i numeri smentiscono la tesi short.",
+  "chart": "Trend e giornata sostengono il long, ma RSI 72 e prezzo sul massimo 20g segnalano estensione.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T19:17Z",
+  "utc": "2026-12-10T19:22Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 25.42,
+   "change": 24.51,
    "trend": "su",
-   "rsi": 55.8
+   "rsi": 55.6
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
