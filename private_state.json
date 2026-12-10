@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T22:02Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Prezzo sotto il minimo precedente, vicino al minimo 20g; oggi -2.91%, RSI 36. Volumi sotto media.",
+  "utc": "2026-12-10T22:07Z",
+  "news": "Fed signals further hikes, surprising, pushes dollar higher",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e giornata rialzisti, ma RSI 73 e prezzo al 97% del range riducono la conferma; reazione alla notizia non verifica",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-10",
  "last_rules": {
-  "utc": "2026-12-10T22:02Z",
+  "utc": "2026-12-10T22:07Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
