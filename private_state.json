@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T13:33Z",
-  "news": "notizie forti ma su asset non seguiti: WALMART (Investors hiding in Walmart, Apple and Costco could be walking into a ) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "utc": "2026-12-11T13:39Z",
+  "news": "notizie forti ma su asset non seguiti: CORCEPT THERAPEUTICS (CRBP) (Corcept stock surges 30% following FDA review extension for Relacorila) | WALMART (Investors hiding in Walmart, Apple and Costco could be walking into a ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
   "verdict": null,
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T13:33Z",
+  "utc": "2026-12-11T13:39Z",
   "pick": {
-   "sym": "NG=F",
-   "side": "long",
+   "sym": "GBPUSD=X",
+   "side": "short",
    "rr": 2.0,
-   "change": 1.01,
-   "trend": "su",
-   "rsi": 69.7
+   "change": -0.79,
+   "trend": "giu",
+   "rsi": 32.7
   },
-  "skip": "risk: cooldown: NG=F uscita 2.7h fa, cooldown 6h",
+  "skip": "risk: cooldown: GBPUSD=X uscita 2.8h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 71,
