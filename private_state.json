@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T21:20Z",
+  "utc": "2026-12-11T21:25Z",
   "news": "notizie forti ma su asset non seguiti: PASSPORT SCANS (Border cybersecurity flaws exposed passport data of Sam Altman, Bill G) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T21:20Z",
+  "utc": "2026-12-11T21:25Z",
   "pick": {
-   "sym": "NG=F",
-   "side": "long",
+   "sym": "GBPUSD=X",
+   "side": "short",
    "rr": 2.0,
-   "change": 1.03,
-   "trend": "su",
-   "rsi": 69.7
+   "change": -1.01,
+   "trend": "giu",
+   "rsi": 31.1
   },
-  "skip": "NG=F: quota giornaliera esaurita",
+  "skip": "GBPUSD=X: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 72,
