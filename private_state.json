@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T05:59Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e prezzo a +0,13% dal massimo 20g; il calo odierno è minimo e non conferma lo short.",
+  "utc": "2026-12-11T06:14Z",
+  "news": "notizie forti ma su asset non seguiti: TAIWAN WEIGHTED INDEX (Why is Taiwan Weighted index crashing today?) | JAPANESE YEN (Asian markets fall on fears of further US rate rises) | US EQUITIES (Donald Trump accusa la Fed per un colpo da 2.300 miliardi di dollari a)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T05:59Z",
+  "utc": "2026-12-11T06:14Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 56.1
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.8h fa, cooldown 6h",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": -0.002,
    "total": -0.2,
    "wr": 54,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
