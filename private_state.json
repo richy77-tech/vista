@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T02:00Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Prezzo sotto il minimo precedente, vicino al minimo 20g; oggi -2.91%, RSI 36. Volumi sotto media.",
+  "utc": "2026-12-11T02:05Z",
+  "news": "Fed signals more hikes, dollar spikes",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend e giornata rialzisti, ma RSI 72 e prezzo al 97% del range; reazione alla notizia non verificabile.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T02:00Z",
+  "utc": "2026-12-11T02:05Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 56.1
   },
-  "skip": "risk: cooldown: ^VIX uscita 1.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 1.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
