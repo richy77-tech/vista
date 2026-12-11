@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T17:16Z",
+  "utc": "2026-12-11T17:21Z",
   "news": "notizie forti ma su asset non seguiti: UBER (How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duop) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T17:16Z",
+  "utc": "2026-12-11T17:21Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -1.06,
+   "change": -1.09,
    "trend": "giu",
-   "rsi": 30.7
+   "rsi": 30.5
   },
-  "skip": "GBPUSD=X: gia' aperta",
+  "skip": "GBPUSD=X: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 72,
-   "avg": 0.007,
-   "total": 0.5,
-   "wr": 56,
-   "open": 1
+   "avg": 0.008,
+   "total": 0.6,
+   "wr": 57,
+   "open": 0
   }
  },
  "paused": false
