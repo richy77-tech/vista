@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T19:37Z",
+  "utc": "2026-12-11T19:42Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend e RSI rialzisti; oggi -0,15% non conferma con chiarezza lo short.",
+  "chart": "Trend su e posizione al 91% del range contraddicono lo short; oggi -0,15% non basta a confermarlo.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T19:37Z",
+  "utc": "2026-12-11T19:42Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -1.04,
+   "change": -1.03,
    "trend": "giu",
-   "rsi": 30.8
+   "rsi": 30.9
   },
   "skip": "GBPUSD=X: quota giornaliera esaurita",
   "stats": {
