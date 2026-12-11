@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T14:57Z",
-  "news": "notizie forti ma su asset non seguiti: CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-11T15:09Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T14:57Z",
+  "utc": "2026-12-11T15:09Z",
   "pick": {
-   "sym": "ETH-USD",
+   "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.13,
+   "change": -2.19,
    "trend": "giu",
-   "rsi": 32.1
+   "rsi": 38.6
   },
-  "skip": "risk: cooldown: ETH-USD uscita 0.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 0.6h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
