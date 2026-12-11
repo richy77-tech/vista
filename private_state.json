@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T14:10Z",
+  "utc": "2026-12-11T14:15Z",
   "news": "notizie forti ma su asset non seguiti: WALMART (Investors hiding in Walmart, Apple and Costco could be walking into a ) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T14:10Z",
+  "utc": "2026-12-11T14:15Z",
   "pick": {
-   "sym": "GBPUSD=X",
+   "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.83,
+   "change": -0.85,
    "trend": "giu",
-   "rsi": 32.4
+   "rsi": 40.0
   },
-  "skip": "risk: cooldown: GBPUSD=X uscita 3.3h fa, cooldown 6h",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 71,
    "avg": 0.008,
    "total": 0.6,
    "wr": 56,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
