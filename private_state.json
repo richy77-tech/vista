@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T19:03Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-11T19:09Z",
+  "news": "Fed hawkish surprise boosts dollar index",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, prezzo vicino al massimo 20g; il calo odierno è marginale e non conferma lo short.",
+  "chart": "Trend su, ma oggi -0,14%; RSI 70 e prezzo vicino al massimo 20g non confermano lo slancio long.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T19:03Z",
+  "utc": "2026-12-11T19:09Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -1.04,
+   "change": -1.03,
    "trend": "giu",
-   "rsi": 30.8
+   "rsi": 30.9
   },
   "skip": "GBPUSD=X: quota giornaliera esaurita",
   "stats": {
