@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T19:14Z",
+  "utc": "2026-12-11T19:19Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo sopra il trend crescente, RSI alto e posizione al 91%; oggi è leggermente negativo, ma non basta a confermare lo ",
+  "chart": "Trend su e prezzo vicino ai massimi; il calo odierno è lieve e non conferma lo short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T19:14Z",
+  "utc": "2026-12-11T19:19Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -1.05,
+   "change": -1.06,
    "trend": "giu",
    "rsi": 30.7
   },
