@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T07:25Z",
+  "utc": "2026-12-11T07:31Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù, ma oggi quasi invariato; volumi sotto media e RSI 30 non confermano nuova spinta ribassista.",
+  "news_sym": "^GSPC",
+  "chart": "Prezzo vicino al minimo del range e giornata negativa, ma trend piatto; RSI 36 non conferma da solo.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T07:25Z",
+  "utc": "2026-12-11T07:31Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
