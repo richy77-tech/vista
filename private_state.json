@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T02:26Z",
+  "utc": "2026-12-11T02:31Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo e movimento odierno sono rialzisti; il trend sale e il prezzo è al 98% del range.",
+  "chart": "Trend rialzista e giornata +0,88% contraddicono lo short; RSI 72 e range alto non bastano.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T02:26Z",
+  "utc": "2026-12-11T02:31Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 56.1
   },
-  "skip": "risk: cooldown: ^VIX uscita 2.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 2.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
