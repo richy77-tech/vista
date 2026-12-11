@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T13:28Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Prezzo vicino al minimo del range e giornata negativa, ma trend piatto; RSI 36 non conferma da solo.",
+  "utc": "2026-12-11T13:33Z",
+  "news": "notizie forti ma su asset non seguiti: WALMART (Investors hiding in Walmart, Apple and Costco could be walking into a ) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T13:28Z",
+  "utc": "2026-12-11T13:33Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
