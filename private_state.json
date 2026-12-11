@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T18:31Z",
-  "news": "Fed hawkish shift likely lifts dollar index",
+  "utc": "2026-12-11T18:36Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend rialzista, ma prezzo vicino al massimo 20g, RSI 71 e variazione odierna negativa; reazione alla notizia non verifi",
+  "chart": "Trend su, prezzo al 92% del range e variazione odierna quasi piatta; nessuna conferma short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T18:31Z",
+  "utc": "2026-12-11T18:36Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
@@ -26,10 +26,10 @@
   "stats": {
    "n": 100,
    "moved": 72,
-   "avg": 0.008,
-   "total": 0.6,
-   "wr": 57,
-   "open": 1
+   "avg": 0.01,
+   "total": 0.7,
+   "wr": 58,
+   "open": 0
   }
  },
  "paused": false
