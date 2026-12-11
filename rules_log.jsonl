@@ -16460,3 +16460,5 @@
 {"ts": "2026-12-11T18:10Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.11, "trend": "giu", "rsi": 30.3}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-11T18:13Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.1, "trend": "giu", "rsi": 30.4}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-11T18:15Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.1, "trend": "giu", "rsi": 30.4}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-11T18:18Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.1, "trend": "giu", "rsi": 30.4}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-11T18:20Z", "kind": "open", "pick": {"sym": "NG=F", "side": "long", "rr": 2.0, "change": 1.21, "trend": "su", "rsi": 69.9}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.11R"}
