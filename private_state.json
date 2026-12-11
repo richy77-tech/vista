@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T08:56Z",
+  "utc": "2026-12-11T09:10Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^IXIC",
   "chart": "Prezzo e calo giornaliero favoriscono lo short, ma trend piatto e volumi ordinari non confermano la notizia.",
@@ -13,12 +13,12 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T08:56Z",
+  "utc": "2026-12-11T09:10Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 4.0,
+   "change": 3.93,
    "trend": "su",
    "rsi": 57.5
   },
