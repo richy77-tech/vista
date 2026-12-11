@@ -1,19 +1,19 @@
 {
- "last_brief": "2026-12-10",
+ "last_brief": "2026-12-11",
  "last_in": "2026-12-08T09:49:05Z",
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T06:51Z",
-  "news": "notizie forti ma su asset non seguiti: TAKE-TWO INTERACTIVE (’Grand Theft Auto VI’ caps record-breaking run with top Game Awards wi) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-11T07:06Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "^GSPC",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T06:51Z",
+  "utc": "2026-12-11T07:06Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
