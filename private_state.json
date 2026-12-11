@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T10:37Z",
+  "utc": "2026-12-11T10:44Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^IXIC",
   "chart": "Prezzo e calo giornaliero favoriscono lo short, ma trend piatto e volumi ordinari non confermano la notizia.",
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T10:37Z",
+  "utc": "2026-12-11T10:44Z",
   "pick": {
-   "sym": "NG=F",
-   "side": "long",
+   "sym": "GBPUSD=X",
+   "side": "short",
    "rr": 2.0,
-   "change": 1.23,
-   "trend": "su",
-   "rsi": 69.9
+   "change": -0.66,
+   "trend": "giu",
+   "rsi": 33.9
   },
-  "skip": "NG=F: gia' aperta",
+  "skip": "GBPUSD=X: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 71,
    "avg": -0.002,
    "total": -0.1,
    "wr": 55,
-   "open": 1
+   "open": 2
   }
  },
  "paused": false
