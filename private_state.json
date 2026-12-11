@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T06:38Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Prezzo sotto trend, oggi -7,23%, vicino al minimo giornaliero; RSI 30 non basta a invertire.",
+  "utc": "2026-12-11T06:45Z",
+  "news": "notizie forti ma su asset non seguiti: TAKE-TWO INTERACTIVE (’Grand Theft Auto VI’ caps record-breaking run with top Game Awards wi) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T06:38Z",
+  "utc": "2026-12-11T06:45Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
