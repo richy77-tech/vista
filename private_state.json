@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T03:37Z",
+  "utc": "2026-12-11T03:44Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend su e prezzo nel 96% del range; RSI 73 è estremo, ma oggi è quasi invariato, non conferma lo short.",
+  "chart": "Trend su e posizione al 96% del range contraddicono lo short; RSI 73 non basta da solo. Oggi quasi invariato.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T03:37Z",
+  "utc": "2026-12-11T03:44Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 56.1
   },
-  "skip": "risk: cooldown: ^VIX uscita 3.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 3.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
