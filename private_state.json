@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T21:10Z",
-  "news": "notizie forti ma su asset non seguiti: CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "utc": "2026-12-11T21:15Z",
+  "news": "notizie forti ma su asset non seguiti: PASSPORT SCANS (Border cybersecurity flaws exposed passport data of Sam Altman, Bill G) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
   "verdict": null,
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T21:10Z",
+  "utc": "2026-12-11T21:15Z",
   "pick": {
-   "sym": "GBPUSD=X",
-   "side": "short",
+   "sym": "NG=F",
+   "side": "long",
    "rr": 2.0,
-   "change": -1.03,
-   "trend": "giu",
-   "rsi": 30.9
+   "change": 1.03,
+   "trend": "su",
+   "rsi": 69.7
   },
-  "skip": "GBPUSD=X: quota giornaliera esaurita",
+  "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 72,
