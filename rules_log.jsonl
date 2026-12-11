@@ -16454,3 +16454,5 @@
 {"ts": "2026-12-11T17:47Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.09, "trend": "giu", "rsi": 30.5}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-11T17:50Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -1.15, "trend": "giu", "rsi": 39.7}, "skip": "risk: cooldown: SI=F uscita 3.3h fa, cooldown 6h", "risk": "cooldown: SI=F uscita 3.3h fa, cooldown 6h"}
 {"ts": "2026-12-11T17:52Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -1.12, "trend": "giu", "rsi": 39.7}, "skip": "risk: cooldown: SI=F uscita 3.3h fa, cooldown 6h", "risk": "cooldown: SI=F uscita 3.3h fa, cooldown 6h"}
+{"ts": "2026-12-11T17:55Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.1, "trend": "giu", "rsi": 30.4}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-11T17:58Z", "kind": "skip", "pick": {"sym": "GBPUSD=X", "side": "short", "rr": 2.0, "change": -1.1, "trend": "giu", "rsi": 30.4}, "skip": "GBPUSD=X: quota giornaliera esaurita", "risk": null}
