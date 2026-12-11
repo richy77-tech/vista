@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T12:04Z",
+  "utc": "2026-12-11T12:09Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "Prezzo vicino al minimo del range e giornata negativa, ma trend piatto; RSI 36 non conferma da solo.",
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T12:04Z",
+  "utc": "2026-12-11T12:09Z",
   "pick": {
-   "sym": "NG=F",
-   "side": "long",
+   "sym": "GBPUSD=X",
+   "side": "short",
    "rr": 2.0,
-   "change": 0.88,
-   "trend": "su",
-   "rsi": 69.6
+   "change": -0.68,
+   "trend": "giu",
+   "rsi": 33.7
   },
-  "skip": "risk: cooldown: NG=F uscita 1.3h fa, cooldown 6h",
+  "skip": "risk: cooldown: GBPUSD=X uscita 1.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 71,
