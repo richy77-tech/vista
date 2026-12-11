@@ -1,23 +1,5 @@
 {
  "open": {
-  "NG=F": {
-   "symbol": "NG=F",
-   "side": "long",
-   "entry": 4.019999980926514,
-   "stop": 3.6836785333497186,
-   "target": 4.692642876080104,
-   "atr": 0.2242142983845302,
-   "bars": 3,
-   "entry_ts": "2026-12-11T10:34+00:00",
-   "reason": "regole: trend su, movimento +1.16%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "su",
-    "rsi": 69.83181016625721,
-    "change": 1.1575240080431175
-   }
-  },
   "GBPUSD=X": {
    "symbol": "GBPUSD=X",
    "side": "short",
@@ -25,7 +7,7 @@
    "stop": 1.307571679353714,
    "target": 1.2745453715324402,
    "atr": 0.007339179515838623,
-   "bars": 1,
+   "bars": 3,
    "entry_ts": "2026-12-11T10:41+00:00",
    "reason": "regole: trend giu, movimento -0.65%",
    "headline": "",
@@ -3403,6 +3385,28 @@
    "exit_ts": "2026-12-11T06:29+00:00",
    "exit_reason": "time",
    "r": 0.0
+  },
+  {
+   "symbol": "NG=F",
+   "side": "long",
+   "entry": 4.019999980926514,
+   "stop": 3.6836785333497186,
+   "target": 4.692642876080104,
+   "atr": 0.2242142983845302,
+   "bars": 5,
+   "entry_ts": "2026-12-11T10:34+00:00",
+   "reason": "regole: trend su, movimento +1.16%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 69.83181016625721,
+    "change": 1.1575240080431175
+   },
+   "exit": 4.0269999504089355,
+   "exit_ts": "2026-12-11T10:49+00:00",
+   "exit_reason": "time",
+   "r": 0.021
   }
  ]
 }
