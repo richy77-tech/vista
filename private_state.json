@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T10:04Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend giù e prezzo vicino al minimo 20g, ma oggi è +0.11%; volumi sotto media, notizia non confermata.",
+  "utc": "2026-12-11T10:10Z",
+  "news": "notizie forti ma su asset non seguiti: GLOBAL EQUITIES ('Santa got hacked': Barclays flags more equity downside, defence brigh) | MAGNUM (Magnum hits record high as Blackstone, CD&R reportedly weigh bids) | US TECH STOCKS (Global tech sell-off deepens)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-11T10:04Z",
+  "utc": "2026-12-11T10:10Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 2.67,
+   "change": 2.06,
    "trend": "su",
-   "rsi": 57.1
+   "rsi": 56.9
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
