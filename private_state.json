@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-10T23:57Z",
+  "utc": "2026-12-11T00:03Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "Prezzo sotto il minimo precedente, vicino al minimo 20g; oggi -2.91%, RSI 36. Volumi sotto media.",
   "verdict": null,
   "action": null
  },
- "last_audit": "2026-12-10",
+ "last_audit": "2026-12-11",
  "last_rules": {
-  "utc": "2026-12-10T23:58Z",
+  "utc": "2026-12-11T00:03Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 56.1
   },
-  "skip": "^VIX: quota giornaliera esaurita",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 73,
    "avg": -0.002,
    "total": -0.2,
    "wr": 55,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
