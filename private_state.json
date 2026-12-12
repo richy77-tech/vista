@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-12T05:21Z",
+  "utc": "2026-12-12T05:32Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
   "chart": "Trend e giornata positivi, ma RSI 70 e prezzo vicino al massimo 20g; reazione alla notizia non verificabile.",
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-12",
  "last_rules": {
-  "utc": "2026-12-12T05:21Z",
+  "utc": "2026-12-12T05:32Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 39.4
   },
-  "skip": "risk: cooldown: SI=F uscita 0.1h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 0.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 70,
