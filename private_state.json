@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-12T19:48Z",
-  "news": "notizie forti ma su asset non seguiti: CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-12T19:53Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend up, RSI 70, price at 90% of range top",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-12",
  "last_rules": {
-  "utc": "2026-12-12T19:48Z",
+  "utc": "2026-12-12T19:53Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
