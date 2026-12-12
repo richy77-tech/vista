@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-12T15:32Z",
-  "news": "notizie forti ma su asset non seguiti: CYBERSECURITY STOCKS (Cyber security stocks soar as AI fears mount) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says ) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-12T15:37Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Trend down, RSI 34, price at 31% of range, up 2.48%",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-12",
  "last_rules": {
-  "utc": "2026-12-12T15:32Z",
+  "utc": "2026-12-12T15:37Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
