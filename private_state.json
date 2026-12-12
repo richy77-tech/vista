@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-12T10:24Z",
+  "utc": "2026-12-12T10:29Z",
   "news": "notizie forti ma su asset non seguiti: CYBERSECURITY STOCKS (Cyber security stocks soar as AI fears mount) | PASSPORT SCANS (Border cybersecurity flaws exposed passport data of Sam Altman, Bill G) | CYBERSECURITY STOCKS (A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says )",
   "news_sym": null,
   "chart": null,
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-12",
  "last_rules": {
-  "utc": "2026-12-12T10:24Z",
+  "utc": "2026-12-12T10:29Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 39.4
   },
-  "skip": "risk: cooldown: SI=F uscita 5.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 5.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 70,
