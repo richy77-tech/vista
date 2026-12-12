@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-11T23:58Z",
+  "utc": "2026-12-12T00:10Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
   "chart": "Trend e variazione odierna sostengono il long, ma RSI 70 e posizione al 90% aumentano il rischio d’inseguimento.",
   "verdict": null,
   "action": null
  },
- "last_audit": "2026-12-11",
+ "last_audit": "2026-12-12",
  "last_rules": {
-  "utc": "2026-12-11T23:58Z",
+  "utc": "2026-12-12T00:10Z",
   "pick": {
    "sym": "GBPUSD=X",
    "side": "short",
    "rr": 2.0,
-   "change": -1.02,
+   "change": -1.09,
    "trend": "giu",
-   "rsi": 31.0
+   "rsi": 30.5
   },
-  "skip": "GBPUSD=X: quota giornaliera esaurita",
+  "skip": "GBPUSD=X: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": 0.01,
    "total": 0.7,
    "wr": 58,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
