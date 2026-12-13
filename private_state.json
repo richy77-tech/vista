@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-13T15:18Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-13T15:25Z",
+  "news": "BlackRock ETF hurdles surprise, bearish for BTC",
   "news_sym": "BTC-USD",
-  "chart": "Trend giù e RSI 33, ma oggi +0,87% contraddice lo short; volumi 0,37x.",
+  "chart": "Trend e RSI ribassisti, ma oggi è +0,70%; volumi deboli non confermano la spinta short.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-13",
  "last_rules": {
-  "utc": "2026-12-13T15:18Z",
+  "utc": "2026-12-13T15:25Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
