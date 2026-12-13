@@ -17532,3 +17532,5 @@
 {"ts": "2026-12-13T22:59Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -0.5, "trend": "giu", "rsi": 40.4}, "skip": "SI=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-13T23:02Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -0.5, "trend": "giu", "rsi": 40.4}, "skip": "SI=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-13T23:04Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -0.5, "trend": "giu", "rsi": 40.4}, "skip": "SI=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-13T23:13Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-13T23:16Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
