@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-13T22:28Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "Trend in discesa e RSI 33, ma oggi +0,18% contraddice lo short; volume 0,36x non conferma.",
+  "utc": "2026-12-13T22:33Z",
+  "news": "Fed signals tougher rate stance, USD likely strengthens",
+  "news_sym": "DX-Y.NYB",
+  "chart": "Trend su, ma oggi -0.02%; RSI 70 e posizione 89% non confermano una spinta long.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-13",
  "last_rules": {
-  "utc": "2026-12-13T22:28Z",
+  "utc": "2026-12-13T22:33Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
