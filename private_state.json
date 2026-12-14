@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T00:03Z",
-  "news": "Fed hawkish shift boosts dollar expectations",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend su, ma oggi quasi invariato; RSI 70 e prezzo vicino al massimo 20g non confermano lo slancio long.",
+  "utc": "2026-12-14T00:09Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Trend e posizione favoriscono short, ma oggi sale, volumi sono bassi e la notizia non è verificata.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T00:03Z",
+  "utc": "2026-12-14T00:09Z",
   "pick": null,
   "skip": "nessun asset con trend e movimento concordi",
   "stats": {
