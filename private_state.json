@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T21:01Z",
+  "utc": "2026-12-14T21:06Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "ETH-USD",
-  "chart": "Trend giù e calo odierno confermano lo short; RSI 33 non basta a segnalare inversione, volumi sotto media.",
+  "chart": "Prezzo in trend giù, oggi -3,42%, RSI 33 e posizione al 34% del range; volumi sotto media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T21:01Z",
+  "utc": "2026-12-14T21:06Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 4.13,
+   "change": 4.56,
    "trend": "su",
-   "rsi": 52.7
+   "rsi": 52.8
   },
   "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
