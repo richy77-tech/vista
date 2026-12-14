@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "BTC-USD": {
+   "symbol": "BTC-USD",
+   "side": "short",
+   "entry": 47331.53125,
+   "stop": 52869.291015625,
+   "target": 36256.01171875,
+   "atr": 3691.83984375,
+   "bars": 1,
+   "entry_ts": "2026-12-14T08:04+00:00",
+   "reason": "regole: trend giu, movimento -0.53%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 31.84277969698165,
+    "change": -0.5342819274208629
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
