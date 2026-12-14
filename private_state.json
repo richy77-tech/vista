@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T09:52Z",
-  "news": "Fed hawkish shift likely lifts dollar index",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Trend rialzista e giornata positiva, ma RSI 72 e posizione al 98% non confermano ulteriore spazio; notizia non quantific",
+  "utc": "2026-12-14T09:57Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Trend giù, oggi −1,68%, RSI 31 e prezzo nel 28% basso del range; volumi deboli.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T09:52Z",
+  "utc": "2026-12-14T09:57Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.67,
+   "change": -1.68,
    "trend": "giu",
    "rsi": 31.0
   },
