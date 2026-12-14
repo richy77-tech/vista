@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T20:09Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "BTC-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "utc": "2026-12-14T20:15Z",
+  "news": "notizie forti ma su asset non seguiti: DRIFT (Drift’s $150M recovery plan falls apart as successor exchange shuts do) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T20:10Z",
+  "utc": "2026-12-14T20:15Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.9,
+   "change": -2.75,
    "trend": "giu",
-   "rsi": 36.4
+   "rsi": 36.5
   },
   "skip": "SI=F: quota giornaliera esaurita",
   "stats": {
