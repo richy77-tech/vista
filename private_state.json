@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T12:18Z",
+  "utc": "2026-12-14T12:30Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "Trend piatto e oggi +0,28% contrastano lo short; RSI 37 e posizione al 25% non bastano a confermarlo.",
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T12:19Z",
+  "utc": "2026-12-14T12:30Z",
   "pick": {
-   "sym": "BTC-USD",
-   "side": "short",
+   "sym": "^VIX",
+   "side": "long",
    "rr": 2.0,
-   "change": -1.61,
-   "trend": "giu",
-   "rsi": 31.1
+   "change": 1.72,
+   "trend": "su",
+   "rsi": 51.9
   },
-  "skip": "BTC-USD: quota giornaliera esaurita",
+  "skip": "risk: cooldown: ^VIX uscita 1.6h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 71,
