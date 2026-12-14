@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T02:08Z",
+  "utc": "2026-12-14T02:14Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
   "chart": "Trend su, prezzo al 91% del range e variazione odierna positiva; RSI 70 non conferma lo short.",
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T02:08Z",
+  "utc": "2026-12-14T02:14Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.83,
+   "change": -0.47,
    "trend": "giu",
-   "rsi": 31.7
+   "rsi": 31.9
   },
-  "skip": "risk: cooldown: BTC-USD uscita 0.1h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 0.2h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 67,
