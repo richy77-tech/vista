@@ -17778,3 +17778,5 @@
 {"ts": "2026-12-14T10:50Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.88, "trend": "su", "rsi": 52.3}, "skip": "^VIX: gia' aperta", "risk": null}
 {"ts": "2026-12-14T10:53Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.84, "trend": "su", "rsi": 52.3}, "skip": "^VIX: gia' aperta", "risk": null}
 {"ts": "2026-12-14T10:55Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.67, "trend": "su", "rsi": 52.2}, "skip": "risk: cooldown: ^VIX uscita 0.0h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 0.0h fa, cooldown 6h"}
+{"ts": "2026-12-14T10:58Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.49, "trend": "su", "rsi": 52.2}, "skip": "risk: cooldown: ^VIX uscita 0.1h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 0.1h fa, cooldown 6h"}
+{"ts": "2026-12-14T11:01Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.32, "trend": "su", "rsi": 52.1}, "skip": "risk: cooldown: ^VIX uscita 0.1h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 0.1h fa, cooldown 6h"}
