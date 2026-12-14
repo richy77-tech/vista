@@ -17724,3 +17724,5 @@
 {"ts": "2026-12-14T08:07Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.62, "trend": "giu", "rsi": 31.8}, "skip": "BTC-USD: gia' aperta", "risk": null}
 {"ts": "2026-12-14T08:09Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.58, "trend": "giu", "rsi": 31.8}, "skip": "BTC-USD: gia' aperta", "risk": null}
 {"ts": "2026-12-14T08:12Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -0.64, "trend": "giu", "rsi": 43.3}, "skip": "risk: cooldown: GC=F uscita 5.6h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 5.6h fa, cooldown 6h"}
+{"ts": "2026-12-14T08:14Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -0.6, "trend": "giu", "rsi": 43.4}, "skip": "risk: cooldown: GC=F uscita 5.6h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 5.6h fa, cooldown 6h"}
+{"ts": "2026-12-14T08:17Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -0.7, "trend": "giu", "rsi": 43.1}, "skip": "risk: cooldown: GC=F uscita 5.7h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 5.7h fa, cooldown 6h"}

@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T08:12Z",
+  "utc": "2026-12-14T08:17Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "Trend rialzista e giornata positiva, ma prezzo vicino al massimo; RSI 71, notizia senza conferma successiva.",
+  "chart": "Trend e variazione giornaliera rialzisti, ma RSI 71 e posizione al 95% del range rendono l’ingresso poco confermato.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T08:12Z",
+  "utc": "2026-12-14T08:17Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.64,
+   "change": -0.7,
    "trend": "giu",
-   "rsi": 43.3
+   "rsi": 43.1
   },
-  "skip": "risk: cooldown: GC=F uscita 5.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 5.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
-   "moved": 69,
+   "moved": 70,
    "avg": 0.008,
    "total": 0.6,
-   "wr": 58,
-   "open": 1
+   "wr": 59,
+   "open": 0
   }
  },
  "paused": false
