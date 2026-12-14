@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T15:02Z",
+  "utc": "2026-12-14T15:08Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "Price rose 0.54%, low volume, near range low, flat trend",
+  "news_sym": "BTC-USD",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T15:02Z",
+  "utc": "2026-12-14T15:08Z",
   "pick": {
-   "sym": "BTC-USD",
+   "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -1.64,
+   "change": -1.44,
    "trend": "giu",
-   "rsi": 31.1
+   "rsi": 37.9
   },
-  "skip": "BTC-USD: quota giornaliera esaurita",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 71,
    "avg": 0.008,
    "total": 0.6,
    "wr": 59,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
