@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-14T20:56Z",
+  "utc": "2026-12-14T21:01Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "ETH-USD",
-  "chart": "Trend giù e calo odierno confermano lo short; RSI 34 non basta a smentirlo. Volumi sotto media.",
+  "chart": "Trend giù e calo odierno confermano lo short; RSI 33 non basta a segnalare inversione, volumi sotto media.",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-14",
  "last_rules": {
-  "utc": "2026-12-14T20:56Z",
+  "utc": "2026-12-14T21:01Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
