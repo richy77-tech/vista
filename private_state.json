@@ -1,10 +1,10 @@
 {
- "last_brief": "2026-12-14",
+ "last_brief": "2026-12-15",
  "last_in": "2026-12-08T09:49:05Z",
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T06:55Z",
+  "utc": "2026-12-15T07:01Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "ETH-USD",
   "chart": "regola: trend e movimento dalla stessa parte",
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T06:55Z",
+  "utc": "2026-12-15T07:01Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,14 +22,14 @@
    "trend": "su",
    "rsi": 53.3
   },
-  "skip": "^VIX: gia' aperta",
+  "skip": "^VIX: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 70,
    "avg": 0.005,
    "total": 0.3,
    "wr": 60,
-   "open": 1
+   "open": 0
   }
  },
  "paused": false
