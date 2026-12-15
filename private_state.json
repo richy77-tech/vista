@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T22:30Z",
+  "utc": "2026-12-15T22:43Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
+  "news_sym": "^GSPC",
   "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T22:30Z",
+  "utc": "2026-12-15T22:43Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
