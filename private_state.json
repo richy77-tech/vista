@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T08:01Z",
-  "news": "notizie forti ma su asset non seguiti: CHINA 10Y GOVERNMENT BOND (Chinese borrowing costs sink to record lows as investors bet on deflat) | UAE (Dubai investment group failures leave thousands chasing their savings) | NORTH KOREA CRYPTO HOLDINGS (La Corea del Nord ha rubato 7,4 miliardi di dollari in crypto quest’an)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-15T08:14Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "DX-Y.NYB",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T08:01Z",
+  "utc": "2026-12-15T08:15Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
