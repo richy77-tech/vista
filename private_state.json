@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T00:19Z",
+  "utc": "2026-12-15T00:24Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "ETH-USD",
   "chart": "regola: trend e movimento dalla stessa parte",
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T00:19Z",
+  "utc": "2026-12-15T00:24Z",
   "pick": {
-   "sym": "ETH-USD",
-   "side": "short",
+   "sym": "^VIX",
+   "side": "long",
    "rr": 2.0,
-   "change": -6.0,
-   "trend": "giu",
-   "rsi": 30.9
+   "change": 5.85,
+   "trend": "su",
+   "rsi": 53.3
   },
-  "skip": "risk: cooldown: ETH-USD uscita 1.3h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 0.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 70,
