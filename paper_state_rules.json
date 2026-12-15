@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "^IXIC": {
+   "symbol": "^IXIC",
+   "side": "short",
+   "entry": 23199.9296875,
+   "stop": 23984.12625558036,
+   "target": 21631.536551339286,
+   "atr": 522.7977120535714,
+   "bars": 1,
+   "entry_ts": "2026-12-15T20:52+00:00",
+   "reason": "regole: trend giu, movimento -0.47%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 38.1371483620232,
+    "change": -0.46686464310612974
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",

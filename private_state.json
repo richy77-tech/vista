@@ -4,25 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T20:41Z",
+  "utc": "2026-12-15T20:55Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "GC=F",
+  "news_sym": "DX-Y.NYB",
   "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T20:42Z",
-  "pick": null,
-  "skip": "nessun asset con trend e movimento concordi",
+  "utc": "2026-12-15T20:55Z",
+  "pick": {
+   "sym": "^IXIC",
+   "side": "short",
+   "rr": 2.0,
+   "change": -0.57,
+   "trend": "giu",
+   "rsi": 37.9
+  },
+  "skip": "^IXIC: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 71,
    "avg": 0.004,
    "total": 0.3,
    "wr": 59,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
