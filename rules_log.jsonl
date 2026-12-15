@@ -18208,3 +18208,5 @@
 {"ts": "2026-12-15T15:09Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-15T15:13Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -0.62, "trend": "giu", "rsi": 30.6}, "skip": "ETH-USD: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-15T15:16Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -0.62, "trend": "giu", "rsi": 30.6}, "skip": "ETH-USD: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-15T15:19Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -0.42, "trend": "giu", "rsi": 30.7}, "skip": "ETH-USD: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-15T15:22Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
