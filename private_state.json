@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T07:50Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "ETH-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "utc": "2026-12-15T07:55Z",
+  "news": "notizie forti ma su asset non seguiti: BRIGHTSPD (Apollo-backed Brightspeed files for bankruptcy in Texas, secures $2.5 ) | CHINA 10Y GOVERNMENT BOND (Chinese borrowing costs sink to record lows as investors bet on deflat) | UAE (Dubai investment group failures leave thousands chasing their savings)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T07:50Z",
+  "utc": "2026-12-15T07:56Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
