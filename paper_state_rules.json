@@ -1,24 +1,5 @@
 {
- "open": {
-  "ETH-USD": {
-   "symbol": "ETH-USD",
-   "side": "short",
-   "entry": 1367.4000244140625,
-   "stop": 1528.790322440011,
-   "target": 1044.6194283621653,
-   "atr": 107.59353201729911,
-   "bars": 3,
-   "entry_ts": "2026-12-15T09:42+00:00",
-   "reason": "regole: trend giu, movimento -1.16%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "giu",
-    "rsi": 30.171593008721672,
-    "change": -1.1591959632630537
-   }
-  }
- },
+ "open": {},
  "closed": [
   {
    "symbol": "GC=F",
@@ -3869,6 +3850,28 @@
    "exit_ts": "2026-12-15T06:58+00:00",
    "exit_reason": "time",
    "r": 0.0
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "short",
+   "entry": 1367.4000244140625,
+   "stop": 1528.790322440011,
+   "target": 1044.6194283621653,
+   "atr": 107.59353201729911,
+   "bars": 5,
+   "entry_ts": "2026-12-15T09:42+00:00",
+   "reason": "regole: trend giu, movimento -1.16%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 30.171593008721672,
+    "change": -1.1591959632630537
+   },
+   "exit": 1371.239990234375,
+   "exit_ts": "2026-12-15T09:56+00:00",
+   "exit_reason": "time",
+   "r": -0.024
   }
  ]
 }
