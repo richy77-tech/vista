@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-15T20:55Z",
+  "utc": "2026-12-15T21:01Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
   "chart": "regola: trend o movimento non confermano",
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-15",
  "last_rules": {
-  "utc": "2026-12-15T20:55Z",
+  "utc": "2026-12-15T21:01Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
    "rr": 2.0,
-   "change": -0.57,
+   "change": -0.87,
    "trend": "giu",
-   "rsi": 37.9
+   "rsi": 37.4
   },
   "skip": "^IXIC: gia' aperta",
   "stats": {
