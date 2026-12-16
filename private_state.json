@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T09:10Z",
+  "utc": "2026-12-16T09:15Z",
   "news": "notizie forti ma su asset non seguiti: NVDA (Nvidia stock halves from October’s record high) | WISDOMTREE (WisdomTree secures SEC relief for tokenized ETF shares) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
   "news_sym": null,
   "chart": null,
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T09:10Z",
+  "utc": "2026-12-16T09:15Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.05,
+   "change": 2.21,
    "trend": "su",
-   "rsi": 65.3
+   "rsi": 65.5
   },
-  "skip": "risk: cooldown: NG=F uscita 0.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: NG=F uscita 0.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 71,
