@@ -1,5 +1,42 @@
 {
- "open": {},
+ "open": {
+  "NG=F": {
+   "symbol": "NG=F",
+   "side": "long",
+   "entry": 3.930999994277954,
+   "stop": 3.6151428818702698,
+   "target": 4.562714219093323,
+   "atr": 0.21057140827178955,
+   "bars": 1,
+   "entry_ts": "2026-12-16T09:30+00:00",
+   "reason": "regole: trend su, movimento +2.05%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 65.30520782792681,
+    "change": 2.050882560343204
+   }
+  },
+  "SI=F": {
+   "symbol": "SI=F",
+   "side": "short",
+   "entry": 42.095001220703125,
+   "stop": 44.93364443097796,
+   "target": 36.41771480015346,
+   "atr": 1.8924288068498885,
+   "bars": 0,
+   "entry_ts": "2026-12-16T09:33+00:00",
+   "reason": "regole: trend giu, movimento -1.96%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 38.30838404920555,
+    "change": -1.9632924449928166
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
