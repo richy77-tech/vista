@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T15:42Z",
+  "utc": "2026-12-16T15:48Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^IXIC",
-  "chart": "regola: trend o movimento non confermano",
+  "news_sym": "EURUSD=X",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T15:42Z",
+  "utc": "2026-12-16T15:48Z",
   "pick": {
-   "sym": "GC=F",
+   "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.3,
+   "change": -2.59,
    "trend": "giu",
-   "rsi": 40.0
+   "rsi": 37.7
   },
-  "skip": "risk: cooldown: GC=F uscita 2.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 5.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 71,
