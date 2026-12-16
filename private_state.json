@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T12:24Z",
+  "utc": "2026-12-16T12:38Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "regola: trend o movimento non confermano",
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T12:24Z",
+  "utc": "2026-12-16T12:38Z",
   "pick": {
-   "sym": "NG=F",
-   "side": "long",
+   "sym": "GC=F",
+   "side": "short",
    "rr": 2.0,
-   "change": 2.05,
-   "trend": "su",
-   "rsi": 65.3
+   "change": -1.66,
+   "trend": "giu",
+   "rsi": 41.4
   },
-  "skip": "NG=F: quota giornaliera esaurita",
+  "skip": "GC=F: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 71,
    "avg": 0.008,
    "total": 0.6,
    "wr": 61,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
