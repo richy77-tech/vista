@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T14:22Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-16T14:28Z",
+  "news": "notizie forti ma su asset non seguiti: UK BANKS (Il premier Burnham avverte: un attacco hacker in UK potrebbe bloccare ) | NVDA (Nvidia stock halves from October’s record high) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T14:22Z",
+  "utc": "2026-12-16T14:28Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
