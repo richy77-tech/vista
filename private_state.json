@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T05:14Z",
-  "news": "notizie forti ma su asset non seguiti: WISDOMTREE (WisdomTree secures SEC relief for tokenized ETF shares) | US GOVERNMENT (Trump’s Triumphal Arch is a matter of life or death, administration sa) | ARABICA COFFEE (Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-16T05:20Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T05:14Z",
+  "utc": "2026-12-16T05:20Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 54.4
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 5.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
