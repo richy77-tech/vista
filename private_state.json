@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T10:18Z",
+  "utc": "2026-12-16T10:24Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^IXIC",
+  "news_sym": "^GSPC",
   "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T10:18Z",
+  "utc": "2026-12-16T10:24Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.44,
+   "change": 2.54,
    "trend": "su",
-   "rsi": 65.7
+   "rsi": 65.8
   },
   "skip": "NG=F: quota giornaliera esaurita",
   "stats": {
