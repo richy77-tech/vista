@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-16T09:52Z",
+  "utc": "2026-12-16T09:58Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "regola: trend o movimento non confermano",
@@ -13,12 +13,12 @@
  },
  "last_audit": "2026-12-16",
  "last_rules": {
-  "utc": "2026-12-16T09:52Z",
+  "utc": "2026-12-16T09:58Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.39,
+   "change": 2.36,
    "trend": "su",
    "rsi": 65.6
   },
@@ -28,8 +28,8 @@
    "moved": 71,
    "avg": 0.008,
    "total": 0.6,
-   "wr": 62,
-   "open": 1
+   "wr": 61,
+   "open": 0
   }
  },
  "paused": false
