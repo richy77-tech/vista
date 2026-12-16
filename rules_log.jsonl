@@ -18600,3 +18600,5 @@
 {"ts": "2026-12-16T18:39Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -2.65, "trend": "giu", "rsi": 37.6}, "skip": "SI=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-16T18:42Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -2.66, "trend": "giu", "rsi": 39.2}, "skip": "risk: cooldown: GC=F uscita 5.9h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 5.9h fa, cooldown 6h"}
 {"ts": "2026-12-16T18:46Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -2.69, "trend": "giu", "rsi": 37.6}, "skip": "SI=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-16T18:49Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -2.64, "trend": "giu", "rsi": 39.3}, "skip": "risk: cooldown: GC=F uscita 6.0h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 6.0h fa, cooldown 6h"}
+{"ts": "2026-12-16T18:52Z", "kind": "open", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -2.5, "trend": "giu", "rsi": 39.5}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -0.84R"}
