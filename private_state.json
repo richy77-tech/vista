@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-17T01:06Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-17T01:12Z",
+  "news": "Swiss National Bank invests $109.3M in Bitcoin, unexpected bullish catalyst",
   "news_sym": "BTC-USD",
   "chart": "regola: trend o movimento non confermano",
   "verdict": null,
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-17",
  "last_rules": {
-  "utc": "2026-12-17T01:06Z",
+  "utc": "2026-12-17T01:12Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 2.02,
+   "change": 1.97,
    "trend": "su",
-   "rsi": 65.3
+   "rsi": 65.2
   },
-  "skip": "risk: cooldown: NG=F uscita 0.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: NG=F uscita 0.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 73,
