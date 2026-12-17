@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-17T06:30Z",
+  "utc": "2026-12-17T06:36Z",
   "news": "notizie forti ma su asset non seguiti: DATABRICKS (Databricks’ valuation soars to $236 billion as investors chase AI grow) | BITCOIN (BTC) (Bitcoin mining could make a comeback as AI economics shift: Schwab str)",
   "news_sym": null,
   "chart": null,
@@ -13,16 +13,9 @@
  },
  "last_audit": "2026-12-17",
  "last_rules": {
-  "utc": "2026-12-17T06:30Z",
-  "pick": {
-   "sym": "NG=F",
-   "side": "long",
-   "rr": 2.0,
-   "change": 0.41,
-   "trend": "su",
-   "rsi": 64.9
-  },
-  "skip": "NG=F: gia' aperta",
+  "utc": "2026-12-17T06:36Z",
+  "pick": null,
+  "skip": "nessun asset con trend e movimento concordi",
   "stats": {
    "n": 100,
    "moved": 73,
