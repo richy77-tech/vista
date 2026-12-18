@@ -19124,3 +19124,5 @@
 {"ts": "2026-12-18T01:39Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-18T03:15Z", "kind": "open", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -0.99, "trend": "giu", "rsi": 44.6}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.86R"}
 {"ts": "2026-12-18T03:18Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.01, "trend": "giu", "rsi": 44.5}, "skip": "GC=F: gia' aperta", "risk": null}
+{"ts": "2026-12-18T03:21Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.03, "trend": "giu", "rsi": 44.5}, "skip": "GC=F: gia' aperta", "risk": null}
+{"ts": "2026-12-18T03:24Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.02, "trend": "giu", "rsi": 44.5}, "skip": "GC=F: gia' aperta", "risk": null}
