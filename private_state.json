@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-18T14:17Z",
+  "utc": "2026-12-18T14:23Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
   "chart": "regola: trend e movimento dalla stessa parte",
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-18",
  "last_rules": {
-  "utc": "2026-12-18T14:17Z",
+  "utc": "2026-12-18T14:23Z",
   "pick": {
-   "sym": "GC=F",
+   "sym": "SI=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.09,
+   "change": -2.13,
    "trend": "giu",
-   "rsi": 42.2
+   "rsi": 41.3
   },
-  "skip": "GC=F: quota giornaliera esaurita",
+  "skip": "SI=F: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 75,
    "avg": -0.014,
    "total": -1.0,
    "wr": 55,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
