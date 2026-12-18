@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-18T09:38Z",
-  "news": "Block $964M penalty hurts crypto exposure, bearish pressure",
+  "utc": "2026-12-18T09:44Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "BTC-USD",
-  "chart": "regola: trend e movimento dalla stessa parte",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-18",
  "last_rules": {
-  "utc": "2026-12-18T09:39Z",
+  "utc": "2026-12-18T09:44Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 2.45,
+   "change": 2.06,
    "trend": "su",
-   "rsi": 47.1
+   "rsi": 46.9
   },
-  "skip": "risk: cooldown: ^VIX uscita 0.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 1.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
