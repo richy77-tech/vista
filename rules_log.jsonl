@@ -19148,3 +19148,5 @@
 {"ts": "2026-12-18T02:48Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -0.88, "trend": "giu", "rsi": 42.6}, "skip": "SI=F: gia' aperta", "risk": null}
 {"ts": "2026-12-18T02:51Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -1.01, "trend": "giu", "rsi": 42.5}, "skip": "SI=F: gia' aperta", "risk": null}
 {"ts": "2026-12-18T02:53Z", "kind": "skip", "pick": {"sym": "SI=F", "side": "short", "rr": 2.0, "change": -1.15, "trend": "giu", "rsi": 42.4}, "skip": "SI=F: gia' aperta", "risk": null}
+{"ts": "2026-12-18T02:56Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -0.92, "trend": "giu", "rsi": 44.7}, "skip": "risk: cooldown: GC=F uscita 0.3h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 0.3h fa, cooldown 6h"}
+{"ts": "2026-12-18T02:59Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -0.92, "trend": "giu", "rsi": 44.7}, "skip": "risk: cooldown: GC=F uscita 0.4h fa, cooldown 6h", "risk": "cooldown: GC=F uscita 0.4h fa, cooldown 6h"}
