@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-18T03:05Z",
+  "utc": "2026-12-18T03:18Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "JPY=X",
   "chart": "regola: trend o movimento non confermano",
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-18",
  "last_rules": {
-  "utc": "2026-12-18T03:05Z",
+  "utc": "2026-12-18T03:18Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.96,
+   "change": -1.01,
    "trend": "giu",
-   "rsi": 44.6
+   "rsi": 44.5
   },
-  "skip": "risk: cooldown: GC=F uscita 0.5h fa, cooldown 6h",
+  "skip": "GC=F: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 75,
    "avg": -0.008,
    "total": -0.6,
-   "wr": 56,
-   "open": 0
+   "wr": 58,
+   "open": 1
   }
  },
  "paused": false
