@@ -19226,3 +19226,5 @@
 {"ts": "2026-12-18T08:28Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.2, "trend": "giu", "rsi": 44.1}, "skip": "GC=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-18T08:31Z", "kind": "open", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 3.97, "trend": "su", "rsi": 47.6}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.86R"}
 {"ts": "2026-12-18T08:34Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 3.78, "trend": "su", "rsi": 47.5}, "skip": "^VIX: gia' aperta", "risk": null}
+{"ts": "2026-12-18T08:37Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 3.73, "trend": "su", "rsi": 47.5}, "skip": "^VIX: gia' aperta", "risk": null}
+{"ts": "2026-12-18T08:40Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 3.68, "trend": "su", "rsi": 47.5}, "skip": "^VIX: gia' aperta", "risk": null}
