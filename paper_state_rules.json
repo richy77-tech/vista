@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "GC=F": {
+   "symbol": "GC=F",
+   "side": "short",
+   "entry": 3675.10009765625,
+   "stop": 3836.521562848772,
+   "target": 3352.2571672712056,
+   "atr": 107.61431012834821,
+   "bars": 1,
+   "entry_ts": "2026-12-19T00:00+00:00",
+   "reason": "regole: trend giu, movimento -1.59%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 43.25844680867853,
+    "change": -1.5932094051339218
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
