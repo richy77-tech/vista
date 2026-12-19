@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-19T00:09Z",
+  "utc": "2026-12-19T00:15Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "ETH-USD",
   "chart": "regola: trend o movimento non confermano",
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-19",
  "last_rules": {
-  "utc": "2026-12-19T00:09Z",
+  "utc": "2026-12-19T00:15Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
@@ -22,14 +22,14 @@
    "trend": "giu",
    "rsi": 43.3
   },
-  "skip": "GC=F: gia' aperta",
+  "skip": "risk: cooldown: GC=F uscita 0.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
-   "moved": 75,
+   "moved": 74,
    "avg": -0.014,
-   "total": -1.0,
-   "wr": 55,
-   "open": 1
+   "total": -1.1,
+   "wr": 54,
+   "open": 0
   }
  },
  "paused": false
