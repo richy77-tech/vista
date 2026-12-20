@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-20T10:28Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "EURUSD=X",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-20T10:33Z",
+  "news": "North Korean hack news spooks crypto, prompting short pressure",
+  "news_sym": "BTC-USD",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-20",
  "last_rules": {
-  "utc": "2026-12-20T10:28Z",
+  "utc": "2026-12-20T10:34Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
@@ -25,11 +25,11 @@
   "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
-   "moved": 71,
+   "moved": 72,
    "avg": -0.02,
    "total": -1.4,
-   "wr": 52,
-   "open": 1
+   "wr": 51,
+   "open": 0
   }
  },
  "paused": false
