@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-20T03:40Z",
+  "utc": "2026-12-20T03:46Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "EURUSD=X",
-  "chart": "downtrend, price at 20-day low, RSI 30, today down",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-20",
  "last_rules": {
-  "utc": "2026-12-20T03:40Z",
+  "utc": "2026-12-20T03:46Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 43.4
   },
-  "skip": "risk: cooldown: GC=F uscita 3.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 3.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 72,
