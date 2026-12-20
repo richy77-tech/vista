@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-20T06:25Z",
+  "utc": "2026-12-20T06:31Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "EURUSD=X",
   "chart": "regola: trend o movimento non confermano",
@@ -13,7 +13,7 @@
  },
  "last_audit": "2026-12-20",
  "last_rules": {
-  "utc": "2026-12-20T06:25Z",
+  "utc": "2026-12-20T06:31Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
@@ -22,14 +22,14 @@
    "trend": "giu",
    "rsi": 43.4
   },
-  "skip": "GC=F: gia' aperta",
+  "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
-   "moved": 72,
-   "avg": -0.016,
-   "total": -1.2,
-   "wr": 53,
-   "open": 1
+   "moved": 71,
+   "avg": -0.02,
+   "total": -1.4,
+   "wr": 52,
+   "open": 0
   }
  },
  "paused": false
