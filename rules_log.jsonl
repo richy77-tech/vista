@@ -19860,3 +19860,5 @@
 {"ts": "2026-12-20T13:49Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.52, "trend": "giu", "rsi": 43.4}, "skip": "GC=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-20T13:52Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.52, "trend": "giu", "rsi": 43.4}, "skip": "GC=F: quota giornaliera esaurita", "risk": null}
 {"ts": "2026-12-20T13:55Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.52, "trend": "giu", "rsi": 43.4}, "skip": "GC=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-20T13:58Z", "kind": "skip", "pick": {"sym": "GC=F", "side": "short", "rr": 2.0, "change": -1.52, "trend": "giu", "rsi": 43.4}, "skip": "GC=F: quota giornaliera esaurita", "risk": null}
+{"ts": "2026-12-20T14:00Z", "kind": "open", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -2.08, "trend": "giu", "rsi": 47.9}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.90R"}

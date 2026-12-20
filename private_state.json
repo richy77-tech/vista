@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-20T13:55Z",
+  "utc": "2026-12-20T14:00Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "EURUSD=X",
   "chart": "regola: trend o movimento non confermano",
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-20",
  "last_rules": {
-  "utc": "2026-12-20T13:55Z",
+  "utc": "2026-12-20T14:00Z",
   "pick": {
-   "sym": "GC=F",
+   "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.52,
+   "change": -2.08,
    "trend": "giu",
-   "rsi": 43.4
+   "rsi": 47.9
   },
-  "skip": "GC=F: quota giornaliera esaurita",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 72,
    "avg": -0.02,
    "total": -1.4,
    "wr": 51,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false

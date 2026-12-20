@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "ETH-USD": {
+   "symbol": "ETH-USD",
+   "side": "short",
+   "entry": 1530.9000244140625,
+   "stop": 1657.200879778181,
+   "target": 1278.2983136858259,
+   "atr": 84.20057024274554,
+   "bars": 0,
+   "entry_ts": "2026-12-20T14:00+00:00",
+   "reason": "regole: trend giu, movimento -2.08%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 47.90140495237474,
+    "change": -2.07618003549613
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",
