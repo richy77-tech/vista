@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-21T22:05Z",
+  "utc": "2026-12-21T22:11Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
   "chart": "regola: trend o movimento non confermano",
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-21",
  "last_rules": {
-  "utc": "2026-12-21T22:05Z",
+  "utc": "2026-12-21T22:11Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -4.02,
+   "change": -4.09,
    "trend": "giu",
-   "rsi": 43.9
+   "rsi": 43.8
   },
   "skip": "ETH-USD: quota giornaliera esaurita",
   "stats": {
