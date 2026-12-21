@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-21T03:54Z",
-  "news": "notizie forti ma su asset non seguiti: AUD (Has Australia’s economic luck finally run out?) | BINANCE (Binance restricts KuCoin transactions following EU sanctions)",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-21T04:00Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "EURUSD=X",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-21",
  "last_rules": {
-  "utc": "2026-12-21T03:54Z",
+  "utc": "2026-12-21T04:00Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -3.82,
+   "change": -3.86,
    "trend": "giu",
-   "rsi": 45.9
+   "rsi": 45.8
   },
-  "skip": null,
+  "skip": "ETH-USD: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 73,
