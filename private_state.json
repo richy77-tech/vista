@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-21T03:49Z",
+  "utc": "2026-12-21T03:54Z",
   "news": "notizie forti ma su asset non seguiti: AUD (Has Australia’s economic luck finally run out?) | BINANCE (Binance restricts KuCoin transactions following EU sanctions)",
   "news_sym": null,
   "chart": null,
@@ -13,23 +13,23 @@
  },
  "last_audit": "2026-12-21",
  "last_rules": {
-  "utc": "2026-12-21T03:49Z",
+  "utc": "2026-12-21T03:54Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -3.87,
+   "change": -3.82,
    "trend": "giu",
-   "rsi": 45.8
+   "rsi": 45.9
   },
-  "skip": "risk: cooldown: ETH-USD uscita 5.9h fa, cooldown 6h",
+  "skip": null,
   "stats": {
    "n": 100,
    "moved": 73,
    "avg": -0.021,
    "total": -1.5,
    "wr": 51,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
