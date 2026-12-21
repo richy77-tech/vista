@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-21T08:03Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-21T08:08Z",
+  "news": "Security breach news likely triggers crypto sell‑off",
+  "news_sym": "BTC-USD",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-21",
  "last_rules": {
-  "utc": "2026-12-21T08:03Z",
+  "utc": "2026-12-21T08:08Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.36,
+   "change": -1.39,
    "trend": "giu",
    "rsi": 46.9
   },
-  "skip": "risk: cooldown: ETH-USD uscita 3.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: ETH-USD uscita 4.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 73,
