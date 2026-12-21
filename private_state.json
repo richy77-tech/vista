@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-21T11:53Z",
+  "utc": "2026-12-21T11:58Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
   "chart": "regola: trend o movimento non confermano",
@@ -13,12 +13,12 @@
  },
  "last_audit": "2026-12-21",
  "last_rules": {
-  "utc": "2026-12-21T11:53Z",
+  "utc": "2026-12-21T11:58Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.85,
+   "change": -2.86,
    "trend": "giu",
    "rsi": 45.1
   },
