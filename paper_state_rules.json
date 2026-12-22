@@ -1,5 +1,24 @@
 {
- "open": {},
+ "open": {
+  "^VIX": {
+   "symbol": "^VIX",
+   "side": "long",
+   "entry": 17.56999969482422,
+   "stop": 12.657499040876116,
+   "target": 27.395001002720424,
+   "atr": 3.275000435965402,
+   "bars": 1,
+   "entry_ts": "2026-12-22T08:43+00:00",
+   "reason": "regole: trend su, movimento +3.35%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "su",
+    "rsi": 42.59573054576569,
+    "change": 3.352939381318934
+   }
+  }
+ },
  "closed": [
   {
    "symbol": "GC=F",

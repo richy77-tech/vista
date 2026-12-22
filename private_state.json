@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-22T08:40Z",
-  "news": "notizie forti ma su asset non seguiti: INSURANCE SECTOR (The price of risk: Insurers' 2027 outlook amid hurricanes, war and El )",
-  "news_sym": null,
-  "chart": null,
+  "utc": "2026-12-22T08:46Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "EURUSD=X",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-22T08:41Z",
+  "utc": "2026-12-22T08:46Z",
   "pick": {
    "sym": "NG=F",
    "side": "long",
    "rr": 2.0,
-   "change": 3.57,
+   "change": 3.29,
    "trend": "su",
-   "rsi": 53.2
+   "rsi": 52.9
   },
   "skip": "risk: cooldown: NG=F uscita 1.4h fa, cooldown 6h",
   "stats": {
@@ -29,7 +29,7 @@
    "avg": -0.016,
    "total": -1.2,
    "wr": 56,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
