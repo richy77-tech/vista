@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-22T14:35Z",
+  "utc": "2026-12-22T14:41Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "^GSPC",
-  "chart": "Flat trend, neutral RSI, tiny volume",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-22T14:35Z",
+  "utc": "2026-12-22T14:41Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 42.5
   },
-  "skip": "risk: cooldown: ^VIX uscita 5.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 5.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
