@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-22T09:14Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "EURUSD=X",
-  "chart": "Downtrend, low RSI, price near 20‑day low, slight rise",
+  "utc": "2026-12-22T09:20Z",
+  "news": "nessuna notizia forte con verso",
+  "news_sym": null,
+  "chart": null,
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-22T09:15Z",
+  "utc": "2026-12-22T09:20Z",
   "pick": {
-   "sym": "NG=F",
+   "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 3.57,
+   "change": 3.53,
    "trend": "su",
-   "rsi": 53.2
+   "rsi": 42.7
   },
-  "skip": "risk: cooldown: NG=F uscita 1.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 0.4h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
