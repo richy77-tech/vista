@@ -20728,19 +20728,5 @@
 {"ts": "2026-12-23T05:44Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "risk: cooldown: ^VIX uscita 5.1h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.1h fa, cooldown 6h"}
 {"ts": "2026-12-23T05:47Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "risk: cooldown: ^VIX uscita 5.2h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.2h fa, cooldown 6h"}
 {"ts": "2026-12-23T05:50Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "risk: cooldown: ^VIX uscita 5.2h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.2h fa, cooldown 6h"}
-{"ts": "2026-12-23T05:53Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "risk: cooldown: ^VIX uscita 5.3h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.3h fa, cooldown 6h"}
-{"ts": "2026-12-23T05:56Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "risk: cooldown: ^VIX uscita 5.3h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.3h fa, cooldown 6h"}
-{"ts": "2026-12-23T05:59Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "risk: cooldown: ^VIX uscita 5.4h fa, cooldown 6h", "risk": "cooldown: ^VIX uscita 5.4h fa, cooldown 6h"}
-{"ts": "2026-12-23T06:02Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:05Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:08Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:11Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:14Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:17Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:20Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:22Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:25Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:28Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:31Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:34Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
-{"ts": "2026-12-23T06:37Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-23T06:47Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-23T06:50Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
