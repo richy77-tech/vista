@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T15:18Z",
+  "utc": "2026-12-23T15:24Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "prezzo sopra range medio",
+  "chart": "RSI alto, trend ma contrasto",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T15:18Z",
+  "utc": "2026-12-23T15:24Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -3.7,
+   "change": -3.6,
    "trend": "giu",
    "rsi": 39.8
   },
