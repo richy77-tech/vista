@@ -1,42 +1,5 @@
 {
- "open": {
-  "ETH-USD": {
-   "symbol": "ETH-USD",
-   "side": "short",
-   "entry": 1522.1300048828125,
-   "stop": 1646.3895874023438,
-   "target": 1273.61083984375,
-   "atr": 82.8397216796875,
-   "bars": 4,
-   "entry_ts": "2026-12-23T07:15+00:00",
-   "reason": "regole: trend giu, movimento -1.48%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "giu",
-    "rsi": 47.70513292024737,
-    "change": -1.4809124383213224
-   }
-  },
-  "BTC-USD": {
-   "symbol": "BTC-USD",
-   "side": "short",
-   "entry": 47315.01171875,
-   "stop": 50798.06403459821,
-   "target": 40348.90708705357,
-   "atr": 2322.0348772321427,
-   "bars": 3,
-   "entry_ts": "2026-12-23T07:25+00:00",
-   "reason": "regole: trend giu, movimento -1.39%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "giu",
-    "rsi": 41.956273914056204,
-    "change": -1.3932029559953893
-   }
-  }
- },
+ "open": {},
  "closed": [
   {
    "symbol": "GC=F",
@@ -4767,6 +4730,50 @@
    "exit_ts": "2026-12-23T05:15+00:00",
    "exit_reason": "time",
    "r": -0.051
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "short",
+   "entry": 1522.1300048828125,
+   "stop": 1646.3895874023438,
+   "target": 1273.61083984375,
+   "atr": 82.8397216796875,
+   "bars": 5,
+   "entry_ts": "2026-12-23T07:15+00:00",
+   "reason": "regole: trend giu, movimento -1.48%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 47.70513292024737,
+    "change": -1.4809124383213224
+   },
+   "exit": 1520.969970703125,
+   "exit_ts": "2026-12-23T07:35+00:00",
+   "exit_reason": "time",
+   "r": 0.009
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "short",
+   "entry": 47315.01171875,
+   "stop": 50798.06403459821,
+   "target": 40348.90708705357,
+   "atr": 2322.0348772321427,
+   "bars": 5,
+   "entry_ts": "2026-12-23T07:25+00:00",
+   "reason": "regole: trend giu, movimento -1.39%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 41.956273914056204,
+    "change": -1.3932029559953893
+   },
+   "exit": 47199.2109375,
+   "exit_ts": "2026-12-23T07:38+00:00",
+   "exit_reason": "time",
+   "r": 0.033
   }
  ]
 }
