@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T08:37Z",
-  "news": "Dati macro ECB sorprendono sul cambio",
+  "utc": "2026-12-23T08:43Z",
+  "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "EURUSD=X",
-  "chart": "Prezzo contro trend giornaliero",
+  "chart": "price near 20d low, not near EMA",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T08:37Z",
+  "utc": "2026-12-23T08:43Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
    "rr": 2.0,
-   "change": 2.0,
+   "change": 2.06,
    "trend": "su",
-   "rsi": 42.1
+   "rsi": 42.2
   },
   "skip": "^VIX: gia' aperta",
   "stats": {

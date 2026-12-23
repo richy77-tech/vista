@@ -20762,3 +20762,5 @@
 {"ts": "2026-12-23T08:31Z", "kind": "open", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 1.65, "trend": "su", "rsi": 42.0}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.45R"}
 {"ts": "2026-12-23T08:34Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.57, "trend": "giu", "rsi": 47.6}, "skip": "risk: cooldown: ETH-USD uscita 1.0h fa, cooldown 6h", "risk": "cooldown: ETH-USD uscita 1.0h fa, cooldown 6h"}
 {"ts": "2026-12-23T08:37Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.0, "trend": "su", "rsi": 42.1}, "skip": "^VIX: gia' aperta", "risk": null}
+{"ts": "2026-12-23T08:40Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.0, "trend": "su", "rsi": 42.1}, "skip": "^VIX: gia' aperta", "risk": null}
+{"ts": "2026-12-23T08:43Z", "kind": "skip", "pick": {"sym": "^VIX", "side": "long", "rr": 2.0, "change": 2.06, "trend": "su", "rsi": 42.2}, "skip": "^VIX: gia' aperta", "risk": null}
