@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T15:24Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-23T15:29Z",
+  "news": "Core CPI hits 3‑yr high, fuels Fed tightening expectations",
   "news_sym": "DX-Y.NYB",
-  "chart": "RSI alto, trend ma contrasto",
+  "chart": "RSI 68 su trend up conferma momentum",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T15:24Z",
+  "utc": "2026-12-23T15:26Z",
   "pick": {
-   "sym": "BTC-USD",
+   "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -3.6,
+   "change": -3.55,
    "trend": "giu",
-   "rsi": 39.8
+   "rsi": 45.3
   },
-  "skip": "BTC-USD: gia' aperta",
+  "skip": "ETH-USD: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 75,
