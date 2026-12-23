@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T19:17Z",
+  "utc": "2026-12-23T19:23Z",
   "news": "Dati macro ECB sorprendono sul cambio",
   "news_sym": "EURUSD=X",
-  "chart": "RSI 32 in discesa vs trend ribassista",
+  "chart": "Prezzo sotto EMA, trend down",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T19:17Z",
+  "utc": "2026-12-23T19:23Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.16,
+   "change": -2.15,
    "trend": "giu",
    "rsi": 41.2
   },
