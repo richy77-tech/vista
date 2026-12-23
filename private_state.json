@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T15:13Z",
+  "utc": "2026-12-23T15:18Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "DX-Y.NYB",
-  "chart": "RSI 69 segue trend rialzista",
+  "chart": "prezzo sopra range medio",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T15:13Z",
+  "utc": "2026-12-23T15:18Z",
   "pick": {
-   "sym": "ETH-USD",
+   "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -3.25,
+   "change": -3.7,
    "trend": "giu",
-   "rsi": 45.7
+   "rsi": 39.8
   },
-  "skip": "ETH-USD: quota giornaliera esaurita",
+  "skip": "BTC-USD: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 75,
    "avg": -0.001,
    "total": -0.0,
    "wr": 60,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
