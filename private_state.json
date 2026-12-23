@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T08:31Z",
+  "utc": "2026-12-23T08:37Z",
   "news": "Dati macro ECB sorprendono sul cambio",
   "news_sym": "EURUSD=X",
-  "chart": "prezzo in range basso, trend contro",
+  "chart": "Prezzo contro trend giornaliero",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T08:29Z",
+  "utc": "2026-12-23T08:37Z",
   "pick": {
-   "sym": "ETH-USD",
-   "side": "short",
+   "sym": "^VIX",
+   "side": "long",
    "rr": 2.0,
-   "change": -1.56,
-   "trend": "giu",
-   "rsi": 47.6
+   "change": 2.0,
+   "trend": "su",
+   "rsi": 42.1
   },
-  "skip": "risk: cooldown: ETH-USD uscita 0.9h fa, cooldown 6h",
+  "skip": "^VIX: gia' aperta",
   "stats": {
    "n": 100,
    "moved": 75,
    "avg": -0.001,
    "total": -0.1,
    "wr": 59,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
