@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-23T01:34Z",
+  "utc": "2026-12-23T01:40Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "EURUSD=X",
-  "chart": "regola: trend o movimento non confermano",
+  "chart": "Trend down, price near bottom, RSI 34, today down",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-23T01:34Z",
+  "utc": "2026-12-23T01:40Z",
   "pick": {
    "sym": "^VIX",
    "side": "long",
@@ -22,7 +22,7 @@
    "trend": "su",
    "rsi": 42.2
   },
-  "skip": "risk: cooldown: ^VIX uscita 1.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^VIX uscita 1.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
