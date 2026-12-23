@@ -7,7 +7,7 @@
    "stop": 1646.3895874023438,
    "target": 1273.61083984375,
    "atr": 82.8397216796875,
-   "bars": 0,
+   "bars": 2,
    "entry_ts": "2026-12-23T07:15+00:00",
    "reason": "regole: trend giu, movimento -1.48%",
    "headline": "",
@@ -16,6 +16,24 @@
     "trend": "giu",
     "rsi": 47.70513292024737,
     "change": -1.4809124383213224
+   }
+  },
+  "BTC-USD": {
+   "symbol": "BTC-USD",
+   "side": "short",
+   "entry": 47315.01171875,
+   "stop": 50798.06403459821,
+   "target": 40348.90708705357,
+   "atr": 2322.0348772321427,
+   "bars": 1,
+   "entry_ts": "2026-12-23T07:25+00:00",
+   "reason": "regole: trend giu, movimento -1.39%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 41.956273914056204,
+    "change": -1.3932029559953893
    }
   }
  },
