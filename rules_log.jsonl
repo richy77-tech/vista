@@ -21172,3 +21172,5 @@
 {"ts": "2026-12-24T06:12Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.46, "trend": "giu", "rsi": 42.9}, "skip": "risk: cooldown: BTC-USD uscita 6.0h fa, cooldown 6h", "risk": "cooldown: BTC-USD uscita 6.0h fa, cooldown 6h"}
 {"ts": "2026-12-24T06:15Z", "kind": "open", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.43, "trend": "giu", "rsi": 42.9}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.24R"}
 {"ts": "2026-12-24T06:18Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-24T06:20Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.37, "trend": "giu", "rsi": 43.0}, "skip": "BTC-USD: gia' aperta", "risk": null}
+{"ts": "2026-12-24T06:23Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
