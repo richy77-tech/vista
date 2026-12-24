@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-24T00:58Z",
+  "utc": "2026-12-24T01:04Z",
   "news": "Criptovalute sotto pressione dopo rialzo tassi BCE",
   "news_sym": "BTC-USD",
-  "chart": "prezzo sotto range medio, RSI negativo",
+  "chart": "prezzo in discesa, RSI 41 sconta vendite",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-24T00:58Z",
+  "utc": "2026-12-24T01:04Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.26,
+   "change": -2.29,
    "trend": "giu",
    "rsi": 41.1
   },
-  "skip": "risk: cooldown: BTC-USD uscita 0.7h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 0.8h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
