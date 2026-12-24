@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-24T06:50Z",
+  "utc": "2026-12-24T06:55Z",
   "news": "Decisioni ECB oltre tassi possono muovere euro",
   "news_sym": "EURUSD=X",
   "chart": "RSI estremo a 33 contra trend corto",
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-24T06:50Z",
+  "utc": "2026-12-24T06:55Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.83,
+   "change": -0.91,
    "trend": "giu",
-   "rsi": 42.5
+   "rsi": 42.4
   },
   "skip": "BTC-USD: quota giornaliera esaurita",
   "stats": {
