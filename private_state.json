@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-26T15:03Z",
-  "news": "AI hacking threat to crypto reserves",
-  "news_sym": "BTC-USD",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-26T15:08Z",
+  "news": "Decisions may shift ECB policy outlook",
+  "news_sym": "EURUSD=X",
+  "chart": "RSI 32 e trend discendente",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-26T15:03Z",
+  "utc": "2026-12-26T15:08Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.12,
+   "change": -1.1,
    "trend": "giu",
-   "rsi": 47.7
+   "rsi": 47.8
   },
   "skip": "BTC-USD: quota giornaliera esaurita",
   "stats": {
