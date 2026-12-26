@@ -22006,3 +22006,5 @@
 {"ts": "2026-12-26T07:11Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.58, "trend": "giu", "rsi": 46.7}, "skip": "risk: cooldown: BTC-USD uscita 3.0h fa, cooldown 6h", "risk": "cooldown: BTC-USD uscita 3.0h fa, cooldown 6h"}
 {"ts": "2026-12-26T07:14Z", "kind": "open", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.81, "trend": "giu", "rsi": 50.6}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -1.28R"}
 {"ts": "2026-12-26T07:16Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.85, "trend": "giu", "rsi": 50.6}, "skip": "ETH-USD: gia' aperta", "risk": null}
+{"ts": "2026-12-26T07:19Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.82, "trend": "giu", "rsi": 50.6}, "skip": "ETH-USD: gia' aperta", "risk": null}
+{"ts": "2026-12-26T07:21Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.82, "trend": "giu", "rsi": 50.6}, "skip": "ETH-USD: gia' aperta", "risk": null}
