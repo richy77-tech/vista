@@ -1,24 +1,5 @@
 {
- "open": {
-  "BTC-USD": {
-   "symbol": "BTC-USD",
-   "side": "short",
-   "entry": 48793.71875,
-   "stop": 52250.66880580357,
-   "target": 41879.818638392855,
-   "atr": 2304.633370535714,
-   "bars": 4,
-   "entry_ts": "2026-12-26T10:12+00:00",
-   "reason": "regole: trend giu, movimento -2.13%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "giu",
-    "rsi": 46.514280045070706,
-    "change": -2.130951960285098
-   }
-  }
- },
+ "open": {},
  "closed": [
   {
    "symbol": "GC=F",
@@ -4947,6 +4928,28 @@
    "exit_ts": "2026-12-26T07:26+00:00",
    "exit_reason": "time",
    "r": -0.006
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "short",
+   "entry": 48793.71875,
+   "stop": 52250.66880580357,
+   "target": 41879.818638392855,
+   "atr": 2304.633370535714,
+   "bars": 5,
+   "entry_ts": "2026-12-26T10:12+00:00",
+   "reason": "regole: trend giu, movimento -2.13%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 46.514280045070706,
+    "change": -2.130951960285098
+   },
+   "exit": 48863.4296875,
+   "exit_ts": "2026-12-26T10:25+00:00",
+   "exit_reason": "time",
+   "r": -0.02
   }
  ]
 }
