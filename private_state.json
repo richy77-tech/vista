@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-26T07:57Z",
+  "utc": "2026-12-26T08:02Z",
   "news": "Geopolitical threat scaring investors",
   "news_sym": "BTC-USD",
-  "chart": "RSI 47 in discesa, prezzo vicino max day",
+  "chart": "price near top of range with down RSI",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-26T07:57Z",
+  "utc": "2026-12-26T08:02Z",
   "pick": {
-   "sym": "ETH-USD",
+   "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.47,
+   "change": -1.34,
    "trend": "giu",
-   "rsi": 51.1
+   "rsi": 47.5
   },
-  "skip": "risk: cooldown: ETH-USD uscita 0.5h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 3.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 75,
