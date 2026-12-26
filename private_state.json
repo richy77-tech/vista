@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-26T07:21Z",
+  "utc": "2026-12-26T07:26Z",
   "news": "Geopolitical threat scaring investors",
   "news_sym": "BTC-USD",
-  "chart": "RSI 47 in discesa, nessun segnale di inversione",
+  "chart": "RSI 47 + chiusura sotto min20g",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-26T07:21Z",
+  "utc": "2026-12-26T07:24Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.82,
+   "change": -1.75,
    "trend": "giu",
-   "rsi": 50.6
+   "rsi": 50.7
   },
   "skip": "ETH-USD: gia' aperta",
   "stats": {
