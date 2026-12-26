@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-26T04:13Z",
+  "utc": "2026-12-26T04:18Z",
   "news": "Geopolitical threat scaring investors",
   "news_sym": "BTC-USD",
-  "chart": "prezzo sotto EMA, RSI neutro ma trend negativo",
+  "chart": "RSI 47 non e' estremo, lascia spazio a movimento",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-26T04:13Z",
+  "utc": "2026-12-26T04:18Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.63,
+   "change": -0.69,
    "trend": "giu",
-   "rsi": 46.7
+   "rsi": 46.6
   },
   "skip": "risk: cooldown: BTC-USD uscita 0.1h fa, cooldown 6h",
   "stats": {
