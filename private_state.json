@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-28T05:06Z",
-  "news": "Decisioni BCE aggiuntive ai tassi",
-  "news_sym": "EURUSD=X",
-  "chart": "RSI 34, trend giù, prezzo 9% dal min",
+  "utc": "2026-12-28T05:12Z",
+  "news": "Hack loss triggers ETH sell pressure",
+  "news_sym": "ETH-USD",
+  "chart": "prezzo sotto EMA, RSI neutro",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-28T05:07Z",
+  "utc": "2026-12-28T05:12Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.2,
+   "change": -2.03,
    "trend": "giu",
-   "rsi": 45.0
+   "rsi": 45.2
   },
-  "skip": "risk: cooldown: BTC-USD uscita 4.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 5.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 78,
