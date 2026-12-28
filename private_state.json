@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-28T12:45Z",
+  "utc": "2026-12-28T12:50Z",
   "news": "Dati macro ECB sorprendono sul cambio",
   "news_sym": "EURUSD=X",
   "chart": "price sotto EMA, RSI 32 non rimbalza",
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-28T12:45Z",
+  "utc": "2026-12-28T12:50Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.79,
+   "change": -2.8,
    "trend": "giu",
    "rsi": 47.9
   },
-  "skip": "risk: cooldown: ETH-USD uscita 5.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: ETH-USD uscita 5.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 80,
