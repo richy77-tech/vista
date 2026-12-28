@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-28T23:49Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "movimento di oggi supporta lLong",
+  "utc": "2026-12-28T23:54Z",
+  "news": "Decisioni ECB inattese",
+  "news_sym": "EURUSD=X",
+  "chart": "Prezzo sotto trend EMA",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-28T23:49Z",
+  "utc": "2026-12-28T23:54Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.84,
+   "change": -0.73,
    "trend": "giu",
-   "rsi": 40.9
+   "rsi": 41.1
   },
   "skip": "GC=F: quota giornaliera esaurita",
   "stats": {
