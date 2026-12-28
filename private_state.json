@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-28T21:33Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "^GSPC",
-  "chart": "movimento di oggi supporta lLong",
+  "utc": "2026-12-28T21:38Z",
+  "news": "Decisioni ECB inattese",
+  "news_sym": "EURUSD=X",
+  "chart": "RSI 32 su trend down conferma vendita",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-28T21:30Z",
+  "utc": "2026-12-28T21:38Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.07,
+   "change": -1.11,
    "trend": "giu",
-   "rsi": 50.5
+   "rsi": 50.4
   },
   "skip": "ETH-USD: quota giornaliera esaurita",
   "stats": {
    "n": 100,
-   "moved": 81,
+   "moved": 82,
    "avg": -0.002,
    "total": -0.2,
    "wr": 54,
-   "open": 1
+   "open": 0
   }
  },
  "paused": false
