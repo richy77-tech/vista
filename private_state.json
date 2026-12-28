@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-28T02:41Z",
-  "news": "Possibile escalation dazi Cina-USA",
-  "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo sopra ATR max, trend confermato",
+  "utc": "2026-12-28T02:46Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "ETH-USD",
+  "chart": "RSI 50 non spinge nè long nè short",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-28T02:41Z",
+  "utc": "2026-12-28T02:46Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.27,
+   "change": -1.67,
    "trend": "giu",
-   "rsi": 46.1
+   "rsi": 45.6
   },
-  "skip": "risk: cooldown: BTC-USD uscita 2.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 2.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 78,
