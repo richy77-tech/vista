@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-28T15:55Z",
+  "utc": "2026-12-28T16:01Z",
   "news": "Goldman Sachs 2027 playbook shift",
   "news_sym": "EURUSD=X",
-  "chart": "prezzo sotto EMA, RSI 32, range alto",
+  "chart": "RSI 33 non conferma",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-28T15:56Z",
+  "utc": "2026-12-28T16:01Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.39,
+   "change": -2.53,
    "trend": "giu",
-   "rsi": 48.5
+   "rsi": 48.3
   },
   "skip": "ETH-USD: quota giornaliera esaurita",
   "stats": {
