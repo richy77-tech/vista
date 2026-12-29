@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T11:24Z",
+  "utc": "2026-12-29T11:30Z",
   "news": "whale trigger per liquidation cascade",
   "news_sym": "ETH-USD",
-  "chart": "RSI 49 neutro, trend giù ma debole",
+  "chart": "RSI non estremo contro trend discendente",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T11:24Z",
+  "utc": "2026-12-29T11:30Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.66,
+   "change": -1.58,
    "trend": "giu",
-   "rsi": 48.9
+   "rsi": 49.1
   },
-  "skip": "risk: cooldown: ETH-USD uscita 3.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: ETH-USD uscita 3.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
