@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T01:02Z",
-  "news": "Decisioni ECB al di là dei tassi",
-  "news_sym": "EURUSD=X",
-  "chart": "prezzo sotto EMA, RSI 34 estremo basso",
+  "utc": "2026-12-29T01:07Z",
+  "news": "Aave proposal to unwind $477M ETH positions",
+  "news_sym": "ETH-USD",
+  "chart": "price near 20d lows with downtrend",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T00:59Z",
+  "utc": "2026-12-29T01:07Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.81,
+   "change": -0.83,
    "trend": "giu",
    "rsi": 40.9
   },
-  "skip": "risk: cooldown: GC=F uscita 3.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 3.6h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
    "avg": -0.002,
    "total": -0.2,
    "wr": 54,
-   "open": 0
+   "open": 1
   }
  },
  "paused": false
