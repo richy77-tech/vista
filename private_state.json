@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T04:43Z",
-  "news": "Aave proposal may trigger large ETH unwind, bearish pressure",
-  "news_sym": "ETH-USD",
-  "chart": "Prezzo sopra ATR%, range alto",
+  "utc": "2026-12-29T04:48Z",
+  "news": "Decisioni ECB al di là dei tassi",
+  "news_sym": "EURUSD=X",
+  "chart": "RSI 33 estremo in discesa",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T04:43Z",
+  "utc": "2026-12-29T04:48Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 56.5
   },
-  "skip": "risk: cooldown: ^IXIC uscita 0.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: ^IXIC uscita 0.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
