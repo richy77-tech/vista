@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T00:41Z",
+  "utc": "2026-12-29T00:46Z",
   "news": "Decisioni ECB al di là dei tassi",
   "news_sym": "EURUSD=X",
-  "chart": "RSI 34 in discesa contro trend",
+  "chart": "prezzo sotto EMA, RSI 34 estremo basso",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T00:41Z",
+  "utc": "2026-12-29T00:46Z",
   "pick": {
    "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.97,
+   "change": -0.91,
    "trend": "giu",
-   "rsi": 40.6
+   "rsi": 40.7
   },
-  "skip": "risk: cooldown: GC=F uscita 3.1h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 3.2h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
