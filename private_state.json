@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T02:25Z",
-  "news": "Aave proposal may trigger $477M ETH sell pressure",
-  "news_sym": "ETH-USD",
-  "chart": "prezzo sotto ATR% recente high",
+  "utc": "2026-12-29T02:30Z",
+  "news": "Trump critica la Fed, attivismo politico sui tassi",
+  "news_sym": "^GSPC",
+  "chart": "movimento di oggi supporta lLong",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T02:25Z",
+  "utc": "2026-12-29T02:30Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.01,
+   "change": -0.62,
    "trend": "giu",
-   "rsi": 46.2
+   "rsi": 46.7
   },
-  "skip": "risk: cooldown: BTC-USD uscita 1.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 1.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
