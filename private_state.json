@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T05:39Z",
-  "news": "Decisioni ECB al di là dei tassi",
-  "news_sym": "EURUSD=X",
-  "chart": "RSI 33 estremo in discesa",
+  "utc": "2026-12-29T05:44Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "^GSPC",
+  "chart": "Momento laterale senza spinta forte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T05:39Z",
+  "utc": "2026-12-29T05:44Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
