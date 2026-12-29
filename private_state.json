@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T13:51Z",
-  "news": "Regulatory crackdown in Russia could depress Bitcoin",
+  "utc": "2026-12-29T13:56Z",
+  "news": "Regolamentazione Russia aumenta risk crypto",
   "news_sym": "BTC-USD",
-  "chart": "prezzo sotto resistenza giornaliera",
+  "chart": "RSI estremo e prezzo alto",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T13:51Z",
+  "utc": "2026-12-29T13:56Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.7,
+   "change": -1.66,
    "trend": "giu",
    "rsi": 48.9
   },
