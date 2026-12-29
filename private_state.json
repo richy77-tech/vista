@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T14:47Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-29T14:53Z",
+  "news": "New Russian law criminalising Bitcoin mining, likely bearish pressure",
   "news_sym": "BTC-USD",
-  "chart": "prezzo distante dal minimo",
+  "chart": "Prezzo in alto range contro trend short",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T14:45Z",
+  "utc": "2026-12-29T14:53Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.46,
+   "change": -1.37,
    "trend": "giu",
-   "rsi": 49.3
+   "rsi": 49.4
   },
   "skip": "ETH-USD: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 83,
-   "avg": -0.003,
-   "total": -0.2,
-   "wr": 53,
-   "open": 1
+   "avg": -0.001,
+   "total": -0.1,
+   "wr": 54,
+   "open": 0
   }
  },
  "paused": false
