@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T15:15Z",
+  "utc": "2026-12-29T15:20Z",
   "news": "Regolamentazione Russia aumenta risk crypto",
   "news_sym": "BTC-USD",
-  "chart": "Prezzo in basso, trend giù e RSI debole",
+  "chart": "RSI 45 prezzo sotto ATR 4.5%",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T15:15Z",
+  "utc": "2026-12-29T15:20Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.91,
+   "change": -1.77,
    "trend": "giu",
-   "rsi": 48.6
+   "rsi": 48.8
   },
   "skip": "ETH-USD: quota giornaliera esaurita",
   "stats": {
