@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T11:13Z",
-  "news": "Trump attacca Fed, incertezza politica",
-  "news_sym": "^GSPC",
-  "chart": "Momento laterale senza spinta forte",
+  "utc": "2026-12-29T11:19Z",
+  "news": "whale trigger per liquidation cascade",
+  "news_sym": "ETH-USD",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T11:13Z",
+  "utc": "2026-12-29T11:19Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.69,
+   "change": -1.79,
    "trend": "giu",
-   "rsi": 48.9
+   "rsi": 48.7
   },
-  "skip": "risk: cooldown: ETH-USD uscita 3.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: ETH-USD uscita 3.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
