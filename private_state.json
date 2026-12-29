@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T01:43Z",
-  "news": "Decisioni ECB al di là dei tassi",
-  "news_sym": "EURUSD=X",
-  "chart": "Prezzo max 20g lontano, trend contrario",
+  "utc": "2026-12-29T01:49Z",
+  "news": "Trump critica la Fed, attivismo politico sui tassi",
+  "news_sym": "^GSPC",
+  "chart": "movimento di oggi supporta lLong",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T01:43Z",
+  "utc": "2026-12-29T01:49Z",
   "pick": {
-   "sym": "BTC-USD",
+   "sym": "GC=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.56,
+   "change": -0.61,
    "trend": "giu",
-   "rsi": 46.8
+   "rsi": 41.4
   },
-  "skip": "risk: cooldown: BTC-USD uscita 0.5h fa, cooldown 6h",
+  "skip": "risk: cooldown: GC=F uscita 4.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
