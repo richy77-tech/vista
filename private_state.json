@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T03:16Z",
+  "utc": "2026-12-29T03:21Z",
   "news": "Trump critica la Fed, attivismo politico sui tassi",
   "news_sym": "^GSPC",
   "chart": "movimento di oggi supporta lLong",
@@ -13,16 +13,16 @@
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T03:16Z",
+  "utc": "2026-12-29T03:21Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.72,
+   "change": -0.65,
    "trend": "giu",
-   "rsi": 46.6
+   "rsi": 46.7
   },
-  "skip": "risk: cooldown: BTC-USD uscita 2.0h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 2.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
