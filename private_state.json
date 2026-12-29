@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T08:34Z",
+  "utc": "2026-12-29T08:39Z",
   "news": "Decisioni ECB al di là dei tassi",
   "news_sym": "EURUSD=X",
-  "chart": "prezzo sotto EMA, RSI 34 in ipervenduto",
+  "chart": "RSI 34 contrasta tesi long",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T08:34Z",
+  "utc": "2026-12-29T08:39Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.05,
+   "change": -0.72,
    "trend": "giu",
-   "rsi": 50.0
+   "rsi": 50.5
   },
-  "skip": "risk: cooldown: ETH-USD uscita 0.8h fa, cooldown 6h",
+  "skip": "risk: cooldown: ETH-USD uscita 0.9h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 83,
