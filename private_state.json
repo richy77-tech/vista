@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-29T19:10Z",
-  "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "DX-Y.NYB",
-  "chart": "RSI 68 in trend su conferma forza",
+  "utc": "2026-12-29T19:16Z",
+  "news": "Miniera illegale, nuova limitazione Russia",
+  "news_sym": "BTC-USD",
+  "chart": "regola: trend e movimento dalla stessa parte",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-29T19:10Z",
+  "utc": "2026-12-29T19:16Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.72,
+   "change": -2.74,
    "trend": "giu",
    "rsi": 47.3
   },
