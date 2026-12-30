@@ -4,32 +4,32 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T12:11Z",
+  "utc": "2026-12-30T12:16Z",
   "news": "Dati macro ECB sorprendono sul cambio",
   "news_sym": "EURUSD=X",
-  "chart": "prezzo sotto resistenza vicina",
+  "chart": "prezzo sotto media, trend negativo",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T12:11Z",
+  "utc": "2026-12-30T12:16Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.61,
+   "change": -2.74,
    "trend": "giu",
-   "rsi": 37.5
+   "rsi": 37.3
   },
-  "skip": "CL=F: gia' aperta",
+  "skip": "CL=F: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 82,
    "avg": -0.003,
    "total": -0.3,
-   "wr": 50,
-   "open": 1
+   "wr": 51,
+   "open": 0
   }
  },
  "paused": false
