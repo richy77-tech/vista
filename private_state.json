@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T03:16Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-30T03:21Z",
+  "news": "5bn accumulo oro gennaio",
   "news_sym": "GC=F",
-  "chart": "Trend rialzista mancante",
+  "chart": "RSI basso con trend GIU",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T03:16Z",
+  "utc": "2026-12-30T03:21Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.72,
+   "change": -1.67,
    "trend": "giu",
    "rsi": 48.9
   },
