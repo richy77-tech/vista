@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T02:02Z",
+  "utc": "2026-12-30T02:07Z",
   "news": "Decisioni ECB inattese",
   "news_sym": "EURUSD=X",
-  "chart": "Prezzo in fondo al range, trend discendente",
+  "chart": "Prezzo sotto EMA trend down",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T02:02Z",
+  "utc": "2026-12-30T02:07Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -2.16,
+   "change": -2.2,
    "trend": "giu",
    "rsi": 48.1
   },
