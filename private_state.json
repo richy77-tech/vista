@@ -4,7 +4,7 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T13:24Z",
+  "utc": "2026-12-30T13:29Z",
   "news": "Dati macro ECB sorprendono sul cambio",
   "news_sym": "EURUSD=X",
   "chart": "Prezzo sotto min20, RSI 29 contro long",
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T13:24Z",
+  "utc": "2026-12-30T13:29Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.47,
+   "change": -2.5,
    "trend": "giu",
-   "rsi": 37.7
+   "rsi": 37.6
   },
   "skip": "CL=F: quota giornaliera esaurita",
   "stats": {
