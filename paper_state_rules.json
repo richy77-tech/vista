@@ -1,23 +1,5 @@
 {
  "open": {
-  "BTC-USD": {
-   "symbol": "BTC-USD",
-   "side": "short",
-   "entry": 48559.62109375,
-   "stop": 51798.25795200893,
-   "target": 42082.347377232145,
-   "atr": 2159.091238839286,
-   "bars": 3,
-   "entry_ts": "2026-12-30T05:35+00:00",
-   "reason": "regole: trend giu, movimento -0.83%",
-   "headline": "",
-   "rules": true,
-   "context": {
-    "trend": "giu",
-    "rsi": 45.63253545348421,
-    "change": -0.8279585367363571
-   }
-  },
   "CL=F": {
    "symbol": "CL=F",
    "side": "short",
@@ -25,7 +7,7 @@
    "stop": 82.22929218837193,
    "target": 70.02142660958427,
    "atr": 2.7128590175083707,
-   "bars": 1,
+   "bars": 3,
    "entry_ts": "2026-12-30T05:46+00:00",
    "reason": "regole: trend giu, movimento -0.98%",
    "headline": "",
@@ -5383,6 +5365,28 @@
    "exit_ts": "2026-12-30T05:13+00:00",
    "exit_reason": "time",
    "r": 0.0
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "short",
+   "entry": 48559.62109375,
+   "stop": 51798.25795200893,
+   "target": 42082.347377232145,
+   "atr": 2159.091238839286,
+   "bars": 5,
+   "entry_ts": "2026-12-30T05:35+00:00",
+   "reason": "regole: trend giu, movimento -0.83%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 45.63253545348421,
+    "change": -0.8279585367363571
+   },
+   "exit": 48594.609375,
+   "exit_ts": "2026-12-30T05:54+00:00",
+   "exit_reason": "time",
+   "r": -0.011
   }
  ]
 }
