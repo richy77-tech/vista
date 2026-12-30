@@ -1,21 +1,21 @@
 {
  "open": {
-  "CL=F": {
-   "symbol": "CL=F",
+  "BTC-USD": {
+   "symbol": "BTC-USD",
    "side": "short",
-   "entry": 78.04000091552734,
-   "stop": 82.1092894417899,
-   "target": 69.90142386300224,
-   "atr": 2.7128590175083707,
-   "bars": 4,
-   "entry_ts": "2026-12-30T05:16+00:00",
-   "reason": "regole: trend giu, movimento -1.13%",
+   "entry": 48559.62109375,
+   "stop": 51798.25795200893,
+   "target": 42082.347377232145,
+   "atr": 2159.091238839286,
+   "bars": 1,
+   "entry_ts": "2026-12-30T05:35+00:00",
+   "reason": "regole: trend giu, movimento -0.83%",
    "headline": "",
    "rules": true,
    "context": {
     "trend": "giu",
-    "rsi": 39.527807561081524,
-    "change": -1.1275806235998156
+    "rsi": 45.63253545348421,
+    "change": -0.8279585367363571
    }
   }
  },
