@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T11:25Z",
+  "utc": "2026-12-30T11:30Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "RSI 37 +20g a 4% + trend giù",
+  "chart": "RSI 37 in trend discendente",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T11:25Z",
+  "utc": "2026-12-30T11:30Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.55,
+   "change": -2.58,
    "trend": "giu",
-   "rsi": 37.6
+   "rsi": 37.5
   },
-  "skip": "risk: cooldown: CL=F uscita 5.4h fa, cooldown 6h",
+  "skip": "risk: cooldown: CL=F uscita 5.5h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
