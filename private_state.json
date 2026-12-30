@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T14:00Z",
+  "utc": "2026-12-30T14:06Z",
   "news": "regola: notizia forte agganciata all'asset",
   "news_sym": "GC=F",
-  "chart": "RSI basso + prezzo sotto minimo 20g",
+  "chart": "Prezzo in max daily min, trend short RSI 37",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T14:00Z",
+  "utc": "2026-12-30T14:06Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
    "rr": 2.0,
-   "change": -2.51,
+   "change": -2.42,
    "trend": "giu",
-   "rsi": 37.6
+   "rsi": 37.7
   },
   "skip": "CL=F: quota giornaliera esaurita",
   "stats": {
