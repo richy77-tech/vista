@@ -23316,3 +23316,5 @@
 {"ts": "2026-12-30T05:16Z", "kind": "open", "pick": {"sym": "CL=F", "side": "short", "rr": 2.0, "change": -1.13, "trend": "giu", "rsi": 39.5}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd -0.65R"}
 {"ts": "2026-12-30T05:19Z", "kind": "skip", "pick": {"sym": "CL=F", "side": "short", "rr": 2.0, "change": -1.05, "trend": "giu", "rsi": 39.6}, "skip": "CL=F: gia' aperta", "risk": null}
 {"ts": "2026-12-30T05:21Z", "kind": "skip", "pick": {"sym": "CL=F", "side": "short", "rr": 2.0, "change": -0.85, "trend": "giu", "rsi": 39.9}, "skip": "CL=F: gia' aperta", "risk": null}
+{"ts": "2026-12-30T05:24Z", "kind": "skip", "pick": {"sym": "CL=F", "side": "short", "rr": 2.0, "change": -0.89, "trend": "giu", "rsi": 39.9}, "skip": "CL=F: gia' aperta", "risk": null}
+{"ts": "2026-12-30T05:26Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.76, "trend": "giu", "rsi": 45.7}, "skip": "risk: cooldown: BTC-USD uscita 1.3h fa, cooldown 6h", "risk": "cooldown: BTC-USD uscita 1.3h fa, cooldown 6h"}

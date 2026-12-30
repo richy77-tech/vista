@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T05:21Z",
+  "utc": "2026-12-30T05:26Z",
   "news": "Dati macro ECB sorprendono sul cambio",
   "news_sym": "EURUSD=X",
-  "chart": "trend e RSI divergono",
+  "chart": "Prezzo in area minimo range, trend down",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T05:21Z",
+  "utc": "2026-12-30T05:26Z",
   "pick": {
-   "sym": "CL=F",
+   "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.85,
+   "change": -0.76,
    "trend": "giu",
-   "rsi": 39.9
+   "rsi": 45.7
   },
-  "skip": "CL=F: gia' aperta",
+  "skip": "risk: cooldown: BTC-USD uscita 1.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
