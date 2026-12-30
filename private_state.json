@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-30T06:10Z",
-  "news": "regola: notizia forte agganciata all'asset",
+  "utc": "2026-12-30T06:15Z",
+  "news": "5bn accumulo oro gennaio",
   "news_sym": "GC=F",
-  "chart": "RSI 39 e trend giù",
+  "chart": "Tendenza discendente su ATR medio",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-30T06:10Z",
+  "utc": "2026-12-30T06:15Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
    "rr": 2.0,
-   "change": -0.85,
+   "change": -0.92,
    "trend": "giu",
-   "rsi": 39.9
+   "rsi": 39.8
   },
-  "skip": "risk: cooldown: CL=F uscita 0.2h fa, cooldown 6h",
+  "skip": "risk: cooldown: CL=F uscita 0.3h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
