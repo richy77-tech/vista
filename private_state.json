@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T00:54Z",
+  "utc": "2026-12-31T00:59Z",
   "news": "Fed hikes 2027, surprise vs pause",
   "news_sym": "DX-Y.NYB",
-  "chart": "RSI 70 estremo contro movimento rialzista",
+  "chart": "RSI 70 sopra trend, ma range stretto",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T00:54Z",
+  "utc": "2026-12-31T00:59Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 38.1
   },
-  "skip": "risk: cooldown: CL=F uscita 0.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: CL=F uscita 1.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
