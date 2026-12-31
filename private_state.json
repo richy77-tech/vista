@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T05:06Z",
+  "utc": "2026-12-31T05:11Z",
   "news": "Fed officials float larger rate hikes",
   "news_sym": "BTC-USD",
-  "chart": "RSI 54 in trend down non conferma short",
+  "chart": "Prezzo massima area range, EMA sceso",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T05:06Z",
+  "utc": "2026-12-31T05:11Z",
   "pick": {
    "sym": "CL=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 36.7
   },
-  "skip": "risk: cooldown: CL=F uscita 5.1h fa, cooldown 6h",
+  "skip": "risk: cooldown: CL=F uscita 5.2h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 81,
