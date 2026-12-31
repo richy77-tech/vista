@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T02:15Z",
+  "utc": "2026-12-31T02:20Z",
   "news": "shock AI e crypto su oro",
   "news_sym": "GC=F",
-  "chart": "Prezzo sotto resistenza chiave",
+  "chart": "RSI 37 conferma vendita",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T02:13Z",
+  "utc": "2026-12-31T02:20Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
@@ -22,14 +22,14 @@
    "trend": "giu",
    "rsi": 52.1
   },
-  "skip": "^IXIC: gia' aperta",
+  "skip": "risk: cooldown: ^IXIC uscita 0.1h fa, cooldown 6h",
   "stats": {
    "n": 100,
-   "moved": 82,
-   "avg": 0.045,
+   "moved": 81,
+   "avg": 0.046,
    "total": 3.7,
    "wr": 52,
-   "open": 1
+   "open": 0
   }
  },
  "paused": false
