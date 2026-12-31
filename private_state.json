@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T13:25Z",
-  "news": "Fed minutes signal more hikes, boosting dollar",
-  "news_sym": "DX-Y.NYB",
-  "chart": "RSI 71 conferma forza rialzista",
+  "utc": "2026-12-31T13:31Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "ETH-USD",
+  "chart": "regola: trend o movimento non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T13:25Z",
+  "utc": "2026-12-31T13:31Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
