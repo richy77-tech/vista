@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T11:06Z",
-  "news": "Fed hints at larger rate hikes, boosting USD index",
+  "utc": "2026-12-31T11:11Z",
+  "news": "Fed officials float larger rate hikes",
   "news_sym": "DX-Y.NYB",
-  "chart": "RSI estremo, prezzo alta range",
+  "chart": "Tesi short contrasta con RSI sopra 70 e prezzo vicino al max20",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T11:06Z",
+  "utc": "2026-12-31T11:11Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
