@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T21:02Z",
+  "utc": "2026-12-31T21:07Z",
   "news": "AI/Quantum fears crashed BTC price",
   "news_sym": "BTC-USD",
-  "chart": "price at 74% range high, downside bias",
+  "chart": "primo pomeriggio, prezzo sopra ATR",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T21:02Z",
+  "utc": "2026-12-31T21:07Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.43,
+   "change": -1.45,
    "trend": "giu",
-   "rsi": 48.2
+   "rsi": 48.1
   },
-  "skip": "risk: cooldown: BTC-USD uscita 4.9h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 5.0h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 80,
