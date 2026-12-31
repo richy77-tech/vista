@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T12:02Z",
-  "news": "Fed officials float larger rate hikes",
+  "utc": "2026-12-31T12:07Z",
+  "news": "Fed minutes signal larger rate hikes, surprising upward USD bias",
   "news_sym": "DX-Y.NYB",
-  "chart": "tendenza rialzista, momentum contrario",
+  "chart": "RSI 71 sopra area estesa in trend rialzista",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T12:02Z",
+  "utc": "2026-12-31T12:07Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
