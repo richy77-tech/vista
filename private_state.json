@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T01:55Z",
+  "utc": "2026-12-31T02:00Z",
   "news": "Fed hikes 2027, surprise vs pause",
   "news_sym": "DX-Y.NYB",
-  "chart": "prezzo all'ultimo massimo range, trend e RSI allineati",
+  "chart": "prezzo sopra minimo giorno prima + RSI estremo",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T01:55Z",
+  "utc": "2026-12-31T02:00Z",
   "pick": {
    "sym": "SI=F",
    "side": "short",
@@ -22,7 +22,7 @@
    "trend": "giu",
    "rsi": 37.6
   },
-  "skip": "risk: cooldown: SI=F uscita 0.6h fa, cooldown 6h",
+  "skip": "risk: cooldown: SI=F uscita 0.7h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
