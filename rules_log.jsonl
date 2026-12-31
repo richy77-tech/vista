@@ -23782,3 +23782,5 @@
 {"ts": "2026-12-31T08:14Z", "kind": "skip", "pick": {"sym": "^IXIC", "side": "short", "rr": 2.0, "change": -0.83, "trend": "giu", "rsi": 52.1}, "skip": "risk: cooldown: ^IXIC uscita 6.0h fa, cooldown 6h", "risk": "cooldown: ^IXIC uscita 6.0h fa, cooldown 6h"}
 {"ts": "2026-12-31T08:17Z", "kind": "open", "pick": {"sym": "^IXIC", "side": "short", "rr": 2.0, "change": -0.83, "trend": "giu", "rsi": 52.1}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd +3.29R"}
 {"ts": "2026-12-31T08:20Z", "kind": "skip", "pick": {"sym": "^IXIC", "side": "short", "rr": 2.0, "change": -0.83, "trend": "giu", "rsi": 52.1}, "skip": "^IXIC: gia' aperta", "risk": null}
+{"ts": "2026-12-31T08:22Z", "kind": "skip", "pick": {"sym": "^IXIC", "side": "short", "rr": 2.0, "change": -0.83, "trend": "giu", "rsi": 52.1}, "skip": "^IXIC: gia' aperta", "risk": null}
+{"ts": "2026-12-31T08:25Z", "kind": "skip", "pick": {"sym": "^IXIC", "side": "short", "rr": 2.0, "change": -0.83, "trend": "giu", "rsi": 52.1}, "skip": "^IXIC: gia' aperta", "risk": null}
