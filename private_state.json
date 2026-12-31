@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T08:31Z",
-  "news": "Fed officials float larger rate hikes",
-  "news_sym": "BTC-USD",
-  "chart": "regola: trend o movimento non confermano",
+  "utc": "2026-12-31T08:43Z",
+  "news": "Fed hints larger hikes, USD likely strengthens",
+  "news_sym": "DX-Y.NYB",
+  "chart": "prezzo vicino max 20gg+notizia su",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T08:28Z",
+  "utc": "2026-12-31T08:43Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
@@ -22,14 +22,14 @@
    "trend": "giu",
    "rsi": 52.1
   },
-  "skip": "^IXIC: gia' aperta",
+  "skip": "^IXIC: quota giornaliera esaurita",
   "stats": {
    "n": 100,
-   "moved": 81,
+   "moved": 80,
    "avg": 0.046,
    "total": 3.7,
-   "wr": 52,
-   "open": 1
+   "wr": 51,
+   "open": 0
   }
  },
  "paused": false
