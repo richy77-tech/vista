@@ -5434,6 +5434,28 @@
    "exit_ts": "2026-12-31T00:02+00:00",
    "exit_reason": "target",
    "r": 2.0
+  },
+  {
+   "symbol": "SI=F",
+   "side": "short",
+   "entry": 40.34000015258789,
+   "stop": 46.52160685403006,
+   "target": 27.976786749703543,
+   "atr": 4.121071134294782,
+   "bars": 1,
+   "entry_ts": "2026-12-31T01:18+00:00",
+   "reason": "regole: trend giu, movimento -1.93%",
+   "headline": "",
+   "rules": true,
+   "context": {
+    "trend": "giu",
+    "rsi": 37.575052592878386,
+    "change": -1.9278906930121569
+   },
+   "exit": 27.976786749703543,
+   "exit_ts": "2026-12-31T01:20+00:00",
+   "exit_reason": "target",
+   "r": 2.0
   }
  ]
 }
