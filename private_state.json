@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T14:18Z",
+  "utc": "2026-12-31T14:24Z",
   "news": "regola: notizia forte agganciata all'asset",
-  "news_sym": "ETH-USD",
-  "chart": "RSI 58, trend giù, fine-range compratore",
+  "news_sym": "BTC-USD",
+  "chart": "RSI 53 contrasta la discesa, nessun breakout",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T14:18Z",
+  "utc": "2026-12-31T14:24Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
