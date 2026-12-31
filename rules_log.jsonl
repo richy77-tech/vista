@@ -23908,3 +23908,5 @@
 {"ts": "2026-12-31T15:48Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-31T15:50Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2026-12-31T15:53Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2026-12-31T15:56Z", "kind": "open", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.44, "trend": "giu", "rsi": 49.6}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd +3.43R"}
+{"ts": "2026-12-31T15:59Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.53, "trend": "giu", "rsi": 49.5}, "skip": "BTC-USD: gia' aperta", "risk": null}
