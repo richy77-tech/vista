@@ -4,16 +4,16 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2026-12-31T11:21Z",
-  "news": "Fed minutes signal extra rate hikes, boosting dollar",
+  "utc": "2026-12-31T11:26Z",
+  "news": "Fed officials float larger rate hikes",
   "news_sym": "DX-Y.NYB",
-  "chart": "trend su + RSI 71",
+  "chart": "RSI estremo sopra 70, prezzo al 91% del range",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2026-12-31T11:21Z",
+  "utc": "2026-12-31T11:26Z",
   "pick": {
    "sym": "^IXIC",
    "side": "short",
