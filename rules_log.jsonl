@@ -24294,3 +24294,5 @@
 {"ts": "2027-01-01T16:11Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.52, "trend": "giu", "rsi": 47.7}, "skip": "BTC-USD: quota giornaliera esaurita", "risk": null}
 {"ts": "2027-01-01T16:14Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.47, "trend": "giu", "rsi": 47.7}, "skip": "BTC-USD: quota giornaliera esaurita", "risk": null}
 {"ts": "2027-01-01T16:16Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.59, "trend": "giu", "rsi": 47.6}, "skip": "BTC-USD: quota giornaliera esaurita", "risk": null}
+{"ts": "2027-01-01T16:19Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2027-01-01T16:22Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.5, "trend": "giu", "rsi": 47.7}, "skip": "BTC-USD: quota giornaliera esaurita", "risk": null}
