@@ -4,8 +4,8 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T00:56Z",
-  "news": "Tariff hike on Canadian autos pressures USD",
+  "utc": "2027-01-01T01:01Z",
+  "news": "Tariffa Canada al 35% spiazza FX",
   "news_sym": "DX-Y.NYB",
   "chart": "Prezzo molto in alto nel range giornaliero",
   "verdict": null,
@@ -13,14 +13,14 @@
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T00:56Z",
+  "utc": "2027-01-01T01:01Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.56,
+   "change": -1.39,
    "trend": "giu",
-   "rsi": 48.0
+   "rsi": 48.2
   },
   "skip": "risk: cooldown: BTC-USD uscita 2.6h fa, cooldown 6h",
   "stats": {
