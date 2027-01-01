@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T14:42Z",
-  "news": "ECB decision diverge from market pricing",
-  "news_sym": "EURUSD=X",
-  "chart": "RSI 26 conferma debolezza, non rebound",
+  "utc": "2027-01-01T14:47Z",
+  "news": "Tariff hike likely strengthens USD",
+  "news_sym": "DX-Y.NYB",
+  "chart": "RSI estremo e prezzo in alto range",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T14:42Z",
+  "utc": "2027-01-01T14:47Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.8,
+   "change": -0.88,
    "trend": "giu",
-   "rsi": 47.3
+   "rsi": 47.1
   },
   "skip": "BTC-USD: quota giornaliera esaurita",
   "stats": {
