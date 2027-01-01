@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T01:53Z",
-  "news": "Tariffa Canada al 35% spiazza FX",
+  "utc": "2027-01-01T01:58Z",
+  "news": "Tariffs boost USD vs CAD, index likely rises",
   "news_sym": "DX-Y.NYB",
-  "chart": "Prezzo molto in alto nel range giornaliero",
+  "chart": "RSI estremo e prezzo in alto range",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T01:53Z",
+  "utc": "2027-01-01T01:58Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.52,
+   "change": -1.6,
    "trend": "giu",
-   "rsi": 48.0
+   "rsi": 47.9
   },
-  "skip": "risk: cooldown: BTC-USD uscita 3.5h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 3.6h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 81,
