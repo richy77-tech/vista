@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T15:43Z",
-  "news": "AI/quantum fears crashed BTC",
-  "news_sym": "BTC-USD",
-  "chart": "RSI neutro + prezzo in alta parte range",
+  "utc": "2027-01-01T15:49Z",
+  "news": "US tariff hike on Canada boosts USD, lifts Dollar Index",
+  "news_sym": "DX-Y.NYB",
+  "chart": "RSI estremo e prezzo in alto range",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T15:43Z",
+  "utc": "2027-01-01T15:49Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.77,
+   "change": -0.81,
    "trend": "giu",
    "rsi": 47.3
   },
