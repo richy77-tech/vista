@@ -4,18 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T14:26Z",
-  "news": "ECB decision diverge from market pricing",
-  "news_sym": "EURUSD=X",
-  "chart": "RSI 26 conferma debolezza, non rebound",
+  "utc": "2027-01-01T14:32Z",
+  "news": "regola: notizia forte agganciata all'asset",
+  "news_sym": "BTC-USD",
+  "chart": "Prezzo sotto EMA e RSI neutro a 48",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T14:26Z",
-  "pick": null,
-  "skip": "nessun asset con trend e movimento concordi",
+  "utc": "2027-01-01T14:32Z",
+  "pick": {
+   "sym": "BTC-USD",
+   "side": "short",
+   "rr": 2.0,
+   "change": -0.48,
+   "trend": "giu",
+   "rsi": 47.7
+  },
+  "skip": "BTC-USD: quota giornaliera esaurita",
   "stats": {
    "n": 100,
    "moved": 82,
