@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T03:02Z",
-  "news": "Evergrande bankruptcy spikes risk‑off, gold safe‑haven",
-  "news_sym": "GC=F",
-  "chart": "prezzo in alto range ma trend contro RSI debole",
+  "utc": "2027-01-01T03:08Z",
+  "news": "China Evergrande bankruptcy sparks crypto flight",
+  "news_sym": "BTC-USD",
+  "chart": "price 84% down in 20g range with falling RSI",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T03:03Z",
+  "utc": "2027-01-01T03:08Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.21,
+   "change": -1.25,
    "trend": "giu",
-   "rsi": 48.5
+   "rsi": 48.4
   },
-  "skip": "risk: cooldown: BTC-USD uscita 4.7h fa, cooldown 6h",
+  "skip": "risk: cooldown: BTC-USD uscita 4.8h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 81,
