@@ -4,23 +4,23 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-01T15:49Z",
-  "news": "US tariff hike on Canada boosts USD, lifts Dollar Index",
+  "utc": "2027-01-01T16:00Z",
+  "news": "Tariffa Canada al 35% colpisce esportazioni",
   "news_sym": "DX-Y.NYB",
-  "chart": "RSI estremo e prezzo in alto range",
+  "chart": "Prezzo molto in alto nel range giornaliero",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-01T15:49Z",
+  "utc": "2027-01-01T16:00Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -0.81,
+   "change": -0.6,
    "trend": "giu",
-   "rsi": 47.3
+   "rsi": 47.5
   },
   "skip": "BTC-USD: quota giornaliera esaurita",
   "stats": {
