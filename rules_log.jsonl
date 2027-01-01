@@ -24330,3 +24330,5 @@
 {"ts": "2027-01-01T17:48Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2027-01-01T17:51Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
 {"ts": "2027-01-01T17:53Z", "kind": "skip", "pick": null, "skip": "nessun asset con trend e movimento concordi", "risk": null}
+{"ts": "2027-01-01T17:56Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.41, "trend": "giu", "rsi": 47.8}, "skip": "BTC-USD: quota giornaliera esaurita", "risk": null}
+{"ts": "2027-01-01T17:59Z", "kind": "skip", "pick": {"sym": "BTC-USD", "side": "short", "rr": 2.0, "change": -0.38, "trend": "giu", "rsi": 47.9}, "skip": "BTC-USD: quota giornaliera esaurita", "risk": null}
