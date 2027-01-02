@@ -4,21 +4,21 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-02T05:09Z",
-  "news": "Airstrikes su Iran rievocano rischi geopolitici sul greggio",
-  "news_sym": "GC=F",
-  "chart": "RSI 42 con trend discendente",
+  "utc": "2027-01-02T05:14Z",
+  "news": "Strikes Iran, rischio premium su petrolio",
+  "news_sym": "CL=F",
+  "chart": "RSI e prezzo non confermano",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-02T05:09Z",
+  "utc": "2027-01-02T05:15Z",
   "pick": {
    "sym": "BTC-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -4.82,
+   "change": -4.74,
    "trend": "giu",
    "rsi": 42.1
   },
