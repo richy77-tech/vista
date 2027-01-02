@@ -24446,3 +24446,5 @@
 {"ts": "2027-01-02T07:07Z", "kind": "open", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.58, "trend": "giu", "rsi": 46.3}, "skip": "", "risk": "ok: R/R 2.00, 0 aperte, rischio 1.0%, dd +4.29R"}
 {"ts": "2027-01-02T07:10Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.52, "trend": "giu", "rsi": 46.4}, "skip": "ETH-USD: gia' aperta", "risk": null}
 {"ts": "2027-01-02T07:13Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.63, "trend": "giu", "rsi": 46.2}, "skip": "ETH-USD: gia' aperta", "risk": null}
+{"ts": "2027-01-02T07:22Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.44, "trend": "giu", "rsi": 46.5}, "skip": "ETH-USD: gia' aperta", "risk": null}
+{"ts": "2027-01-02T07:25Z", "kind": "skip", "pick": {"sym": "ETH-USD", "side": "short", "rr": 2.0, "change": -1.33, "trend": "giu", "rsi": 46.7}, "skip": "ETH-USD: gia' aperta", "risk": null}
