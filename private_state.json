@@ -4,25 +4,25 @@
  "last_in_text": "",
  "last_reply": "",
  "last_roles": {
-  "utc": "2027-01-02T08:45Z",
-  "news": "Iran airstrikes raise oil supply risk, likely boosting prices",
-  "news_sym": "CL=F",
-  "chart": "RSI e prezzo non confermano",
+  "utc": "2027-01-02T08:51Z",
+  "news": "Dati inflazione attesati sopra soglia: shock verso long USD",
+  "news_sym": "DX-Y.NYB",
+  "chart": "RSI estremo e prezzo in alto range",
   "verdict": null,
   "action": null
  },
  "last_audit": "2026-12-22",
  "last_rules": {
-  "utc": "2027-01-02T08:45Z",
+  "utc": "2027-01-02T08:51Z",
   "pick": {
    "sym": "ETH-USD",
    "side": "short",
    "rr": 2.0,
-   "change": -1.86,
+   "change": -1.97,
    "trend": "giu",
-   "rsi": 45.9
+   "rsi": 45.7
   },
-  "skip": "risk: cooldown: ETH-USD uscita 1.3h fa, cooldown 6h",
+  "skip": "risk: cooldown: ETH-USD uscita 1.4h fa, cooldown 6h",
   "stats": {
    "n": 100,
    "moved": 82,
